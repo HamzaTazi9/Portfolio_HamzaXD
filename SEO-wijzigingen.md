@@ -13,7 +13,7 @@ Datum: 2026-12-01 · Site: https://portfolio-hamza-xd.vercel.app/
 |---|---|---|---|---|
 | index.html | UX designer stage België | front-end developer, portfolio Digital Experience Design | 463 → 499 | 0 % → 1,60 % |
 | projecten.html | UX design projecten | front-end cases | 138 → 488 | 0 % → 1,23 % |
-| project-habit-tracker.html | habit tracker web-app | HTML CSS JavaScript | 206 → 412 | 0 % → 1,46 % |
+| project-habit-tracker.html | habit tracker web-app | HTML CSS JavaScript | 206 → 367 | 0 % → 1,63 % |
 | project-next.html | dagbesteding voor jongeren | UX research, Figma prototype | 453 → 465 | 0,66 % → 1,29 % |
 | project-s4y.html | tweetalige website | offerteformulier | 499 → 503 | 0,40 % → 1,19 % |
 | project-licht-en-liefde.html | toegankelijke website | visuele beperking, card sorting | 376 → 383 | 0 % → 1,04 % |
@@ -49,10 +49,10 @@ H1 is nu "Al mijn UX design projecten". Nieuwe intro van 4 zinnen en een nieuwe 
 | Title | Habit Tracker — web-app in HTML, CSS & JavaScript \| Hamza Tazi (62, te lang) | Habit tracker web-app in HTML, CSS & JavaScript \| Hamza Tazi (60) |
 | Meta description | Case study: een habit tracker voor studenten om gewoontes, streaks en dagplanning bij te houden. Ontworpen en gebouwd met HTML, CSS en JavaScript. (146) | Case study: een habit tracker web-app voor studenten met gewoontes, streaks en dagplanning. Ontworpen en gebouwd met HTML, CSS en JavaScript. (141) |
 | Hoofdkeyword | – | habit tracker web-app |
-| Woorden | 206 | 412 |
-| Density | 0 % | 1,46 % (2 keer) |
+| Woorden | 206 | 367 |
+| Density | 0 % | 1,63 % (2 keer) |
 
-Extra tekst bij Het idee, Ontwerpkeuzes, Wat ik bouwde en Wat ik leerde. **Twee [TODO]'s staan nog zichtbaar op de pagina** (waarom je dit idee koos, wat het moeilijkste was). Vul ze in of haal ze weg.
+Extra tekst bij Het idee, Ontwerpkeuzes, Wat ik bouwde en Wat ik leerde. Er staan geen [TODO]'s meer op de pagina.
 
 ### project-next.html
 | | Oud | Nieuw |
