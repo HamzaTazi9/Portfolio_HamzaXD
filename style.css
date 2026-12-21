@@ -106,11 +106,11 @@
 }
 
 body {
-  font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  font-family: var(--font-body);
+  font-size: var(--text-body-md);
   background: var(--primary);
   color: var(--text);
-  line-height: 1.6;
+  line-height: var(--leading-body);
   overflow-x: hidden;
 }
 
@@ -646,10 +646,10 @@ html {
 }
 
 .hero-uitleg {
-  font-size: 1.3rem;
+  font-size: var(--text-body-lg);
   color: var(--text-muted);
   margin-bottom: 3rem;
-  line-height: 1.8;
+  line-height: var(--leading-body);
   max-width: 620px;
 }
 
@@ -890,7 +890,7 @@ section {
 .skill-fase-uitleg {
   max-width: 320px;
   color: var(--text-muted);
-  line-height: 1.7;
+  line-height: var(--leading-body);
   margin-bottom: 2rem;
 }
 
@@ -905,7 +905,7 @@ section {
   gap: 0.85rem;
   padding: 0.9rem 0;
   border-bottom: 1px solid var(--border);
-  font-size: 1.1rem;
+  font-size: var(--text-body-lg);
   font-weight: 500;
   color: var(--text);
   transition: transform 0.3s ease;
@@ -989,8 +989,8 @@ section {
   max-width: 62ch;
   margin-bottom: 1.5rem;
   color: var(--text-muted);
-  font-size: 1.25rem;
-  line-height: 1.8;
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
 }
 
 .about-body strong {
@@ -1350,8 +1350,8 @@ footer {
   max-width: 440px;
   justify-self: end;
   color: var(--text-muted);
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-size: var(--text-body-md);
+  line-height: var(--leading-body);
 }
 
 .project-lijst {
@@ -1435,7 +1435,7 @@ footer {
 .project-uitleg {
   max-width: 440px;
   color: var(--text-muted);
-  line-height: 1.7;
+  line-height: var(--leading-body);
 }
 
 .project-info {
@@ -1728,8 +1728,8 @@ footer {
   max-width: 62ch;
   margin-bottom: 1.5rem;
   color: var(--text-muted);
-  font-size: 1.15rem;
-  line-height: 1.8;
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
 }
 
 .case-lead p strong {
@@ -1879,8 +1879,8 @@ footer {
   max-width: 62ch;
   margin-bottom: 1.25rem;
   color: var(--text-muted);
-  font-size: 1.05rem;
-  line-height: 1.8;
+  font-size: var(--text-body-md);
+  line-height: var(--leading-body);
 }
 
 .case-chapter-body > p:last-child {
@@ -2435,7 +2435,7 @@ footer {
 .life-item p {
   max-width: 340px;
   color: var(--text-muted);
-  line-height: 1.7;
+  line-height: var(--leading-body);
 }
 
 .life-statement {
