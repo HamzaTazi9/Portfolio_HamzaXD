@@ -2507,6 +2507,23 @@ footer a:focus-visible {
   }
 }
 
+/* E-mailadres in het contactblok: 28 px (481-768) en 20 px (<=480) waren te breed en braken midden in het woord
+   (gemeten op 500 px: "...@gmail.co" + "m"). Alleen de mailto-rij wordt kleiner (20 px, op <=480 px 14 px), met bestaande text-tokens;
+   de gedeelde regels hierboven (o.a. .meer-projecten .project-titel) blijven ongewijzigd. */
+@media (max-width: 600px) {
+  .contact-row[href^="mailto:"] .contact-value {
+    font-size: var(--text-heading-h3);
+    line-height: var(--leading-heading);
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-row[href^="mailto:"] .contact-value {
+    font-size: var(--text-body-sm);
+  }
+}
+
 /* ===== Reduced motion (ronde 3): geen oneindige animaties, geen vloeiend scrollen, geen lopende transities =====
    Gemeten vóór deze regel: `pulse` (logo-punt, 7 pagina's) en `float` (hero-gloed) bleven oneindig lopen,
    scroll-behavior bleef smooth en alle gemeten hover-transities liepen door. Alle keyframes eindigen op hun rustwaarde. */

@@ -1,0 +1,162 @@
+{
+ "360": {
+  "fontSize": "14px",
+  "wordBreak": "normal",
+  "overflowWrap": "anywhere",
+  "vakBreedte": 232,
+  "lines": 1,
+  "regels": [
+   "h.tazi.professional@gmail.com"
+  ],
+  "scrollWidth": 360,
+  "innerWidth": 360,
+  "rows": [
+   {
+    "h": 97,
+    "top": 8534.5,
+    "pijlX": 280,
+    "pijlY": 24
+   },
+   {
+    "h": 101,
+    "top": 8631.5,
+    "pijlX": 280,
+    "pijlY": 26
+   },
+   {
+    "h": 101,
+    "top": 8732.5,
+    "pijlX": 280,
+    "pijlY": 26
+   }
+  ]
+ },
+ "390": {
+  "fontSize": "14px",
+  "wordBreak": "normal",
+  "overflowWrap": "anywhere",
+  "vakBreedte": 262,
+  "lines": 1,
+  "regels": [
+   "h.tazi.professional@gmail.com"
+  ],
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "rows": [
+   {
+    "h": 97,
+    "top": 8451.3,
+    "pijlX": 310,
+    "pijlY": 24
+   },
+   {
+    "h": 101,
+    "top": 8548.3,
+    "pijlX": 310,
+    "pijlY": 26
+   },
+   {
+    "h": 101,
+    "top": 8649.3,
+    "pijlX": 310,
+    "pijlY": 26
+   }
+  ]
+ },
+ "500": {
+  "fontSize": "20px",
+  "wordBreak": "normal",
+  "overflowWrap": "anywhere",
+  "vakBreedte": 372,
+  "lines": 1,
+  "regels": [
+   "h.tazi.professional@gmail.com"
+  ],
+  "scrollWidth": 500,
+  "innerWidth": 500,
+  "rows": [
+   {
+    "h": 101,
+    "top": 7978.7,
+    "pijlX": 420,
+    "pijlY": 26
+   },
+   {
+    "h": 106.4,
+    "top": 8079.7,
+    "pijlX": 420,
+    "pijlY": 28.7
+   },
+   {
+    "h": 106.4,
+    "top": 8186.1,
+    "pijlX": 420,
+    "pijlY": 28.7
+   }
+  ]
+ },
+ "768": {
+  "fontSize": "28px",
+  "wordBreak": "normal",
+  "overflowWrap": "anywhere",
+  "vakBreedte": 640,
+  "lines": 1,
+  "regels": [
+   "h.tazi.professional@gmail.com"
+  ],
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "rows": [
+   {
+    "h": 106.4,
+    "top": 8246.9,
+    "pijlX": 688,
+    "pijlY": 28.7
+   },
+   {
+    "h": 106.4,
+    "top": 8353.3,
+    "pijlX": 688,
+    "pijlY": 28.7
+   },
+   {
+    "h": 106.4,
+    "top": 8459.7,
+    "pijlX": 688,
+    "pijlY": 28.7
+   }
+  ]
+ },
+ "1440": {
+  "fontSize": "40px",
+  "wordBreak": "normal",
+  "overflowWrap": "anywhere",
+  "vakBreedte": 1032,
+  "lines": 1,
+  "regels": [
+   "h.tazi.professional@gmail.com"
+  ],
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "rows": [
+   {
+    "h": 113,
+    "top": 5499.8,
+    "pijlX": 1340,
+    "pijlY": 32
+   },
+   {
+    "h": 113,
+    "top": 5612.8,
+    "pijlX": 1340,
+    "pijlY": 32
+   },
+   {
+    "h": 113,
+    "top": 5725.8,
+    "pijlX": 1340,
+    "pijlY": 32
+   }
+  ]
+ }
+}
