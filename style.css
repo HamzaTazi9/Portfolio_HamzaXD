@@ -2444,5 +2444,7 @@ footer a:focus-visible {
   .contact-value,
   .meer-projecten .project-titel {
     font-size: var(--text-heading-h3);
+    line-height: var(--leading-heading); /* Figma Heading/H3: 120%, tracking 0 */
+    letter-spacing: 0;
   }
 }
