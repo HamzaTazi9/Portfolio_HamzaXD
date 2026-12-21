@@ -411,7 +411,10 @@ html {
 }
 
 .knop {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-control); /* Figma size/control: 52 px, alle Button-varianten */
+  line-height: var(--leading-ui);
   background: var(--color-accent-fill);
   border: var(--border-width-hairline) solid var(--color-accent-fill);
   color: var(--color-text-on-accent);
@@ -825,7 +828,10 @@ html {
 }
 
 .knop-rand {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-control); /* Figma size/control: 52 px, alle Button-varianten */
+  line-height: var(--leading-ui);
   background: transparent;
   border: var(--border-width-hairline) solid var(--color-border-strong);
   color: var(--color-text-primary);
@@ -2195,9 +2201,12 @@ footer {
     right: var(--space-1);
   }
 
+  /* compacte CTA in de smalle navbar: blijft op de gemeten hoogte (geen 52 px); zie RAPPORT "Beslissing nodig" */
   .nav-actions .knop {
     padding: var(--space-2) var(--space-3);
     font-size: var(--text-label);
+    min-height: 0;
+    line-height: var(--leading-body);
   }
 }
 
