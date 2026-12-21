@@ -2474,7 +2474,13 @@ footer {
   }
 }
 
-/* Responsive typeschaal-stappen (D12): alleen systeemtokens */
+/* Responsive typeschaal-stappen (D12): alleen systeemtokens en D20-breakpoints */
+@media (max-width: 1280px) {
+  .case-title {
+    font-size: var(--text-display-xl);
+  }
+}
+
 @media (max-width: 768px) {
   .slogan-regel {
     font-size: var(--text-display-lg);
@@ -2489,10 +2495,7 @@ footer {
     font-size: var(--text-display-md);
   }
 
-  .case-title {
-    font-size: var(--text-display-xl);
-  }
-
+  .case-title,
   .case-media .coming-soon-name {
     font-size: var(--text-display-lg);
   }
@@ -2508,10 +2511,6 @@ footer {
   .slogan-regel,
   .case-media .coming-soon-name {
     font-size: var(--text-display-md);
-  }
-
-  .case-title {
-    font-size: var(--text-display-lg);
   }
 
   .sectie-kop .about-titel,
