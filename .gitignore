@@ -1,1 +1,5 @@
 .DS_Store
+
+# Screenshots van de design-system-checks (te groot voor de repo)
+design-system-checks/**/screenshots/
+design-system-checks/**/diff/
