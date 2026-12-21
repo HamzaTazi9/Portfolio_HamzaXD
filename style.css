@@ -502,7 +502,7 @@ html {
 #hero {
   min-height: 0;
   max-width: none;
-  padding: calc(var(--space-8) + var(--nav-height)) var(--layout-margin) var(--space-8);
+  padding: calc(var(--space-8) + 90px) var(--layout-margin) var(--space-8);
 }
 
 .hero-tekenvlak {
@@ -1385,7 +1385,7 @@ footer {
 
 /* all-projects page: leave room for the fixed nav */
 .projects-page {
-  padding-top: calc(var(--space-8) + var(--nav-height));
+  padding-top: calc(var(--space-8) + 90px);
 }
 
 .project-item {
@@ -1725,7 +1725,7 @@ footer {
 }
 
 .case-hero {
-  padding-top: calc(var(--space-8) + var(--nav-height));
+  padding-top: calc(var(--space-8) + 90px);
 }
 
 .case-hero .sectie-kop-boven {
