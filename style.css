@@ -1163,8 +1163,7 @@ section {
 footer {
   background: var(--color-surface-inverse);
   color: var(--color-text-inverse);
-  /* 32 + 8 px: footer-logo heeft regelhoogte 1 (was 44,8 px hoog, nu 28), zo blijft de footer even hoog */
-  padding: calc(var(--space-5) + var(--space-2)) var(--layout-margin);
+  padding: var(--space-5) var(--layout-margin);
 }
 
 .footer-content {
@@ -1190,6 +1189,8 @@ footer {
   text-transform: none;
   color: var(--color-text-inverse);
   text-decoration: none;
+  /* compensatie: regelhoogte 1 maakte het logo 16,8 px lager; 2 x space-2 herstelt dat (-0,8) */
+  padding-block: var(--space-2);
 }
 
 .footer-nav {
@@ -1201,6 +1202,7 @@ footer {
 
 .footer-nav a,
 .footer-top {
+  padding-block: var(--space-1); /* compensatie regelhoogte 1 (7,2 px lager), +0,8 */
   color: rgba(255, 255, 255, 0.7);
   text-decoration: none;
   transition: color 0.3s ease;
@@ -1212,6 +1214,7 @@ footer {
 }
 
 .footer-copyright {
+  padding-block: var(--space-1); /* compensatie regelhoogte 1 (7,2 px lager), +0,8 */
   color: rgba(255, 255, 255, 0.7);
 }
 
