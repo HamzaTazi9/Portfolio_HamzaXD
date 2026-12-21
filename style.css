@@ -519,6 +519,7 @@ html {
   background: var(--color-accent-fill);
   color: var(--color-text-inverse);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   white-space: pre;
@@ -546,6 +547,7 @@ html {
   gap: var(--space-2);
   margin-bottom: var(--space-5);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -868,6 +870,7 @@ section {
   display: block;
   margin-bottom: var(--space-4);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1025,6 +1028,7 @@ section {
   padding-top: var(--space-1);
   color: var(--color-text-accent);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1085,6 +1089,7 @@ section {
 
 .contact-label {
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1158,6 +1163,7 @@ footer {
   max-width: calc(var(--layout-container-max) - var(--space-7));
   margin: 0 auto;
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1290,6 +1296,7 @@ footer {
   padding: var(--space-2) var(--space-3);
   border: var(--border-width-hairline) solid rgba(255, 255, 255, 0.35);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1313,6 +1320,7 @@ footer {
   margin-bottom: var(--space-6);
   border-bottom: var(--border-width-hairline) solid var(--color-border-strong);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1448,6 +1456,7 @@ footer {
   padding: var(--space-1) var(--space-2);
   border: var(--border-width-hairline) solid var(--color-border-default);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1683,6 +1692,7 @@ footer {
 /* ===== Project pages (case studies) ===== */
 .nav-back {
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1754,6 +1764,7 @@ footer {
 
 .case-meta dt {
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1946,6 +1957,7 @@ footer {
 .case-changes li.case-changes-head span {
   color: var(--color-text-accent);
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -1994,6 +2006,7 @@ footer {
   align-self: center;
   padding-top: 0;
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
@@ -2110,6 +2123,7 @@ footer {
   background: none;
   font: inherit;
   font-size: var(--text-label);
+  line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   color: var(--color-text-secondary);
