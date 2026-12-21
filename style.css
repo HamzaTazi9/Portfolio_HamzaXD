@@ -90,26 +90,13 @@
   --tracking-display: -0.03em;
   --tracking-label: 0.12em;
 
-  /* Legacy-namen: aliassen naar de tokens hierboven, zodat niets breekt.
-     Vervang ze geleidelijk door de tokens en verwijder ze daarna (D17). */
-  --primary: var(--color-surface-default);
-  --dark: var(--color-surface-inverse);
-  --accent: var(--color-accent-fill);
-  --text: var(--color-text-primary);
-  --text-muted: var(--color-text-secondary);
-  --border: var(--color-border-default);
-  --secondary: #f5f5f5;       /* D17: niet in systeem, gebruik nog te controleren */
-  --dark-secondary: #1a1a1a;  /* D17 */
-  --accent-light: #ff8533;    /* D17: nog 2 keer in gebruik */
-  --ink: #1a1a2e;             /* D17 */
-  --ink-light: #33334d;       /* D17 */
 }
 
 body {
   font-family: var(--font-body);
   font-size: var(--text-body-md);
-  background: var(--primary);
-  color: var(--text);
+  background: var(--color-surface-default);
+  color: var(--color-text-primary);
   line-height: var(--leading-body);
   overflow-x: hidden;
 }
@@ -123,11 +110,7 @@ html {
   top: 0;
   left: 0;
   height: 3px;
-  background: linear-gradient(
-    90deg,
-    var(--accent) 0%,
-    var(--accent-light) 100%
-  );
+  background: var(--color-accent-fill);
   z-index: 9999;
   transition: width 0.2s ease;
 }
@@ -139,12 +122,12 @@ html {
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(20px);
   z-index: 1000;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
   transition: all 0.3s ease;
 }
 
 #navbar.scrolled {
-  border-bottom-color: var(--text);
+  border-bottom-color: var(--color-border-strong);
 }
 
 .nav-container {
@@ -160,7 +143,7 @@ html {
   font-family: var(--font-display);
   font-size: var(--text-logo);
   font-weight: 700;
-  color: var(--text);
+  color: var(--color-text-primary);
   text-decoration: none;
   letter-spacing: -1px;
   transition: transform 0.3s;
@@ -176,7 +159,7 @@ html {
   width: 0.22em;
   height: 0.22em;
   margin-left: 0.08em;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 .logo .logo-dot {
@@ -204,7 +187,7 @@ html {
 .logo-kader {
   position: absolute;
   inset: -2px -10px -2px -8px;
-  border: 1px solid transparent;
+  border: var(--border-width-hairline) solid transparent;
   pointer-events: none;
   opacity: 0;
 }
@@ -215,7 +198,7 @@ html {
   width: 7px;
   height: 7px;
   background: var(--color-text-inverse);
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
 }
 
 .logo-kader i:nth-child(1) {
@@ -239,7 +222,7 @@ html {
 .logo-kader .hulplijn {
   display: none;
   position: absolute;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 .hulplijn-boven,
@@ -272,7 +255,7 @@ html {
 
 .logo-kader.is-static {
   opacity: 1;
-  border-color: var(--accent);
+  border-color: var(--color-accent-fill);
 }
 
 .logo-kader.is-animating {
@@ -361,7 +344,7 @@ html {
 
 @keyframes logoFrameBorder {
   to {
-    border-color: var(--accent);
+    border-color: var(--color-accent-fill);
   }
 }
 
@@ -384,7 +367,7 @@ html {
 }
 
 .nav-links a {
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   text-decoration: none;
   font-size: var(--text-nav);
   font-weight: 500;
@@ -399,12 +382,12 @@ html {
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--accent);
+  background: var(--color-accent-fill);
   transition: width 0.3s;
 }
 
 .nav-links a:hover {
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .nav-links a:hover::after {
@@ -413,9 +396,9 @@ html {
 
 .knop {
   display: inline-block;
-  background: var(--accent);
-  border: 1px solid var(--accent);
-  color: var(--dark);
+  background: var(--color-accent-fill);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
+  color: var(--color-text-on-accent);
   padding: var(--space-3) var(--space-5);
   text-decoration: none;
   font-weight: 600;
@@ -426,8 +409,8 @@ html {
 }
 
 .knop:hover {
-  background: var(--text);
-  border-color: var(--text);
+  background: var(--color-text-primary);
+  border-color: var(--color-border-strong);
   color: var(--color-text-inverse);
 }
 
@@ -436,7 +419,7 @@ html {
   display: flex;
   align-items: center;
   padding: 0 var(--layout-margin);
-  background: var(--primary);
+  background: var(--color-surface-default);
   position: relative;
   overflow: hidden;
 }
@@ -518,7 +501,7 @@ html {
   left: 0;
   z-index: 0;
   padding: var(--space-1) var(--space-2);
-  background: var(--accent);
+  background: var(--color-accent-fill);
   color: var(--color-text-inverse);
   font-size: var(--text-label);
   font-weight: 600;
@@ -551,18 +534,18 @@ html {
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .hero-rol::before {
   content: "";
   width: 8px;
   height: 8px;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 .hero-rol-plus {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .hero-status {
@@ -572,7 +555,7 @@ html {
   margin-top: var(--space-5);
   font-size: var(--text-body-sm);
   line-height: var(--leading-body-sm);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .hero-status-dot {
@@ -580,7 +563,7 @@ html {
   width: 8px;
   height: 8px;
   flex-shrink: 0;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 /* soft pulse so the status reads as "live" */
@@ -588,7 +571,7 @@ html {
   content: "";
   position: absolute;
   inset: 0;
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
   animation: statusPulse 2s ease-out infinite;
 }
 
@@ -611,12 +594,12 @@ html {
 }
 
 .sectie-kop p strong {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
 .hero-uitleg strong {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
@@ -638,16 +621,16 @@ html {
 .slogan-regel .regel-tekst {
   position: relative;
   display: inline-block;
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .slogan-regel[data-stage="design"] .regel-tekst {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .hero-uitleg {
   font-size: var(--text-body-lg);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   margin-bottom: var(--space-6);
   line-height: var(--leading-body);
   max-width: 620px;
@@ -659,7 +642,7 @@ html {
 .ontwerp-kader {
   position: absolute;
   inset: -0.06em -0.14em -0.02em;
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
   pointer-events: none;
   opacity: 0;
   transform: scale(1.03);
@@ -673,7 +656,7 @@ html {
   width: 9px;
   height: 9px;
   background: var(--color-text-inverse);
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
 }
 
 .ontwerp-kader i:nth-child(1) {
@@ -699,7 +682,7 @@ html {
   left: 50%;
   transform: translateX(-50%);
   padding: var(--space-1) var(--space-2);
-  background: var(--accent);
+  background: var(--color-accent-fill);
   color: var(--color-text-inverse);
   font-family: var(--font-body);
   font-size: var(--text-label);
@@ -716,7 +699,7 @@ html {
   height: 0.82em;
   margin-left: 0.04em;
   vertical-align: -0.04em;
-  background: var(--accent);
+  background: var(--color-accent-fill);
   animation: caretBlink 0.9s steps(1) infinite;
   transition: opacity 0.3s ease;
 }
@@ -730,7 +713,7 @@ html {
 /* start states */
 .hero.is-animating [data-stage="think"] .regel-tekst {
   color: transparent;
-  -webkit-text-stroke: 1.5px var(--text);
+  -webkit-text-stroke: 1.5px var(--color-text-primary);
   clip-path: inset(0 100% 0 0);
   transition:
     clip-path 0.9s cubic-bezier(0.65, 0, 0.35, 1),
@@ -739,7 +722,7 @@ html {
 }
 
 .hero.is-animating [data-stage="design"] .regel-tekst {
-  color: var(--text);
+  color: var(--color-text-primary);
   opacity: 0;
   transition:
     opacity 0.3s ease,
@@ -771,7 +754,7 @@ html {
 }
 
 .hero.think-fill [data-stage="think"] .regel-tekst {
-  color: var(--text);
+  color: var(--color-text-primary);
   -webkit-text-stroke-color: transparent;
 }
 
@@ -785,7 +768,7 @@ html {
 }
 
 .hero.design-fill [data-stage="design"] .regel-tekst {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .hero.design-done .ontwerp-kader {
@@ -825,8 +808,8 @@ html {
 .knop-rand {
   display: inline-block;
   background: transparent;
-  border: 1px solid var(--text);
-  color: var(--text);
+  border: var(--border-width-hairline) solid var(--color-border-strong);
+  color: var(--color-text-primary);
   padding: var(--space-3) var(--space-5);
   text-decoration: none;
   font-weight: 600;
@@ -835,8 +818,8 @@ html {
 }
 
 .knop-rand:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--color-accent-fill);
+  color: var(--color-accent-fill);
 }
 
 section {
@@ -854,12 +837,12 @@ section {
 
 .skill-fase {
   padding-top: var(--space-5);
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
   transition: border-color 0.4s ease;
 }
 
 .skill-fase:hover {
-  border-top-color: var(--accent);
+  border-top-color: var(--color-accent-fill);
 }
 
 .skill-fase-label {
@@ -869,7 +852,7 @@ section {
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .skill-fase-woord {
@@ -878,25 +861,25 @@ section {
   font-weight: 700;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
   margin-bottom: var(--space-3);
   transition: color 0.3s ease;
 }
 
 .skill-fase:hover .skill-fase-woord {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .skill-fase-uitleg {
   max-width: 320px;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   line-height: var(--leading-body);
   margin-bottom: var(--space-5);
 }
 
 .skill-lijst {
   list-style: none;
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .skill-lijst li {
@@ -904,10 +887,10 @@ section {
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
   font-size: var(--text-body-lg);
   font-weight: 500;
-  color: var(--text);
+  color: var(--color-text-primary);
   transition: transform 0.3s ease;
 }
 
@@ -916,7 +899,7 @@ section {
   width: 6px;
   height: 6px;
   flex-shrink: 0;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 .skill-lijst li:hover {
@@ -937,7 +920,7 @@ section {
   font-weight: 700;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .woorden-wissel {
@@ -946,7 +929,7 @@ section {
   height: 1.25em;
   overflow: hidden;
   vertical-align: bottom;
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .woorden-wissel .woord {
@@ -982,19 +965,19 @@ section {
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: var(--space-7);
   padding-top: var(--space-5);
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .about-body p {
   max-width: 62ch;
   margin-bottom: var(--space-4);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-lg);
   line-height: var(--leading-body);
 }
 
 .about-body strong {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
@@ -1016,7 +999,7 @@ section {
   grid-template-columns: 7rem minmax(0, 1fr);
   gap: var(--space-3);
   padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .tijdlijn-wanneer {
@@ -1030,20 +1013,20 @@ section {
 
 .tijdlijn-wat strong {
   display: block;
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
 .tijdlijn-wat span {
   display: block;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-sm);
   line-height: var(--leading-body-sm);
 }
 
 /* ===== Contact ===== */
 .contact-list {
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .contact-row {
@@ -1053,8 +1036,8 @@ section {
   gap: var(--space-5);
   align-items: center;
   padding: var(--space-5) 0;
-  border-bottom: 1px solid var(--border);
-  color: var(--text);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
+  color: var(--color-text-primary);
   text-decoration: none;
 }
 
@@ -1065,7 +1048,7 @@ section {
   bottom: -1px;
   width: 100%;
   height: 1px;
-  background: var(--accent);
+  background: var(--color-accent-fill);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
@@ -1077,7 +1060,7 @@ section {
 }
 
 .contact-row:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--color-accent-fill);
   outline-offset: 4px;
 }
 
@@ -1086,7 +1069,7 @@ section {
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .contact-value {
@@ -1103,12 +1086,12 @@ section {
 
 .contact-row:hover .contact-value {
   transform: translateX(0.75rem);
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .contact-row:hover .pijl {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--color-accent-fill);
+  border-color: var(--color-accent-fill);
   color: var(--color-text-inverse);
   transform: rotate(45deg);
 }
@@ -1142,7 +1125,7 @@ section {
 
 /* ===== Footer: one quiet dark row that closes the page ===== */
 footer {
-  background: var(--dark);
+  background: var(--color-surface-inverse);
   color: var(--color-text-inverse);
   padding: var(--space-5) var(--layout-margin);
 }
@@ -1186,7 +1169,7 @@ footer {
 
 .footer-nav a:hover,
 .footer-top:hover {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .footer-copyright {
@@ -1266,10 +1249,10 @@ footer {
     ),
     radial-gradient(
       circle at 80% 90%,
-      rgba(255, 133, 51, 0.2),
+      rgba(255, 107, 0, 0.2),
       transparent 50%
     ),
-    var(--dark);
+    var(--color-surface-inverse);
   color: var(--color-text-inverse);
   text-align: center;
 }
@@ -1284,12 +1267,12 @@ footer {
 
 .coming-soon-label {
   padding: var(--space-2) var(--space-3);
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: var(--border-width-hairline) solid rgba(255, 255, 255, 0.35);
   font-size: var(--text-label);
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--accent-light);
+  color: var(--color-accent-fill);
 }
 
 /* ===== Projecten: editorial work list ===== */
@@ -1307,7 +1290,7 @@ footer {
   justify-content: space-between;
   padding-bottom: var(--space-3);
   margin-bottom: var(--space-6);
-  border-bottom: 1px solid var(--text);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-strong);
   font-size: var(--text-label);
   font-weight: 600;
   letter-spacing: var(--tracking-label);
@@ -1320,12 +1303,12 @@ footer {
   width: 8px;
   height: 8px;
   margin-right: var(--space-2);
-  background: var(--accent);
+  background: var(--color-accent-fill);
   vertical-align: 1px;
 }
 
 .project-teller {
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .sectie-kop h1,
@@ -1335,19 +1318,19 @@ footer {
   font-weight: 700;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .sectie-kop p {
   max-width: 440px;
   justify-self: end;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-md);
   line-height: var(--leading-body);
 }
 
 .project-lijst {
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 /* "view all projects" button under the featured list on the homepage */
@@ -1367,8 +1350,8 @@ footer {
   gap: var(--space-5);
   align-items: center;
   padding: var(--space-5) 0;
-  border-bottom: 1px solid var(--border);
-  color: var(--text);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
+  color: var(--color-text-primary);
   text-decoration: none;
   transition: padding 0.4s ease;
 }
@@ -1381,7 +1364,7 @@ footer {
   bottom: -1px;
   width: 100%;
   height: 1px;
-  background: var(--accent);
+  background: var(--color-accent-fill);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
@@ -1393,7 +1376,7 @@ footer {
 }
 
 .project-item:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--color-accent-fill);
   outline-offset: 4px;
 }
 
@@ -1403,7 +1386,7 @@ footer {
   font-family: var(--font-display);
   font-size: var(--text-number);
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1421,12 +1404,12 @@ footer {
 
 .project-item:hover .project-titel {
   transform: translateX(0.75rem);
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .project-uitleg {
   max-width: 440px;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   line-height: var(--leading-body);
 }
 
@@ -1442,12 +1425,12 @@ footer {
   align-items: center;
   gap: var(--space-2);
   padding: var(--space-1) var(--space-2);
-  border: 1px solid var(--border);
+  border: var(--border-width-hairline) solid var(--color-border-default);
   font-size: var(--text-label);
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .status-label::before {
@@ -1458,7 +1441,7 @@ footer {
 }
 
 .status-label.is-live {
-  border-color: var(--accent);
+  border-color: var(--color-accent-fill);
   color: var(--color-text-accent);
 }
 
@@ -1469,13 +1452,13 @@ footer {
   gap: var(--space-1) var(--space-3);
   font-size: var(--text-body-sm);
   line-height: var(--leading-body-sm);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .project-tags li + li::before {
   content: "/";
   margin-right: var(--space-3);
-  color: var(--border);
+  color: var(--color-border-default);
 }
 
 .project-beeld {
@@ -1487,14 +1470,14 @@ footer {
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: var(--dark);
+  background: var(--color-surface-inverse);
 }
 
 /* Figma-style selection frame around the image on hover (same as the hero) */
 .selectie-kader {
   position: absolute;
   inset: -8px;
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
   pointer-events: none;
   opacity: 0;
   transform: scale(1.02);
@@ -1508,7 +1491,7 @@ footer {
   width: 9px;
   height: 9px;
   background: var(--color-text-inverse);
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
 }
 
 .selectie-kader i:nth-child(1) {
@@ -1549,7 +1532,7 @@ footer {
   display: block;
 }
 
-/* Wide hero screenshot: show it whole on its own navy so the band blends in */
+/* Wide hero screenshot: projectspecifieke achtergrondkleur (#222b4c, bewuste D17-uitzondering) zodat object-fit: contain aansluit */
 .project-beeld-uitsnede.licht-en-liefde-beeld {
   background: #222b4c;
 }
@@ -1573,8 +1556,8 @@ footer {
   place-items: center;
   width: var(--size-icon-button);
   height: var(--size-icon-button);
-  border: 1px solid var(--text);
-  color: var(--text);
+  border: var(--border-width-hairline) solid var(--color-border-strong);
+  color: var(--color-text-primary);
   transition:
     background 0.3s ease,
     color 0.3s ease,
@@ -1588,18 +1571,18 @@ footer {
 }
 
 .project-item:hover .pijl {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--color-accent-fill);
+  border-color: var(--color-accent-fill);
   color: var(--color-text-inverse);
   transform: rotate(45deg);
 }
 
 .project-item.is-coming-soon .project-titel {
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .project-item.is-coming-soon:hover .project-titel {
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 @media (max-width: 1100px) {
@@ -1681,13 +1664,13 @@ footer {
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text);
+  color: var(--color-text-primary);
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .nav-back:hover {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .case-hero {
@@ -1704,7 +1687,7 @@ footer {
   font-weight: 700;
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
   margin-bottom: var(--space-7);
 }
 
@@ -1713,19 +1696,19 @@ footer {
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: var(--space-7);
   padding-top: var(--space-5);
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-lead p {
   max-width: 62ch;
   margin-bottom: var(--space-4);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-lg);
   line-height: var(--leading-body);
 }
 
 .case-lead p strong {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
@@ -1739,7 +1722,7 @@ footer {
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-meta div:first-child {
@@ -1751,19 +1734,19 @@ footer {
   font-weight: 600;
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .case-meta dd {
   font-weight: 500;
   text-align: right;
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .case-media {
   margin-top: var(--space-7);
-  border: 1px solid var(--border);
-  background: var(--dark);
+  border: var(--border-width-hairline) solid var(--color-border-default);
+  background: var(--color-surface-inverse);
 }
 
 .case-media img {
@@ -1786,15 +1769,11 @@ footer {
   font-size: var(--text-display-xl);
 }
 
-.figma-sectie {
-  margin-top: 4rem;
-}
-
 .figma-kader {
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  border: var(--border-width-hairline) solid rgba(0, 0, 0, 0.1);
   background: var(--color-text-inverse);
 }
 
@@ -1805,38 +1784,8 @@ footer {
   border: 0;
 }
 
-.figma-kader.iphone-kader {
-  position: relative;
-  width: min(100%, 393px);
-  aspect-ratio: 393 / 852;
-  margin: 0 auto;
-  border: 12px solid #111820;
-  border-radius: 3.25rem;
-  background: #111820;
-  box-shadow: 0 1.5rem 3rem rgba(17, 24, 32, 0.22);
-}
-
-.figma-kader.iphone-kader::before {
-  content: "";
-  position: absolute;
-  top: 0.7rem;
-  left: 50%;
-  z-index: 2;
-  width: 7rem;
-  height: 1.55rem;
-  border-radius: 1rem;
-  background: #111820;
-  transform: translateX(-50%);
-  pointer-events: none;
-}
-
-.figma-kader.iphone-kader iframe {
-  border: 0 !important;
-  border-radius: 2.45rem;
-}
-
 .case-chapters {
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-chapter {
@@ -1844,7 +1793,7 @@ footer {
   grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.4fr);
   gap: var(--space-5);
   padding: var(--space-6) 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-chapter-num {
@@ -1852,7 +1801,7 @@ footer {
   font-family: var(--font-display);
   font-size: var(--text-number);
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .case-chapter h2 {
@@ -1861,7 +1810,7 @@ footer {
   font-weight: 700;
   line-height: var(--leading-display-md);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
   /* long Dutch compounds ("Navigatiestructuur") on narrow phones */
   hyphens: auto;
   overflow-wrap: break-word;
@@ -1870,7 +1819,7 @@ footer {
 .case-chapter-body > p {
   max-width: 62ch;
   margin-bottom: var(--space-3);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-md);
   line-height: var(--leading-body);
 }
@@ -1880,7 +1829,7 @@ footer {
 }
 
 .case-chapter-body strong {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 600;
 }
 
@@ -1900,7 +1849,7 @@ footer {
   font-size: var(--text-heading-h3);
   font-weight: 700;
   line-height: var(--leading-heading);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .case-columns h3::before {
@@ -1909,11 +1858,11 @@ footer {
   height: 6px;
   margin-top: 0.45em;
   flex-shrink: 0;
-  background: var(--accent);
+  background: var(--color-accent-fill);
 }
 
 .case-columns p {
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   font-size: var(--text-body-sm);
   line-height: var(--leading-body-sm);
 }
@@ -1942,8 +1891,8 @@ footer {
 
 .case-media figcaption {
   padding: var(--space-2) var(--space-3);
-  background: var(--primary);
-  color: var(--text-muted);
+  background: var(--color-surface-default);
+  color: var(--color-text-secondary);
   font-size: var(--text-label);
   letter-spacing: 0.04em;
 }
@@ -1952,7 +1901,7 @@ footer {
 .case-changes {
   margin-top: var(--space-5);
   list-style: none;
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-changes li {
@@ -1960,14 +1909,14 @@ footer {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4);
   padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
   font-size: var(--text-body-sm);
   line-height: var(--leading-body-sm);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .case-changes li span:last-child {
-  color: var(--text);
+  color: var(--color-text-primary);
   font-weight: 500;
 }
 
@@ -2000,71 +1949,6 @@ footer {
   }
 }
 
-/* "coming soon" block for parts of a case study that are still in progress */
-.case-soon {
-  margin-top: 2rem;
-  border: 1px dashed var(--border);
-  padding: 1.5rem;
-}
-
-.case-soon-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 1rem;
-  margin-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.case-soon-note {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.case-soon-list {
-  list-style: none;
-}
-
-.case-soon-list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--border);
-  color: var(--text-muted);
-  font-size: 0.95rem;
-}
-
-.case-soon-list li:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.case-soon-list li span:first-child {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.case-soon-list li span:first-child::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border: 1px solid var(--accent);
-}
-
-@media (max-width: 768px) {
-  .case-soon-list li {
-    flex-direction: column;
-    gap: 0.25rem;
-  }
-}
-
 .case-next {
   padding-top: 0;
 }
@@ -2072,7 +1956,7 @@ footer {
 .case-next .project-item {
   grid-template-columns: 4rem minmax(0, 1fr) var(--size-icon-button);
   grid-template-areas: none;
-  border-top: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .case-next .project-item > * {
@@ -2148,20 +2032,20 @@ footer {
 /* "more projects on the way" placeholder row at the end of the list */
 .meer-projecten {
   grid-template-columns: 4rem minmax(0, 1fr) auto;
-  border: 1px dashed var(--border);
+  border: var(--border-width-hairline) dashed var(--color-border-default);
   border-width: 0 0 1px;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .meer-projecten .project-titel {
   font-size: var(--text-display-md);
   line-height: var(--leading-display-md);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .meer-projecten:hover .project-titel {
   transform: none;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
 }
 
 .meer-projecten::after {
@@ -2211,7 +2095,7 @@ footer {
   font-size: var(--text-label);
   font-weight: 600;
   letter-spacing: var(--tracking-label);
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   cursor: pointer;
   transition: color 0.3s ease;
 }
@@ -2223,17 +2107,17 @@ footer {
   right: var(--space-2);
   bottom: 0;
   height: 2px;
-  background: var(--accent);
+  background: var(--color-accent-fill);
   transform: scaleX(0);
   transition: transform 0.3s ease;
 }
 
 .lang-switch button:hover {
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .lang-switch button[aria-pressed="true"] {
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .lang-switch button[aria-pressed="true"]::after {
@@ -2241,7 +2125,7 @@ footer {
 }
 
 .lang-switch button:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--color-accent-fill);
   outline-offset: 2px;
 }
 
@@ -2338,7 +2222,7 @@ footer {
   right: 0;
   bottom: -1px;
   height: 1px;
-  background-color: var(--accent);
+  background-color: var(--color-accent-fill);
   transform: scaleX(0);
   transform-origin: left;
   transition:
@@ -2348,7 +2232,7 @@ footer {
 
 .sectie-kop-boven.getekend::after {
   transform: scaleX(1);
-  background-color: var(--text);
+  background-color: var(--color-border-strong);
 }
 
 .lijn-hoekje {
@@ -2358,7 +2242,7 @@ footer {
   width: 7px;
   height: 7px;
   background: var(--color-text-inverse);
-  border: 1px solid var(--accent);
+  border: var(--border-width-hairline) solid var(--color-accent-fill);
   transform: scale(0);
   transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
@@ -2384,15 +2268,15 @@ footer {
 .life-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--border);
-  border-left: 1px solid var(--border);
+  border-top: var(--border-width-hairline) solid var(--color-border-default);
+  border-left: var(--border-width-hairline) solid var(--color-border-default);
 }
 
 .life-item {
   position: relative;
   padding: var(--space-5);
-  border-right: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  border-right: var(--border-width-hairline) solid var(--color-border-default);
+  border-bottom: var(--border-width-hairline) solid var(--color-border-default);
   transition: background 0.3s ease;
 }
 
@@ -2415,12 +2299,12 @@ footer {
   font-family: var(--font-display);
   font-size: var(--text-number);
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   transition: color 0.3s ease;
 }
 
 .life-item:hover .life-nummer {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 .life-item h3 {
@@ -2430,12 +2314,12 @@ footer {
   line-height: var(--leading-heading);
   letter-spacing: -0.02em;
   margin-bottom: var(--space-2);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .life-item p {
   max-width: 340px;
-  color: var(--text-muted);
+  color: var(--color-text-secondary);
   line-height: var(--leading-body);
 }
 
@@ -2447,11 +2331,11 @@ footer {
   /* D11-afwijking: 1.05 i.p.v. 0.95 zodat staartjes (p/g) op 390 px vrij blijven */
   line-height: var(--leading-display-md);
   letter-spacing: var(--tracking-display);
-  color: var(--text);
+  color: var(--color-text-primary);
 }
 
 .life-statement span {
-  color: var(--accent);
+  color: var(--color-accent-fill);
 }
 
 @media (max-width: 1000px) {
