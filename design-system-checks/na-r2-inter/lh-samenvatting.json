@@ -1,0 +1,32 @@
+{
+ "index": {
+  "runs": 3,
+  "perfRuns": [
+   97,
+   97,
+   97
+  ],
+  "perf": 97,
+  "lcp_s": 2.28,
+  "fcp_s": 1.83,
+  "tbt_ms": 50,
+  "cls": 0.039,
+  "fontReq": 3,
+  "fontKB": 70.9
+ },
+ "project-next": {
+  "runs": 3,
+  "perfRuns": [
+   46,
+   46,
+   46
+  ],
+  "perf": 46,
+  "lcp_s": 3.99,
+  "fcp_s": 1.83,
+  "tbt_ms": 5575,
+  "cls": 0.0014,
+  "fontReq": 6,
+  "fontKB": 520.1
+ }
+}
