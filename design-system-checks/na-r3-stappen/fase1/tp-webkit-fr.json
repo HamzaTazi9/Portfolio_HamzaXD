@@ -1,0 +1,1327 @@
+{
+ "gemeten": "2026-12-21T19:15:44.344Z",
+ "engine": "webkit",
+ "lang": "fr",
+ "res": {
+  "360": {
+   "index": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": "Parlons-en",
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x70.2x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [
+      "97.9x37.2x1"
+     ],
+     ".nav-back": [],
+     ".knop": [
+      "97.9x37.2x1",
+      "192.1x52x1",
+      "216.3x52x1"
+     ],
+     ".knop-rand": [
+      "155.8x52x1"
+     ],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   },
+   "projecten": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "79.3x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   },
+   "project-next": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   },
+   "project-habit-tracker": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "259.7x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "109.2x44x0"
+     ]
+    }
+   },
+   "project-s4y": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   },
+   "project-licht-en-liefde": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "194.9x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   },
+   "project-sitr": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw352/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 344,
+    "iw": 360,
+    "maten": {
+     "#navbar": [
+      "360x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "126.7x44x0"
+     ]
+    }
+   }
+  },
+  "390": {
+   "index": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": "Parlons-en",
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x70.2x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [
+      "97.9x37.2x1"
+     ],
+     ".nav-back": [],
+     ".knop": [
+      "97.9x37.2x1",
+      "192.1x52x1",
+      "216.3x52x1"
+     ],
+     ".knop-rand": [
+      "155.8x52x1"
+     ],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   },
+   "projecten": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "79.3x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   },
+   "project-next": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   },
+   "project-habit-tracker": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "259.7x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "139.2x44x0"
+     ]
+    }
+   },
+   "project-s4y": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   },
+   "project-licht-en-liefde": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "194.9x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   },
+   "project-sitr": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw382/cw66"
+    ],
+    "navOverlap": [],
+    "navRight": 374,
+    "iw": 390,
+    "maten": {
+     "#navbar": [
+      "390x65x0"
+     ],
+     ".logo": [
+      "66.2x20x0"
+     ],
+     ".lang-switch": [
+      "79.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "156.7x44x0"
+     ]
+    }
+   }
+  },
+  "768": {
+   "index": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": "Parlons-en",
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x101x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [
+      "140.5x52x1"
+     ],
+     ".nav-back": [],
+     ".knop": [
+      "140.5x52x1",
+      "192.1x52x1",
+      "216.3x52x1"
+     ],
+     ".knop-rand": [
+      "155.8x52x1"
+     ],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   },
+   "projecten": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "79.3x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   },
+   "project-next": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   },
+   "project-habit-tracker": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "259.7x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "517.2x44x0"
+     ]
+    }
+   },
+   "project-s4y": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   },
+   "project-licht-en-liefde": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "194.9x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   },
+   "project-sitr": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw760/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 736,
+    "iw": 768,
+    "maten": {
+     "#navbar": [
+      "768x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "534.7x44x0"
+     ]
+    }
+   }
+  },
+  "1280": {
+   "index": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": "Parlons-en",
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x101x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [
+      "140.5x52x1"
+     ],
+     ".nav-back": [],
+     ".knop": [
+      "140.5x52x1",
+      "192.1x52x1",
+      "216.3x52x1"
+     ],
+     ".knop-rand": [
+      "155.8x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "projecten": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "79.3x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-next": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-habit-tracker": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "259.7x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-s4y": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-licht-en-liefde": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "194.9x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-sitr": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1272/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1248,
+    "iw": 1280,
+    "maten": {
+     "#navbar": [
+      "1280x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   }
+  },
+  "1440": {
+   "index": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": "Parlons-en",
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x101x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [
+      "140.5x52x1"
+     ],
+     ".nav-back": [],
+     ".knop": [
+      "140.5x52x1",
+      "192.1x52x1",
+      "216.3x52x1"
+     ],
+     ".knop-rand": [
+      "155.8x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "projecten": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "79.3x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-next": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-habit-tracker": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "259.7x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-s4y": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "209.8x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-licht-en-liefde": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [
+      "194.9x52x1"
+     ],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   },
+   "project-sitr": {
+    "geladen": {
+     "css": true,
+     "lang": "fr",
+     "cta": null,
+     "inter": true
+    },
+    "breed": [
+     "a.logo \"Hamza\" sw1432/cw93"
+    ],
+    "navOverlap": [],
+    "navRight": 1388,
+    "iw": 1440,
+    "maten": {
+     "#navbar": [
+      "1440x94x0"
+     ],
+     ".logo": [
+      "92.7x28x0"
+     ],
+     ".lang-switch": [
+      "111.8x20x0"
+     ],
+     ".nav-actions .knop": [],
+     ".nav-back": [
+      "156.1x12x1"
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      "191.4x52x1"
+     ],
+     ".footer-logo": [
+      "92.7x44x0"
+     ]
+    }
+   }
+  }
+ }
+}

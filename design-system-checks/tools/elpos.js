@@ -16,7 +16,7 @@ function grab() {
 }
 (async () => {
   const widths = (process.argv[3] || "390,768,1280,1440").split(",").map(Number);
-  const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined });
+  const browser = await (require("playwright")[process.env.ENGINE || "chromium"]).launch(process.env.ENGINE && process.env.ENGINE !== "chromium" ? {} : { executablePath: process.env.CHROME || undefined });
   const res = {};
   for (const w of widths) {
     res[w] = {};

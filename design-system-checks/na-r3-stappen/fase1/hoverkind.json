@@ -1,0 +1,627 @@
+{
+ "gemeten": "2026-12-21T19:10:29.261Z",
+ "res": [
+  {
+   "p": "index",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h3.project-titel",
+    "img",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".project-item",
+   "i": 1,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h3.project-titel",
+    "img.habit-tracker-preview",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".project-item",
+   "i": 2,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h3.project-titel",
+    "img",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".contact-row",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "span.contact-value",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".contact-row",
+   "i": 1,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "span.contact-value",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".contact-row",
+   "i": 2,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "span.contact-value",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".skill-fase",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "div.skill-fase",
+    "h3.skill-fase-woord",
+    "li"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".skill-fase",
+   "i": 1,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "div.skill-fase",
+    "h3.skill-fase-woord",
+    "li"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".skill-fase",
+   "i": 2,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "div.skill-fase",
+    "h3.skill-fase-woord",
+    "li"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".life-item",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 2,
+   "visueel": [
+    "span.life-nummer",
+    "span.selectie-kader"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".life-item",
+   "i": 1,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 2,
+   "visueel": [
+    "span.life-nummer",
+    "span.selectie-kader"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".life-item",
+   "i": 2,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 2,
+   "visueel": [
+    "span.life-nummer",
+    "span.selectie-kader"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".nav-links a",
+   "i": 0,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 1,
+   "visueel": [
+    "a"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".nav-links a",
+   "i": 1,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 1,
+   "visueel": [
+    "a"
+   ]
+  },
+  {
+   "p": "index",
+   "s": ".nav-links a",
+   "i": 2,
+   "doc": [
+    6197,
+    6197
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 1,
+   "visueel": [
+    "a"
+   ]
+  },
+  {
+   "p": "projecten",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    3782,
+    3782
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h2.project-titel",
+    "img",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "projecten",
+   "s": ".project-item",
+   "i": 1,
+   "doc": [
+    3782,
+    3782
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h2.project-titel",
+    "img.habit-tracker-preview",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "projecten",
+   "s": ".project-item",
+   "i": 2,
+   "doc": [
+    3782,
+    3782
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 6,
+   "visueel": [
+    "h2.project-titel",
+    "img",
+    "span.selectie-kader",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "projecten",
+   "s": ".meer-projecten",
+   "i": 0,
+   "doc": [
+    3782,
+    3782
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 0,
+   "visueel": []
+  },
+  {
+   "p": "projecten",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    3782,
+    3782
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  },
+  {
+   "p": "project-next",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    6071,
+    6071
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-next",
+   "s": ".case-next",
+   "i": 0,
+   "doc": [
+    6071,
+    6071
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-next",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    6071,
+    6071
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  },
+  {
+   "p": "project-habit-tracker",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    3389,
+    3389
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-habit-tracker",
+   "s": ".case-next",
+   "i": 0,
+   "doc": [
+    3389,
+    3389
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-habit-tracker",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    3389,
+    3389
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 1,
+   "visueel": [
+    "a.footer-top"
+   ]
+  },
+  {
+   "p": "project-s4y",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    4352,
+    4352
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-s4y",
+   "s": ".case-next",
+   "i": 0,
+   "doc": [
+    4352,
+    4352
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-s4y",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    4352,
+    4352
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  },
+  {
+   "p": "project-licht-en-liefde",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    5145,
+    5145
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-licht-en-liefde",
+   "s": ".case-next",
+   "i": 0,
+   "doc": [
+    5145,
+    5145
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-licht-en-liefde",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    5145,
+    5145
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  },
+  {
+   "p": "project-sitr",
+   "s": ".project-item",
+   "i": 0,
+   "doc": [
+    2027,
+    2027
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-sitr",
+   "s": ".case-next",
+   "i": 0,
+   "doc": [
+    2027,
+    2027
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 4,
+   "visueel": [
+    "h2.project-titel",
+    "span.pijl",
+    "svg",
+    "path"
+   ]
+  },
+  {
+   "p": "project-sitr",
+   "s": ".footer-top",
+   "i": 0,
+   "doc": [
+    2027,
+    2027
+   ],
+   "sib": "gelijk",
+   "layout": [],
+   "aantalVisueel": 3,
+   "visueel": [
+    "a.footer-top",
+    "span"
+   ]
+  }
+ ]
+}
