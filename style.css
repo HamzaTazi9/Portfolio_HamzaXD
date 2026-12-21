@@ -95,6 +95,11 @@
   --leading-body-sm: 1.5;
   --tracking-display: -0.03em;
   --tracking-label: 0.12em;
+  --tracking-logo: -0.035em;
+  --leading-ui: 1; /* Figma: Nav, Button, Number, Logo en Label hebben regelhoogte 100% */
+
+  /* Semantic: navbar (gemeten op b167424/ea19897: 93,8 px desktop, 65 px mobiel, incl. 1 px rand) */
+  --nav-height: 94px;
 
 }
 
@@ -140,6 +145,8 @@ html {
   max-width: var(--layout-container-max);
   margin: 0 auto;
   padding: var(--space-4) var(--layout-margin);
+  /* houdt de navbar op de gemeten hoogte nu het logo regelhoogte 1 heeft (zonder dit krimpt hij 17 px) */
+  min-height: calc(var(--nav-height) - var(--border-width-hairline));
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -151,7 +158,8 @@ html {
   font-weight: var(--weight-bold);
   color: var(--color-text-primary);
   text-decoration: none;
-  letter-spacing: -1px;
+  letter-spacing: var(--tracking-logo);
+  line-height: var(--leading-ui);
   transition: transform 0.3s;
 }
 
@@ -1158,7 +1166,8 @@ footer {
   font-family: var(--font-display);
   font-size: var(--text-logo);
   font-weight: var(--weight-bold);
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking-logo);
+  line-height: var(--leading-ui);
   text-transform: none;
   color: var(--color-text-inverse);
   text-decoration: none;
@@ -2137,6 +2146,10 @@ footer {
 }
 
 @media (max-width: 480px) {
+  :root {
+    --nav-height: 65px;
+  }
+
   .nav-container {
     padding: var(--space-3);
   }
