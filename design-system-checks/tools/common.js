@@ -1,5 +1,6 @@
 // Gedeelde instellingen voor de design-system-checks (Playwright, Chromium)
-const PAGES = ["index", "projecten", "project-next", "project-habit-tracker", "project-s4y", "project-licht-en-liefde", "project-sitr"];
+const ALL = ["index", "projecten", "project-next", "project-habit-tracker", "project-s4y", "project-licht-en-liefde", "project-sitr"];
+const PAGES = process.env.ONLYPAGES ? process.env.ONLYPAGES.split(",") : ALL;
 const WIDTHS = [1440, 1280, 768, 390];
 const BASE = process.env.BASE || "http://localhost:5599";
 const BLOCK = /googletagmanager|google-analytics|contentsquare|_vercel|clarity|doubleclick/i;

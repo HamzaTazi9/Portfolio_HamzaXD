@@ -5,7 +5,7 @@ const fs = require("fs");
 const { PAGES, openPage } = require("./common");
 
 function collect() {
-  const props = { fontSize: {}, lineHeight: {}, letterSpacing: {}, fontWeight: {}, fontFamily: {}, color: {}, backgroundColor: {}, borderColor: {}, borderRadius: {}, spacing: {} };
+  const props = { fontSize: {}, lineHeight: {}, letterSpacing: {}, lineHeightRatio: {}, letterSpacingEm: {}, fontWeight: {}, fontFamily: {}, color: {}, backgroundColor: {}, borderColor: {}, borderRadius: {}, spacing: {} };
   const add = (p, v, el) => {
     const o = (props[p][v] = props[p][v] || { n: 0, ex: [] });
     o.n++;
@@ -25,6 +25,10 @@ function collect() {
       add("fontSize", px(cs.fontSize) + "px", el);
       add("lineHeight", cs.lineHeight === "normal" ? "normal" : px(cs.lineHeight) + "px", el);
       add("letterSpacing", cs.letterSpacing === "normal" ? "0" : px(cs.letterSpacing) + "px", el);
+      // verhoudingen (ronde 2): regelhoogte / font-size (2 decimalen) en letter-spacing / font-size in em (3 decimalen)
+      const fsz = parseFloat(cs.fontSize);
+      add("lineHeightRatio", cs.lineHeight === "normal" ? "normal" : (parseFloat(cs.lineHeight) / fsz).toFixed(2), el);
+      add("letterSpacingEm", cs.letterSpacing === "normal" ? "0.000" : (parseFloat(cs.letterSpacing) / fsz).toFixed(3), el);
       add("fontWeight", cs.fontWeight, el);
       add("fontFamily", cs.fontFamily.split(",")[0].replace(/["']/g, "").trim(), el);
       add("color", cs.color, el);
