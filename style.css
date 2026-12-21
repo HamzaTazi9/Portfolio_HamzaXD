@@ -2126,6 +2126,7 @@ footer {
   line-height: var(--leading-ui);
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
+  text-transform: uppercase; /* tekst NL/EN/FR staat al in hoofdletters: geen zichtbaar verschil */
   color: var(--color-text-secondary);
   cursor: pointer;
   transition: color 0.3s ease;
