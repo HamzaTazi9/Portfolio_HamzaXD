@@ -22,7 +22,7 @@
   --color-text-primary: var(--color-black-950);
   --color-text-secondary: var(--color-grey-600);
   --color-text-inverse: var(--color-white);
-  --color-text-accent: var(--color-orange-700); /* D15, nog niet toegepast */
+  --color-text-accent: var(--color-orange-700); /* D15: kleine accenttekst op wit (contrast 5,26:1) */
   --color-text-on-accent: var(--color-black-950);
   --color-surface-default: var(--color-white);
   --color-surface-inverse: var(--color-black-950);
