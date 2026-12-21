@@ -107,6 +107,7 @@
 body {
   font-family: var(--font-body);
   font-size: var(--text-body-md);
+  font-weight: var(--weight-regular); /* Figma Body: Inter 400 (was impliciet 400) */
   background: var(--color-surface-default);
   color: var(--color-text-primary);
   line-height: var(--leading-body);

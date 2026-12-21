@@ -1,0 +1,7203 @@
+{
+ "gemeten": "2026-12-21T19:32:28.409Z",
+ "summary": {
+  "390": {
+   "fontSize": 8,
+   "lineHeight": 13,
+   "letterSpacing": 8,
+   "lineHeightRatio": 7,
+   "letterSpacingEm": 5,
+   "fontWeight": 4,
+   "fontFamily": 2,
+   "color": 6,
+   "backgroundColor": 5,
+   "borderColor": 6,
+   "borderRadius": 0,
+   "spacing": 13,
+   "overflowPages": []
+  },
+  "1440": {
+   "fontSize": 10,
+   "lineHeight": 16,
+   "letterSpacing": 8,
+   "lineHeightRatio": 7,
+   "letterSpacingEm": 5,
+   "fontWeight": 4,
+   "fontFamily": 2,
+   "color": 6,
+   "backgroundColor": 5,
+   "borderColor": 6,
+   "borderRadius": 0,
+   "spacing": 14,
+   "overflowPages": []
+  }
+ },
+ "overflow": {
+  "390": {
+   "index": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "projecten": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "project-next": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "project-habit-tracker": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "project-s4y": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "project-licht-en-liefde": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   },
+   "project-sitr": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "hasOverflow": false
+   }
+  },
+  "1440": {
+   "index": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "projecten": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "project-next": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "project-habit-tracker": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "project-s4y": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "project-licht-en-liefde": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   },
+   "project-sitr": {
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "hasOverflow": false
+   }
+  }
+ },
+ "result": {
+  "390": {
+   "index": {
+    "fontSize": {
+     "20px": {
+      "n": 8,
+      "ex": [
+       "a.logo",
+       "h3",
+       "span.contact-value"
+      ]
+     },
+     "12px": {
+      "n": 31,
+      "ex": [
+       "button",
+       "a.knop",
+       "span"
+      ]
+     },
+     "40px": {
+      "n": 13,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     },
+     "18px": {
+      "n": 24,
+      "ex": [
+       "p.hero-uitleg",
+       "strong",
+       "li"
+      ]
+     },
+     "14px": {
+      "n": 23,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span"
+      ]
+     },
+     "16px": {
+      "n": 17,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "p.skill-fase-uitleg"
+      ]
+     },
+     "28px": {
+      "n": 8,
+      "ex": [
+       "span",
+       "span.woord",
+       "p.life-statement"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 29,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "19.2px": {
+      "n": 1,
+      "ex": [
+       "a.knop"
+      ]
+     },
+     "42px": {
+      "n": 13,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     },
+     "16.8px": {
+      "n": 1,
+      "ex": [
+       "b"
+      ]
+     },
+     "28.8px": {
+      "n": 24,
+      "ex": [
+       "p.hero-uitleg",
+       "strong",
+       "li"
+      ]
+     },
+     "14px": {
+      "n": 10,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.project-nummer"
+      ]
+     },
+     "21px": {
+      "n": 13,
+      "ex": [
+       "span",
+       "li"
+      ]
+     },
+     "25.6px": {
+      "n": 17,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "p.skill-fase-uitleg"
+      ]
+     },
+     "29.4px": {
+      "n": 7,
+      "ex": [
+       "span",
+       "span.woord",
+       "p.life-statement"
+      ]
+     },
+     "24px": {
+      "n": 7,
+      "ex": [
+       "h3",
+       "span.contact-value"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 72,
+      "ex": [
+       "a.knop",
+       "p.hero-uitleg",
+       "strong"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 30,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "-1.2px": {
+      "n": 13,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     },
+     "-0.8px": {
+      "n": 7,
+      "ex": [
+       "span",
+       "span.woord",
+       "p.life-statement"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 41,
+      "ex": [
+       "a.logo",
+       "button",
+       "span"
+      ]
+     },
+     "1.60": {
+      "n": 42,
+      "ex": [
+       "a.knop",
+       "p.hero-uitleg",
+       "strong"
+      ]
+     },
+     "1.05": {
+      "n": 20,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     },
+     "1.40": {
+      "n": 1,
+      "ex": [
+       "b"
+      ]
+     },
+     "1.50": {
+      "n": 13,
+      "ex": [
+       "span",
+       "li"
+      ]
+     },
+     "1.20": {
+      "n": 7,
+      "ex": [
+       "h3",
+       "span.contact-value"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 30,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "0.000": {
+      "n": 72,
+      "ex": [
+       "a.knop",
+       "p.hero-uitleg",
+       "strong"
+      ]
+     },
+     "-0.030": {
+      "n": 20,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 30,
+      "ex": [
+       "p.hero-uitleg",
+       "span",
+       "p"
+      ]
+     },
+     "500": {
+      "n": 23,
+      "ex": [
+       "span.project-nummer",
+       "li",
+       "span.life-nummer"
+      ]
+     },
+     "600": {
+      "n": 42,
+      "ex": [
+       "button",
+       "a.knop",
+       "span"
+      ]
+     },
+     "700": {
+      "n": 29,
+      "ex": [
+       "a.logo",
+       "span",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 36,
+      "ex": [
+       "a.logo",
+       "span",
+       "h2"
+      ]
+     },
+     "Inter": {
+      "n": 88,
+      "ex": [
+       "button",
+       "a.knop",
+       "span"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 67,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.knop"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 36,
+      "ex": [
+       "button",
+       "p.hero-uitleg",
+       "span"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "span.hero-rol-plus",
+       "span",
+       "span.woord"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "b",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 5,
+      "ex": [
+       "span.status-label",
+       "span.tijdlijn-wanneer"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 14,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 47,
+      "ex": [
+       "i",
+       "section.hero",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 4,
+      "ex": [
+       "div.project-beeld-uitsnede",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 39,
+      "ex": [
+       "nav",
+       "div.project-lijst",
+       "a.project-item"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 61,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "a.knop"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 4,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 5,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 111,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "a.knop"
+      ]
+     },
+     "8px": {
+      "n": 43,
+      "ex": [
+       "a.logo",
+       "a.knop",
+       "span.hero-positie"
+      ]
+     },
+     "1.6px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot",
+       "span.typ-cursor"
+      ]
+     },
+     "4px": {
+      "n": 63,
+      "ex": [
+       "button",
+       "span.hero-positie",
+       "p.hero-rol"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.hero"
+      ]
+     },
+     "32px": {
+      "n": 64,
+      "ex": [
+       "section.hero",
+       "p.hero-rol",
+       "h1.slogan"
+      ]
+     },
+     "96px": {
+      "n": 11,
+      "ex": [
+       "section.hero",
+       "section.reveal"
+      ]
+     },
+     "48px": {
+      "n": 2,
+      "ex": [
+       "p.hero-uitleg",
+       "div.alle-projecten"
+      ]
+     },
+     "64px": {
+      "n": 11,
+      "ex": [
+       "div.sectie-kop",
+       "p.life-statement"
+      ]
+     },
+     "24px": {
+      "n": 21,
+      "ex": [
+       "div.sectie-kop",
+       "span.skill-fase-label",
+       "p"
+      ]
+     },
+     "20px": {
+      "n": 5,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "12px": {
+      "n": 3,
+      "ex": [
+       "span.project-nummer"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "projecten": {
+    "fontSize": {
+     "20px": {
+      "n": 3,
+      "ex": [
+       "a.logo",
+       "span.project-nummer",
+       "h2.project-titel"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "40px": {
+      "n": 7,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "14px": {
+      "n": 24,
+      "ex": [
+       "span.project-nummer",
+       "li",
+       "span.case-chapter-num"
+      ]
+     },
+     "28px": {
+      "n": 6,
+      "ex": [
+       "h2",
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "span.project-nummer"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "42px": {
+      "n": 7,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "14px": {
+      "n": 10,
+      "ex": [
+       "span.project-nummer",
+       "span.case-chapter-num"
+      ]
+     },
+     "21px": {
+      "n": 14,
+      "ex": [
+       "li"
+      ]
+     },
+     "24px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "29.4px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 42,
+      "ex": [
+       "p",
+       "span.project-nummer",
+       "p.project-uitleg"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-1.2px": {
+      "n": 7,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "-0.8px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 32,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "1.05": {
+      "n": 12,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "1.60": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "1.50": {
+      "n": 14,
+      "ex": [
+       "li"
+      ]
+     },
+     "1.20": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 12,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "0.000": {
+      "n": 42,
+      "ex": [
+       "p",
+       "span.project-nummer",
+       "p.project-uitleg"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 30,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "li"
+      ]
+     },
+     "500": {
+      "n": 11,
+      "ex": [
+       "span.project-nummer",
+       "span.case-chapter-num"
+      ]
+     },
+     "600": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 15,
+      "ex": [
+       "a.logo",
+       "h1",
+       "h2.project-titel"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 26,
+      "ex": [
+       "a.logo",
+       "h1",
+       "span.project-nummer"
+      ]
+     },
+     "Inter": {
+      "n": 49,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 29,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 32,
+      "ex": [
+       "button",
+       "p",
+       "span.project-nummer"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 4,
+      "ex": [
+       "span.status-label",
+       "span.project-nummer"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 26,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 6,
+      "ex": [
+       "div.project-beeld-uitsnede",
+       "div.coming-soon-visual",
+       "footer"
+      ]
+     },
+     "rgb(34, 43, 76)": {
+      "n": 1,
+      "ex": [
+       "div.project-beeld-uitsnede"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 17,
+      "ex": [
+       "nav",
+       "div.project-lijst",
+       "a.project-item"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 35,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgba(255, 255, 255, 0.35)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 59,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "a.project-item"
+      ]
+     },
+     "8px": {
+      "n": 42,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "a.footer-logo"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 40,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "span.project-nummer"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.projects-page"
+      ]
+     },
+     "32px": {
+      "n": 32,
+      "ex": [
+       "section.projects-page",
+       "div.sectie-kop-boven",
+       "a.project-item"
+      ]
+     },
+     "96px": {
+      "n": 3,
+      "ex": [
+       "section.projects-page",
+       "section.reveal"
+      ]
+     },
+     "64px": {
+      "n": 2,
+      "ex": [
+       "div.sectie-kop"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop",
+       "div.footer-content"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "12px": {
+      "n": 12,
+      "ex": [
+       "span.project-nummer",
+       "span.coming-soon-label",
+       "span.case-chapter-num"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "project-next": {
+    "fontSize": {
+     "20px": {
+      "n": 4,
+      "ex": [
+       "a.logo",
+       "h3"
+      ]
+     },
+     "12px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 19,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 24,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "28px": {
+      "n": 7,
+      "ex": [
+       "h2",
+       "a.footer-logo"
+      ]
+     },
+     "40px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 8,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 24,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "29.4px": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "19.2px": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "42px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 49,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-0.8px": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "0.5px": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-1.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 29,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "1.60": {
+      "n": 30,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 7,
+      "ex": [
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "1.20": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 8,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 49,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 22,
+      "ex": [
+       "p",
+       "figcaption",
+       "span"
+      ]
+     },
+     "500": {
+      "n": 14,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 32,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 13,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 19,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 62,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 36,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 36,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 1,
+      "ex": [
+       "span.status-label"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 10,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 6,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 25,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0.1)": {
+      "n": 2,
+      "ex": [
+       "div.figma-kader",
+       "iframe"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 72,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "div.hero-buttons"
+      ]
+     },
+     "8px": {
+      "n": 28,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 49,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "dt"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "32px": {
+      "n": 36,
+      "ex": [
+       "section.case-hero",
+       "h1.case-title",
+       "div.case-intro"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-intro"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 6,
+      "ex": [
+       "p",
+       "div.case-columns",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 1,
+      "ex": [
+       "figure.case-media"
+      ]
+     },
+     "12px": {
+      "n": 6,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "project-habit-tracker": {
+    "fontSize": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 20,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 6,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 19,
+      "ex": [
+       "dd",
+       "span",
+       "p"
+      ]
+     },
+     "28px": {
+      "n": 5,
+      "ex": [
+       "h2",
+       "a.footer-logo"
+      ]
+     },
+     "40px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 6,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 19,
+      "ex": [
+       "dd",
+       "span",
+       "p"
+      ]
+     },
+     "19.2px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "29.4px": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     },
+     "42px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 28,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "0.5px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-0.8px": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     },
+     "-1.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 26,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "1.60": {
+      "n": 24,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 5,
+      "ex": [
+       "h2",
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 6,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 28,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 14,
+      "ex": [
+       "p",
+       "figcaption",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 8,
+      "ex": [
+       "dd",
+       "span",
+       "span.case-chapter-num"
+      ]
+     },
+     "600": {
+      "n": 26,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 8,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 12,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 44,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 22,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 26,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 1,
+      "ex": [
+       "span.status-label"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 6,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "a.footer-top"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 8,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 3,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 15,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 53,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "div.hero-buttons"
+      ]
+     },
+     "8px": {
+      "n": 16,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "figcaption"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 39,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "dt"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "32px": {
+      "n": 28,
+      "ex": [
+       "section.case-hero",
+       "h1.case-title",
+       "div.case-intro"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-intro"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 4,
+      "ex": [
+       "p",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 1,
+      "ex": [
+       "div.case-media-grid"
+      ]
+     },
+     "12px": {
+      "n": 4,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "project-s4y": {
+    "fontSize": {
+     "20px": {
+      "n": 9,
+      "ex": [
+       "a.logo",
+       "h3"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 23,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "28px": {
+      "n": 6,
+      "ex": [
+       "h2",
+       "a.footer-logo"
+      ]
+     },
+     "40px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 7,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "29.4px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 8,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "42px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 50,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-0.8px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "-1.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 28,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "1.60": {
+      "n": 19,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 6,
+      "ex": [
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "1.20": {
+      "n": 8,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 16,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 7,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 50,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 19,
+      "ex": [
+       "p",
+       "span",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 13,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 29,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 17,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 22,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 56,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 37,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 32,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 1,
+      "ex": [
+       "span.status-label"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 6,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 20,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 54,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "div.hero-buttons"
+      ]
+     },
+     "8px": {
+      "n": 39,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 48,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "dt"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "32px": {
+      "n": 31,
+      "ex": [
+       "section.case-hero",
+       "h1.case-title",
+       "div.case-intro"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-intro"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 11,
+      "ex": [
+       "p",
+       "div.case-columns",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 1,
+      "ex": [
+       "figure.case-media"
+      ]
+     },
+     "12px": {
+      "n": 5,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "project-licht-en-liefde": {
+    "fontSize": {
+     "20px": {
+      "n": 4,
+      "ex": [
+       "a.logo",
+       "h3"
+      ]
+     },
+     "12px": {
+      "n": 20,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 18,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "28px": {
+      "n": 6,
+      "ex": [
+       "h2",
+       "a.footer-logo"
+      ]
+     },
+     "40px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 7,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "29.4px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "19.2px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "42px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 40,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-0.8px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "0.5px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-1.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 27,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "1.60": {
+      "n": 21,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 6,
+      "ex": [
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "1.20": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 7,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 40,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 18,
+      "ex": [
+       "p",
+       "figcaption",
+       "span"
+      ]
+     },
+     "500": {
+      "n": 12,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 27,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 12,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 17,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 52,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 30,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 31,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 9,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 4,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 22,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0.1)": {
+      "n": 2,
+      "ex": [
+       "div.figma-kader",
+       "iframe"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 57,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "div.hero-buttons"
+      ]
+     },
+     "8px": {
+      "n": 26,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 46,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "dt"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "32px": {
+      "n": 34,
+      "ex": [
+       "section.case-hero",
+       "h1.case-title",
+       "div.case-intro"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-intro"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 6,
+      "ex": [
+       "p",
+       "div.case-columns",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 1,
+      "ex": [
+       "figure.case-media"
+      ]
+     },
+     "12px": {
+      "n": 5,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   },
+   "project-sitr": {
+    "fontSize": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 17,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 2,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 1,
+      "ex": [
+       "a.knop-rand"
+      ]
+     },
+     "16px": {
+      "n": 2,
+      "ex": [
+       "dd",
+       "p.project-uitleg"
+      ]
+     },
+     "40px": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeight": {
+     "20px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "12px": {
+      "n": 17,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 2,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 1,
+      "ex": [
+       "a.knop-rand"
+      ]
+     },
+     "25.6px": {
+      "n": 2,
+      "ex": [
+       "dd",
+       "p.project-uitleg"
+      ]
+     },
+     "42px": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "28px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 5,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop-rand"
+      ]
+     },
+     "-0.7px": {
+      "n": 1,
+      "ex": [
+       "a.logo"
+      ]
+     },
+     "1.4px": {
+      "n": 17,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-1.2px": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "-1px": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 20,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "1.60": {
+      "n": 4,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 17,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 3,
+      "ex": [
+       "h1.case-title",
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 5,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop-rand"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 2,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 1,
+      "ex": [
+       "dd"
+      ]
+     },
+     "600": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 5,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.coming-soon-name"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 5,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.coming-soon-name"
+      ]
+     },
+     "Inter": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 9,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 8,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 6,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 3,
+      "ex": [
+       "figure.case-media",
+       "div.coming-soon-visual",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 7,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(255, 255, 255, 0.35)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "16px": {
+      "n": 24,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "div.hero-buttons"
+      ]
+     },
+     "8px": {
+      "n": 12,
+      "ex": [
+       "a.logo",
+       "span.status-label",
+       "a.footer-logo"
+      ]
+     },
+     "1.6px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 29,
+      "ex": [
+       "button",
+       "div.sectie-kop-boven",
+       "dt"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "32px": {
+      "n": 16,
+      "ex": [
+       "section.case-hero",
+       "h1.case-title",
+       "div.case-intro"
+      ]
+     },
+     "96px": {
+      "n": 2,
+      "ex": [
+       "section.case-hero",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-intro"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 1,
+      "ex": [
+       "figure.case-media"
+      ]
+     },
+     "12px": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     },
+     "2.2px": {
+      "n": 1,
+      "ex": [
+       "span.logo-dot"
+      ]
+     }
+    }
+   }
+  },
+  "1440": {
+   "index": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "14px": {
+      "n": 28,
+      "ex": [
+       "a",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "12px": {
+      "n": 30,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "104px": {
+      "n": 3,
+      "ex": [
+       "span"
+      ]
+     },
+     "18px": {
+      "n": 24,
+      "ex": [
+       "p.hero-uitleg",
+       "strong",
+       "li"
+      ]
+     },
+     "72px": {
+      "n": 17,
+      "ex": [
+       "h2",
+       "h3.project-titel",
+       "h3.skill-fase-woord"
+      ]
+     },
+     "16px": {
+      "n": 17,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "p.skill-fase-uitleg"
+      ]
+     },
+     "20px": {
+      "n": 4,
+      "ex": [
+       "h3"
+      ]
+     },
+     "40px": {
+      "n": 3,
+      "ex": [
+       "span.contact-value"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "14px": {
+      "n": 15,
+      "ex": [
+       "a",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "12px": {
+      "n": 29,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "109.2px": {
+      "n": 3,
+      "ex": [
+       "span"
+      ]
+     },
+     "16.8px": {
+      "n": 1,
+      "ex": [
+       "b"
+      ]
+     },
+     "28.8px": {
+      "n": 24,
+      "ex": [
+       "p.hero-uitleg",
+       "strong",
+       "li"
+      ]
+     },
+     "21px": {
+      "n": 13,
+      "ex": [
+       "span",
+       "li"
+      ]
+     },
+     "68.4px": {
+      "n": 15,
+      "ex": [
+       "h2",
+       "h3.project-titel",
+       "h3.skill-fase-woord"
+      ]
+     },
+     "25.6px": {
+      "n": 17,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "p.skill-fase-uitleg"
+      ]
+     },
+     "24px": {
+      "n": 4,
+      "ex": [
+       "h3"
+      ]
+     },
+     "75.6px": {
+      "n": 2,
+      "ex": [
+       "p.life-statement",
+       "span"
+      ]
+     },
+     "42px": {
+      "n": 3,
+      "ex": [
+       "span.contact-value"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 73,
+      "ex": [
+       "a",
+       "a.knop",
+       "p.hero-uitleg"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 30,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "-3.1px": {
+      "n": 3,
+      "ex": [
+       "span"
+      ]
+     },
+     "-2.2px": {
+      "n": 17,
+      "ex": [
+       "h2",
+       "h3.project-titel",
+       "h3.skill-fase-woord"
+      ]
+     },
+     "-1.2px": {
+      "n": 3,
+      "ex": [
+       "span.contact-value"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 46,
+      "ex": [
+       "a.logo",
+       "a",
+       "button"
+      ]
+     },
+     "1.05": {
+      "n": 8,
+      "ex": [
+       "span",
+       "p.life-statement",
+       "span.contact-value"
+      ]
+     },
+     "1.40": {
+      "n": 1,
+      "ex": [
+       "b"
+      ]
+     },
+     "1.60": {
+      "n": 41,
+      "ex": [
+       "p.hero-uitleg",
+       "strong",
+       "p"
+      ]
+     },
+     "1.50": {
+      "n": 13,
+      "ex": [
+       "span",
+       "li"
+      ]
+     },
+     "0.95": {
+      "n": 15,
+      "ex": [
+       "h2",
+       "h3.project-titel",
+       "h3.skill-fase-woord"
+      ]
+     },
+     "1.20": {
+      "n": 4,
+      "ex": [
+       "h3"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.000": {
+      "n": 73,
+      "ex": [
+       "a",
+       "a.knop",
+       "p.hero-uitleg"
+      ]
+     },
+     "0.120": {
+      "n": 30,
+      "ex": [
+       "button",
+       "span",
+       "span.hero-rol-plus"
+      ]
+     },
+     "-0.030": {
+      "n": 23,
+      "ex": [
+       "span",
+       "h2",
+       "h3.project-titel"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 30,
+      "ex": [
+       "p.hero-uitleg",
+       "span",
+       "p"
+      ]
+     },
+     "500": {
+      "n": 27,
+      "ex": [
+       "a",
+       "span.project-nummer",
+       "li"
+      ]
+     },
+     "600": {
+      "n": 42,
+      "ex": [
+       "button",
+       "a.knop",
+       "span"
+      ]
+     },
+     "700": {
+      "n": 29,
+      "ex": [
+       "a.logo",
+       "span",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 36,
+      "ex": [
+       "a.logo",
+       "span",
+       "h2"
+      ]
+     },
+     "Inter": {
+      "n": 92,
+      "ex": [
+       "a",
+       "button",
+       "a.knop"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 67,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.knop"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 40,
+      "ex": [
+       "a",
+       "button",
+       "p.hero-uitleg"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "span.hero-rol-plus",
+       "span",
+       "span.woord"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "b",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 5,
+      "ex": [
+       "span.status-label",
+       "span.tijdlijn-wanneer"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 14,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 47,
+      "ex": [
+       "i",
+       "section.hero",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 4,
+      "ex": [
+       "div.project-beeld-uitsnede",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 39,
+      "ex": [
+       "nav",
+       "div.project-lijst",
+       "a.project-item"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 61,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "a.knop"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 7,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 5,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 21,
+      "ex": [
+       "div.nav-container",
+       "div.hero-tekst",
+       "section.reveal"
+      ]
+     },
+     "24px": {
+      "n": 8,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "span.skill-fase-label"
+      ]
+     },
+     "32px": {
+      "n": 83,
+      "ex": [
+       "div.nav-container",
+       "ul.nav-links",
+       "a.knop"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 59,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "span.hero-positie"
+      ]
+     },
+     "8px": {
+      "n": 43,
+      "ex": [
+       "button",
+       "span.hero-positie",
+       "p.hero-rol"
+      ]
+     },
+     "16px": {
+      "n": 96,
+      "ex": [
+       "a.knop",
+       "div.hero-buttons",
+       "a.knop-rand"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.hero"
+      ]
+     },
+     "96px": {
+      "n": 12,
+      "ex": [
+       "section.hero",
+       "section.reveal",
+       "p.life-statement"
+      ]
+     },
+     "4.2px": {
+      "n": 1,
+      "ex": [
+       "span.typ-cursor"
+      ]
+     },
+     "48px": {
+      "n": 9,
+      "ex": [
+       "p.hero-uitleg",
+       "div.sectie-kop-boven",
+       "div.alle-projecten"
+      ]
+     },
+     "64px": {
+      "n": 14,
+      "ex": [
+       "div.sectie-kop",
+       "div.skill-fases",
+       "div.about-grid"
+      ]
+     },
+     "12px": {
+      "n": 3,
+      "ex": [
+       "span.project-nummer"
+      ]
+     }
+    }
+   },
+   "projecten": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "72px": {
+      "n": 6,
+      "ex": [
+       "h1",
+       "h2.project-titel"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "14px": {
+      "n": 24,
+      "ex": [
+       "span.project-nummer",
+       "li",
+       "span.case-chapter-num"
+      ]
+     },
+     "40px": {
+      "n": 7,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel",
+       "h2"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "span.project-nummer"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "68.4px": {
+      "n": 6,
+      "ex": [
+       "h1",
+       "h2.project-titel"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "14px": {
+      "n": 10,
+      "ex": [
+       "span.project-nummer",
+       "span.case-chapter-num"
+      ]
+     },
+     "21px": {
+      "n": 14,
+      "ex": [
+       "li"
+      ]
+     },
+     "42px": {
+      "n": 7,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel",
+       "h2"
+      ]
+     },
+     "20px": {
+      "n": 1,
+      "ex": [
+       "span.project-nummer"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 41,
+      "ex": [
+       "p",
+       "span.project-nummer",
+       "p.project-uitleg"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-2.2px": {
+      "n": 6,
+      "ex": [
+       "h1",
+       "h2.project-titel"
+      ]
+     },
+     "-1.2px": {
+      "n": 7,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel",
+       "h2"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 32,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 6,
+      "ex": [
+       "h1",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 16,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "1.50": {
+      "n": 14,
+      "ex": [
+       "li"
+      ]
+     },
+     "1.05": {
+      "n": 7,
+      "ex": [
+       "span.coming-soon-name",
+       "h2.project-titel",
+       "h2"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 13,
+      "ex": [
+       "h1",
+       "h2.project-titel",
+       "span.coming-soon-name"
+      ]
+     },
+     "0.000": {
+      "n": 41,
+      "ex": [
+       "p",
+       "span.project-nummer",
+       "p.project-uitleg"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 30,
+      "ex": [
+       "p",
+       "p.project-uitleg",
+       "li"
+      ]
+     },
+     "500": {
+      "n": 11,
+      "ex": [
+       "span.project-nummer",
+       "span.case-chapter-num"
+      ]
+     },
+     "600": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 15,
+      "ex": [
+       "a.logo",
+       "h1",
+       "h2.project-titel"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 26,
+      "ex": [
+       "a.logo",
+       "h1",
+       "span.project-nummer"
+      ]
+     },
+     "Inter": {
+      "n": 49,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 29,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 32,
+      "ex": [
+       "button",
+       "p",
+       "span.project-nummer"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 4,
+      "ex": [
+       "span.status-label",
+       "span.project-nummer"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 26,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 6,
+      "ex": [
+       "div.project-beeld-uitsnede",
+       "div.coming-soon-visual",
+       "footer"
+      ]
+     },
+     "rgb(34, 43, 76)": {
+      "n": 1,
+      "ex": [
+       "div.project-beeld-uitsnede"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 17,
+      "ex": [
+       "nav",
+       "div.project-lijst",
+       "a.project-item"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 35,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 5,
+      "ex": [
+       "span.pijl"
+      ]
+     },
+     "rgba(255, 255, 255, 0.35)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 9,
+      "ex": [
+       "div.nav-container",
+       "section.projects-page",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 4,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions"
+      ]
+     },
+     "32px": {
+      "n": 45,
+      "ex": [
+       "div.nav-container",
+       "section.projects-page",
+       "a.project-item"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 36,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 47,
+      "ex": [
+       "button",
+       "span.status-label",
+       "a.footer-logo"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.projects-page"
+      ]
+     },
+     "96px": {
+      "n": 3,
+      "ex": [
+       "section.projects-page",
+       "section.reveal"
+      ]
+     },
+     "64px": {
+      "n": 2,
+      "ex": [
+       "div.sectie-kop"
+      ]
+     },
+     "48px": {
+      "n": 13,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-chapter",
+       "div.footer-content"
+      ]
+     },
+     "12px": {
+      "n": 12,
+      "ex": [
+       "span.project-nummer",
+       "span.coming-soon-label",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 31,
+      "ex": [
+       "h2.project-titel",
+       "div.project-info",
+       "ul.project-tags"
+      ]
+     }
+    }
+   },
+   "project-next": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 25,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "176px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 19,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 24,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "40px": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "20px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "167.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 8,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 24,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "42px": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "19.2px": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 49,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-5.3px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-1.2px": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "0.5px": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 32,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 2,
+      "ex": [
+       "h1.case-title",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 30,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 6,
+      "ex": [
+       "h2"
+      ]
+     },
+     "1.20": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 8,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 49,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 3,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 22,
+      "ex": [
+       "p",
+       "figcaption",
+       "span"
+      ]
+     },
+     "500": {
+      "n": 15,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 34,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 13,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 20,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 64,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 36,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 37,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 3,
+      "ex": [
+       "span.status-label",
+       "span"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 10,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 6,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 26,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0.1)": {
+      "n": 2,
+      "ex": [
+       "div.figma-kader",
+       "iframe"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 11,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 16,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "p"
+      ]
+     },
+     "32px": {
+      "n": 41,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.case-intro"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 41,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 33,
+      "ex": [
+       "button",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 15,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-chapter",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 4,
+      "ex": [
+       "h1.case-title",
+       "div.case-intro",
+       "figure.case-media"
+      ]
+     },
+     "16px": {
+      "n": 54,
+      "ex": [
+       "div.hero-buttons",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "12px": {
+      "n": 6,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     }
+    }
+   },
+   "project-habit-tracker": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 21,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "176px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 6,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 19,
+      "ex": [
+       "dd",
+       "span",
+       "p"
+      ]
+     },
+     "40px": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "167.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 6,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 19,
+      "ex": [
+       "dd",
+       "span",
+       "p"
+      ]
+     },
+     "19.2px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "42px": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 28,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-5.3px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "0.5px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-1.2px": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 27,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 2,
+      "ex": [
+       "h1.case-title",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 24,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 4,
+      "ex": [
+       "h2"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 6,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 28,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 14,
+      "ex": [
+       "p",
+       "figcaption",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 9,
+      "ex": [
+       "dd",
+       "span",
+       "span.case-chapter-num"
+      ]
+     },
+     "600": {
+      "n": 26,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 8,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 13,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 44,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 22,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 27,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 1,
+      "ex": [
+       "span.status-label"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 6,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "a.footer-top"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 8,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 3,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 15,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 11,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 6,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "p"
+      ]
+     },
+     "32px": {
+      "n": 31,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.case-intro"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 35,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 21,
+      "ex": [
+       "button",
+       "span.status-label",
+       "figcaption"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 11,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-chapter",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 4,
+      "ex": [
+       "h1.case-title",
+       "div.case-intro",
+       "div.case-media-grid"
+      ]
+     },
+     "16px": {
+      "n": 37,
+      "ex": [
+       "div.hero-buttons",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "258px": {
+      "n": 2,
+      "ex": [
+       "div.case-media-grid"
+      ]
+     },
+     "12px": {
+      "n": 4,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     }
+    }
+   },
+   "project-s4y": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "176px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 23,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "40px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "20px": {
+      "n": 8,
+      "ex": [
+       "h3"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "167.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 7,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "42px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 8,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 16,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 50,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-5.3px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-1.2px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 31,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 2,
+      "ex": [
+       "h1.case-title",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 19,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "1.20": {
+      "n": 8,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 16,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 7,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 50,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 19,
+      "ex": [
+       "p",
+       "span",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 14,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 31,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 17,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 23,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 58,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 37,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 33,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 3,
+      "ex": [
+       "span.status-label",
+       "span"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 6,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 21,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 9,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 11,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 17,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "p"
+      ]
+     },
+     "32px": {
+      "n": 40,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.case-intro"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 40,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 44,
+      "ex": [
+       "button",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 13,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-chapter",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 4,
+      "ex": [
+       "h1.case-title",
+       "div.case-intro",
+       "figure.case-media"
+      ]
+     },
+     "16px": {
+      "n": 38,
+      "ex": [
+       "div.hero-buttons",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "12px": {
+      "n": 5,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     }
+    }
+   },
+   "project-licht-en-liefde": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 23,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "176px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 18,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "40px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "20px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 21,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "167.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 3,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 7,
+      "ex": [
+       "a.knop",
+       "a.knop-rand",
+       "span.case-chapter-num"
+      ]
+     },
+     "25.6px": {
+      "n": 16,
+      "ex": [
+       "dd",
+       "p",
+       "strong"
+      ]
+     },
+     "42px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "24px": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "21px": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     },
+     "19.2px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 40,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 21,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-5.3px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-1.2px": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "0.5px": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 30,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 2,
+      "ex": [
+       "h1.case-title",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 21,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     },
+     "1.05": {
+      "n": 5,
+      "ex": [
+       "h2"
+      ]
+     },
+     "1.20": {
+      "n": 3,
+      "ex": [
+       "h3"
+      ]
+     },
+     "1.50": {
+      "n": 11,
+      "ex": [
+       "p",
+       "span"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 21,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 7,
+      "ex": [
+       "h1.case-title",
+       "h2",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 40,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop"
+      ]
+     },
+     "0.040": {
+      "n": 2,
+      "ex": [
+       "figcaption"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 18,
+      "ex": [
+       "p",
+       "figcaption",
+       "span"
+      ]
+     },
+     "500": {
+      "n": 13,
+      "ex": [
+       "dd",
+       "span.case-chapter-num",
+       "span"
+      ]
+     },
+     "600": {
+      "n": 29,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 12,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "h2"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 18,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.case-chapter-num"
+      ]
+     },
+     "Inter": {
+      "n": 54,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 30,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 32,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(184, 73, 0)": {
+      "n": 2,
+      "ex": [
+       "span"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 1,
+      "ex": [
+       "a.footer-logo"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 9,
+      "ex": [
+       "i",
+       "i.lijn-hoekje",
+       "figcaption"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 4,
+      "ex": [
+       "figure.case-media",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 23,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 8,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(0, 0, 0, 0.1)": {
+      "n": 2,
+      "ex": [
+       "div.figma-kader",
+       "iframe"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 11,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 16,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "p"
+      ]
+     },
+     "32px": {
+      "n": 39,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.case-intro"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 38,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 31,
+      "ex": [
+       "button",
+       "span.status-label",
+       "div.case-columns"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "96px": {
+      "n": 4,
+      "ex": [
+       "section.case-hero",
+       "section.reveal",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 13,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.case-chapter",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 4,
+      "ex": [
+       "h1.case-title",
+       "div.case-intro",
+       "figure.case-media"
+      ]
+     },
+     "16px": {
+      "n": 41,
+      "ex": [
+       "div.hero-buttons",
+       "a.knop",
+       "a.knop-rand"
+      ]
+     },
+     "12px": {
+      "n": 5,
+      "ex": [
+       "span.case-chapter-num"
+      ]
+     }
+    }
+   },
+   "project-sitr": {
+    "fontSize": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "176px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "18px": {
+      "n": 2,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 1,
+      "ex": [
+       "a.knop-rand"
+      ]
+     },
+     "16px": {
+      "n": 2,
+      "ex": [
+       "dd",
+       "p.project-uitleg"
+      ]
+     },
+     "104px": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-name"
+      ]
+     },
+     "72px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeight": {
+     "28px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "12px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "167.2px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "28.8px": {
+      "n": 2,
+      "ex": [
+       "p",
+       "strong"
+      ]
+     },
+     "14px": {
+      "n": 1,
+      "ex": [
+       "a.knop-rand"
+      ]
+     },
+     "25.6px": {
+      "n": 2,
+      "ex": [
+       "dd",
+       "p.project-uitleg"
+      ]
+     },
+     "98.8px": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-name"
+      ]
+     },
+     "68.4px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "letterSpacing": {
+     "0": {
+      "n": 5,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop-rand"
+      ]
+     },
+     "-1px": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "1.4px": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-5.3px": {
+      "n": 1,
+      "ex": [
+       "h1.case-title"
+      ]
+     },
+     "-3.1px": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-name"
+      ]
+     },
+     "-2.2px": {
+      "n": 1,
+      "ex": [
+       "h2.project-titel"
+      ]
+     }
+    },
+    "lineHeightRatio": {
+     "1.00": {
+      "n": 21,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "0.95": {
+      "n": 3,
+      "ex": [
+       "h1.case-title",
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "1.60": {
+      "n": 4,
+      "ex": [
+       "p",
+       "strong",
+       "dd"
+      ]
+     }
+    },
+    "letterSpacingEm": {
+     "-0.035": {
+      "n": 2,
+      "ex": [
+       "a.logo",
+       "a.footer-logo"
+      ]
+     },
+     "0.120": {
+      "n": 18,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "-0.030": {
+      "n": 3,
+      "ex": [
+       "h1.case-title",
+       "span.coming-soon-name",
+       "h2.project-titel"
+      ]
+     },
+     "0.000": {
+      "n": 5,
+      "ex": [
+       "p",
+       "strong",
+       "a.knop-rand"
+      ]
+     }
+    },
+    "fontWeight": {
+     "400": {
+      "n": 2,
+      "ex": [
+       "p",
+       "p.project-uitleg"
+      ]
+     },
+     "500": {
+      "n": 2,
+      "ex": [
+       "dd",
+       "span.project-nummer"
+      ]
+     },
+     "600": {
+      "n": 19,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     },
+     "700": {
+      "n": 5,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.coming-soon-name"
+      ]
+     }
+    },
+    "fontFamily": {
+     "Space Grotesk": {
+      "n": 6,
+      "ex": [
+       "a.logo",
+       "h1.case-title",
+       "span.coming-soon-name"
+      ]
+     },
+     "Inter": {
+      "n": 22,
+      "ex": [
+       "button",
+       "a.nav-back",
+       "span.sectie-label"
+      ]
+     }
+    },
+    "color": {
+     "rgb(10, 10, 10)": {
+      "n": 9,
+      "ex": [
+       "a.logo",
+       "button",
+       "a.nav-back"
+      ]
+     },
+     "rgb(102, 102, 102)": {
+      "n": 9,
+      "ex": [
+       "button",
+       "span.project-teller",
+       "p"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-name",
+       "a.footer-logo"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     },
+     "rgba(255, 255, 255, 0.7)": {
+      "n": 7,
+      "ex": [
+       "a",
+       "p.footer-copyright",
+       "span"
+      ]
+     }
+    },
+    "backgroundColor": {
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "div.progress-bar",
+       "span.logo-dot",
+       "b.hulplijn"
+      ]
+     },
+     "rgba(255, 255, 255, 0.95)": {
+      "n": 1,
+      "ex": [
+       "nav"
+      ]
+     },
+     "rgb(255, 255, 255)": {
+      "n": 6,
+      "ex": [
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 3,
+      "ex": [
+       "figure.case-media",
+       "div.coming-soon-visual",
+       "footer"
+      ]
+     }
+    },
+    "borderColor": {
+     "rgb(224, 224, 224)": {
+      "n": 7,
+      "ex": [
+       "nav",
+       "div.case-intro",
+       "div"
+      ]
+     },
+     "rgb(255, 107, 0)": {
+      "n": 7,
+      "ex": [
+       "span.logo-kader",
+       "i",
+       "i.lijn-hoekje"
+      ]
+     },
+     "rgba(0, 0, 0, 0)": {
+      "n": 1,
+      "ex": [
+       "div.sectie-kop-boven"
+      ]
+     },
+     "rgb(10, 10, 10)": {
+      "n": 2,
+      "ex": [
+       "a.knop-rand",
+       "span.pijl"
+      ]
+     },
+     "rgba(255, 255, 255, 0.35)": {
+      "n": 1,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     }
+    },
+    "borderRadius": {},
+    "spacing": {
+     "20px": {
+      "n": 9,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "24px": {
+      "n": 5,
+      "ex": [
+       "div.nav-container",
+       "div.nav-actions",
+       "p"
+      ]
+     },
+     "32px": {
+      "n": 19,
+      "ex": [
+       "div.nav-container",
+       "section.case-hero",
+       "div.case-intro"
+      ]
+     },
+     "2.2px": {
+      "n": 2,
+      "ex": [
+       "span.logo-dot"
+      ]
+     },
+     "4px": {
+      "n": 25,
+      "ex": [
+       "div.lang-switch",
+       "button",
+       "div.sectie-kop-boven"
+      ]
+     },
+     "8px": {
+      "n": 17,
+      "ex": [
+       "button",
+       "span.status-label",
+       "a.footer-logo"
+      ]
+     },
+     "186px": {
+      "n": 1,
+      "ex": [
+       "section.case-hero"
+      ]
+     },
+     "96px": {
+      "n": 2,
+      "ex": [
+       "section.case-hero",
+       "section.case-next"
+      ]
+     },
+     "48px": {
+      "n": 3,
+      "ex": [
+       "div.sectie-kop-boven",
+       "div.footer-content"
+      ]
+     },
+     "64px": {
+      "n": 4,
+      "ex": [
+       "h1.case-title",
+       "div.case-intro",
+       "figure.case-media"
+      ]
+     },
+     "16px": {
+      "n": 16,
+      "ex": [
+       "div.hero-buttons",
+       "a.knop-rand",
+       "div"
+      ]
+     },
+     "12px": {
+      "n": 2,
+      "ex": [
+       "span.coming-soon-label"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
