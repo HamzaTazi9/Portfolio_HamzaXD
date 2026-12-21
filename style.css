@@ -2414,6 +2414,7 @@ footer a:focus-visible {
   .skill-fase-woord,
   .life-statement {
     font-size: var(--text-display-md);
+    line-height: var(--leading-display-md); /* Figma Display/MD: 105% */
   }
 
   .case-title,
@@ -2432,6 +2433,7 @@ footer a:focus-visible {
   .slogan-regel,
   .case-media .coming-soon-name {
     font-size: var(--text-display-md);
+    line-height: var(--leading-display-md); /* Figma Display/MD: 105% */
   }
 
   .sectie-kop .about-titel,
