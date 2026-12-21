@@ -623,7 +623,7 @@ html {
 .slogan {
   font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: -3px;
+  letter-spacing: var(--tracking-display);
   /* D11-afwijking: 1.05 i.p.v. 0.95 zodat staartjes op 390/768 px vrij blijven */
   line-height: var(--leading-display-md);
   margin-bottom: 2rem;
@@ -632,7 +632,7 @@ html {
 
 .slogan-regel {
   display: block;
-  font-size: clamp(3rem, 9vw, 6.5rem);
+  font-size: var(--text-display-xl);
 }
 
 .slogan-regel .regel-tekst {
@@ -874,10 +874,10 @@ section {
 
 .skill-fase-woord {
   font-family: var(--font-display);
-  font-size: clamp(2.75rem, 4.5vw, 3.75rem);
+  font-size: var(--text-display-lg);
   font-weight: 700;
   line-height: var(--leading-display);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
   margin-bottom: 1rem;
   transition: color 0.3s ease;
@@ -933,10 +933,10 @@ section {
 /* ===== Over mij ===== */
 .sectie-kop .about-titel {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 7vw, 4.5rem);
+  font-size: var(--text-display-lg);
   font-weight: 700;
   line-height: var(--leading-display);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
 }
 
@@ -1091,10 +1091,10 @@ section {
 
 .contact-value {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  font-size: var(--text-display-md);
   font-weight: 700;
   line-height: var(--leading-display-md);
-  letter-spacing: -0.03em;
+  letter-spacing: var(--tracking-display);
   overflow-wrap: anywhere;
   transition:
     transform 0.4s ease,
@@ -1245,14 +1245,6 @@ footer {
   .nav-links {
     display: none;
   }
-
-  .slogan-regel {
-    font-size: clamp(2.5rem, 12vw, 3.5rem);
-  }
-
-  .slogan {
-    letter-spacing: -1.5px;
-  }
 }
 
 /* Coming soon placeholders */
@@ -1284,9 +1276,9 @@ footer {
 
 .coming-soon-name {
   font-family: var(--font-display);
-  font-size: 3.5rem;
+  font-size: var(--text-display-lg);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking-display);
   line-height: var(--leading-display);
 }
 
@@ -1339,10 +1331,10 @@ footer {
 .sectie-kop h1,
 .sectie-kop h2 {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-size: var(--text-display-lg);
   font-weight: 700;
   line-height: var(--leading-display);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
 }
 
@@ -1417,10 +1409,10 @@ footer {
 
 .project-titel {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-size: var(--text-display-lg);
   font-weight: 700;
   line-height: var(--leading-display);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--tracking-display);
   margin-bottom: 1rem;
   transition:
     transform 0.4s ease,
@@ -1572,7 +1564,7 @@ footer {
 }
 
 .project-beeld .coming-soon-name {
-  font-size: 2.5rem;
+  font-size: var(--text-display-md);
 }
 
 .pijl {
@@ -1708,10 +1700,10 @@ footer {
 
 .case-title {
   font-family: var(--font-display);
-  font-size: clamp(4rem, 14vw, 11rem);
+  font-size: var(--text-display-2xl);
   font-weight: 700;
   line-height: var(--leading-display);
-  letter-spacing: -0.05em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
   margin-bottom: 4rem;
 }
@@ -1791,7 +1783,7 @@ footer {
 }
 
 .case-media .coming-soon-name {
-  font-size: clamp(3.5rem, 12vw, 9rem);
+  font-size: var(--text-display-xl);
 }
 
 .figma-sectie {
@@ -1865,10 +1857,10 @@ footer {
 
 .case-chapter h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-size: var(--text-display-md);
   font-weight: 700;
   line-height: var(--leading-display-md);
-  letter-spacing: -0.03em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
   /* long Dutch compounds ("Navigatiestructuur") on narrow phones */
   hyphens: auto;
@@ -2162,7 +2154,7 @@ footer {
 }
 
 .meer-projecten .project-titel {
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: var(--text-display-md);
   line-height: var(--leading-display-md);
   color: var(--text-muted);
 }
@@ -2441,11 +2433,11 @@ footer {
 .life-statement {
   margin-top: 6rem;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: var(--text-display-lg);
   font-weight: 700;
   /* D11-afwijking: 1.05 i.p.v. 0.95 zodat staartjes (p/g) op 390 px vrij blijven */
   line-height: var(--leading-display-md);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--tracking-display);
   color: var(--text);
 }
 
@@ -2470,5 +2462,56 @@ footer {
 
   .life-statement {
     margin-top: 4rem;
+  }
+}
+
+/* Responsive typeschaal-stappen (D12): alleen systeemtokens */
+@media (max-width: 768px) {
+  .slogan-regel {
+    font-size: var(--text-display-lg);
+  }
+
+  .sectie-kop h1,
+  .sectie-kop h2,
+  .sectie-kop .about-titel,
+  .project-titel,
+  .skill-fase-woord,
+  .life-statement {
+    font-size: var(--text-display-md);
+  }
+
+  .case-title {
+    font-size: var(--text-display-xl);
+  }
+
+  .case-media .coming-soon-name {
+    font-size: var(--text-display-lg);
+  }
+
+  .case-chapter h2,
+  .contact-value,
+  .meer-projecten .project-titel {
+    font-size: var(--text-logo);
+  }
+}
+
+@media (max-width: 480px) {
+  .slogan-regel,
+  .case-media .coming-soon-name {
+    font-size: var(--text-display-md);
+  }
+
+  .case-title {
+    font-size: var(--text-display-lg);
+  }
+
+  .sectie-kop .about-titel,
+  .life-statement {
+    font-size: var(--text-logo);
+  }
+
+  .contact-value,
+  .meer-projecten .project-titel {
+    font-size: var(--text-heading-h3);
   }
 }
