@@ -41,7 +41,7 @@
   --space-8: 96px;
 
   /* Semantic: vorm en layout (D1, D5, D6) */
-  --radius-none: 0;
+  --radius-none: 0; /* Figma-token; 0 radius is de standaard, daarom nergens gebruikt (geen verzonnen gebruiksplekken) */
   --border-width-hairline: 1px;
   --size-control: 52px;
   --size-icon-button: 48px;
