@@ -556,6 +556,7 @@ html {
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-text-primary);
+  padding-block: var(--space-1); /* compensatie: regelhoogte 1 verlaagt het vak met 7,2 px; 2 x space-1 houdt de hoogte gelijk (+0,8) */
 }
 
 .hero-rol::before {
@@ -882,6 +883,7 @@ section {
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-text-secondary);
+  padding-block: var(--space-1);
 }
 
 .skill-fase-woord {
@@ -1032,7 +1034,8 @@ section {
 }
 
 .tijdlijn-wanneer {
-  padding-top: var(--space-1);
+  padding-top: calc(var(--space-1) + var(--space-1));
+  padding-bottom: var(--space-1);
   color: var(--color-text-accent);
   font-size: var(--text-label);
   line-height: var(--leading-ui);
@@ -1101,6 +1104,7 @@ section {
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-text-secondary);
+  padding-block: var(--space-1);
 }
 
 .contact-value {
@@ -1159,7 +1163,8 @@ section {
 footer {
   background: var(--color-surface-inverse);
   color: var(--color-text-inverse);
-  padding: var(--space-5) var(--layout-margin);
+  /* 32 + 8 px: footer-logo heeft regelhoogte 1 (was 44,8 px hoog, nu 28), zo blijft de footer even hoog */
+  padding: calc(var(--space-5) + var(--space-2)) var(--layout-margin);
 }
 
 .footer-content {
@@ -1300,7 +1305,7 @@ footer {
 }
 
 .coming-soon-label {
-  padding: var(--space-2) var(--space-3);
+  padding: calc(var(--space-2) + var(--space-1)) var(--space-3);
   border: var(--border-width-hairline) solid rgba(255, 255, 255, 0.35);
   font-size: var(--text-label);
   line-height: var(--leading-ui);
@@ -1323,7 +1328,8 @@ footer {
   grid-column: 1 / -1;
   display: flex;
   justify-content: space-between;
-  padding-bottom: var(--space-3);
+  padding-top: var(--space-1);
+  padding-bottom: calc(var(--space-3) + var(--space-1));
   margin-bottom: var(--space-6);
   border-bottom: var(--border-width-hairline) solid var(--color-border-strong);
   font-size: var(--text-label);
@@ -1418,7 +1424,8 @@ footer {
 
 .project-nummer {
   align-self: start;
-  padding-top: var(--space-2);
+  padding-top: calc(var(--space-2) + var(--space-1));
+  padding-bottom: var(--space-1);
   font-family: var(--font-display);
   font-size: var(--text-number);
   line-height: var(--leading-ui);
@@ -1461,7 +1468,7 @@ footer {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-1) var(--space-2);
+  padding: var(--space-2);
   border: var(--border-width-hairline) solid var(--color-border-default);
   font-size: var(--text-label);
   line-height: var(--leading-ui);
@@ -1777,6 +1784,7 @@ footer {
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-text-secondary);
+  padding-block: var(--space-1);
 }
 
 .case-meta dd {
@@ -1839,7 +1847,8 @@ footer {
 }
 
 .case-chapter-num {
-  padding-top: var(--space-2);
+  padding-top: calc(var(--space-2) + var(--space-1));
+  padding-bottom: var(--space-1);
   font-family: var(--font-display);
   font-size: var(--text-number);
   line-height: var(--leading-ui);
@@ -1970,6 +1979,7 @@ footer {
   font-weight: var(--weight-semibold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
+  padding-block: var(--space-1);
 }
 
 /* breathing room when a paragraph follows columns or a list in a chapter */
@@ -2013,7 +2023,7 @@ footer {
 
 .case-next .project-nummer {
   align-self: center;
-  padding-top: 0;
+  padding-block: 0;
   font-size: var(--text-label);
   line-height: var(--leading-ui);
   letter-spacing: var(--tracking-label);
@@ -2093,7 +2103,7 @@ footer {
 
 .meer-projecten .project-nummer {
   align-self: center;
-  padding-top: 0;
+  padding-block: 0;
   font-size: var(--text-heading-h3);
   color: var(--color-text-accent);
 }
@@ -2305,6 +2315,7 @@ footer {
 
 .life-nummer {
   display: block;
+  padding-block: var(--space-1);
   margin-bottom: var(--space-5);
   font-family: var(--font-display);
   font-size: var(--text-number);
