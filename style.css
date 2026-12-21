@@ -64,7 +64,13 @@
   --font-display:
     "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+
+  /* Semantic: lettergewichten (Figma: Inter 400/500/600, Space Grotesk 500/700) */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
 
   /* Semantic: tekststijlen (13 stijlen, D10-D12) */
   --text-display-2xl: var(--font-size-176);
