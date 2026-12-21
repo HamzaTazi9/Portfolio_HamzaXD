@@ -79,6 +79,7 @@
   --text-display-md: var(--font-size-40);
   --text-heading-h3: var(--font-size-20);
   --text-logo: var(--font-size-28);
+  --text-logo-compact: var(--font-size-20); /* bewuste afwijking van Figma (Logo 28 px): smalle schermen */
   --text-number: var(--font-size-14);
   --text-body-lg: var(--font-size-18);
   --text-body-md: var(--font-size-16);
@@ -2155,7 +2156,7 @@ footer {
   }
 
   .logo {
-    font-size: var(--text-heading-h3);
+    font-size: var(--text-logo-compact);
     margin-right: var(--space-2);
   }
 
