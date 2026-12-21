@@ -11,14 +11,17 @@
 
 | Meetpunt | Map | Commit | Datum | Doel |
 |---|---|---|---|---|
-| *(Context)* Start | — | `b3d88b0` | 2025-09-24 | Eerste commit van de repo; uitsluitend context, niet in de voor/na-tabel. |
+| *(Context)* Start | — | `b3d88b0` | 2026-09-24 | Eerste commit van de repo; uitsluitend context, niet in de voor/na-tabel. |
 | **Nulmeting** | `nulmeting/` | `8c5494f` | 2026-12-02 | Referentie **vóór** het design system (vóór tokenlaag en D15). Gemeten via aparte worktree (`~/Downloads/portfolio-nulmeting`). |
 | **Tussenstand** | `tussenstand/` | `9de26f4` | 2026-12-21 | Na tokenlaag (`683b474`) en D15 kleine oranje tekst `#B84900` (`9de26f4`). Controlepunt tegen onbedoelde verschuivingen. |
 | Tussenstap D10+D11 | `na-d10-d11/` | `f7740f2` | 2026-12-21 | Na Heading H3 (D10) en display-regelhoogte (D11 incl. bijstelling `.slogan`/`.life-statement`). |
 | Tussenstap D12 | `na-d12/` | `c41c9d0` | 2026-12-21 | Na volledige typeschaal D12 (4 deelcommits), vóór D13. |
 | Tussenstap D13 | `na-d13/` | `3eeb579` | 2026-12-21 | Na spacingschaal 4–96 px en layout-tokens (D13). |
 | Tussenstap D17 | `na-d17/` | `d382f63` | 2026-12-21 | Na tussenstap `.case-title` (`6fd6d5d`) en kleuropschoning/tokenmigratie (D17). |
-| **Eindresultaat** | `na/` | `b6a3d3f` | 2026-12-21 | Eindstand van de CSS na D10, D11, D12, D13, D17, D19 en D20. |
+| **Eindresultaat ronde 1** | `na/` | `b6a3d3f` | 2026-12-21 | Eindstand van de CSS na D10, D11, D12, D13, D17, D19 en D20. |
+| Ronde 2: vóór Inter | `na-r2-voor-inter/` | `b167424` (gemeten op `370aba3`, CSS identiek) | 2026-12-21 | Hoogtes, overflow en Lighthouse vóór het laden van Inter. |
+| Ronde 2: na Inter | `na-r2-inter/` | `da3d825` (gemeten in `ea19897`) | 2026-12-21 | Zelfde meting na Inter 400/500/600. |
+| Ronde 2: eind | `na-r2-fase2/`, `na-r2-stappen/` | `bab592f` | 2026-12-21 | Eindstand na fase 2; per-stap-vergelijkingen in `na-r2-stappen/`. |
 
 ---
 
@@ -34,7 +37,7 @@
 |---|---:|---:|---:|---|
 | **Unieke `font-size` (runtime 1440 / 768 / 390 px)** | 20 / 22 / 19 | 20 / 22 / 19 | **10 / 8 / 8** *(1280: 9)* | −50% / −64% / −58% |
 | **Unieke `line-height` (runtime 1440 / 768 / 390 px)** | 27 / 28 / 26 | 27 / 28 / 26 | **17 / 14 / 14** *(1280: 16)* | −37% / −50% / −46% |
-| **Unieke `letter-spacing` (runtime 1440 / 768 / 390 px)** | 18 / 16 / 18 | 18 / 16 / 18 | **10 / 9 / 9** *(1280: 9)* | −44% / −44% / −50% |
+| **Unieke `letter-spacing` in px (runtime 1440 / 768 / 390 px)** *(oude regel, zie uitleg onder de tabel)* | 18 / 16 / 18 | 18 / 16 / 18 | **10 / 9 / 9** *(1280: 9)* | −44% / −44% / −50% |
 | **Unieke tekstkleuren `color` (1440 / 768 / 390 px)** | 6 / 6 / 6 | 7 / 7 / 7 | **6 / 6 / 6** | `#ff8533` weg; `#b84900` erbij |
 | **Unieke achtergrondkleuren `backgroundColor` (1440 px)** | 5 | 5 | **5** | Stabiel |
 | **Unieke randkleuren `borderColor` (1440 px)** | 6 | 6 | **6** | Stabiel |
@@ -50,7 +53,22 @@
 | **Breakpoints (`@media max-width`)** | 7 *(360–1100 px)* | 7 *(360–1100 px)* | **3** *(480, 768, 1280 px)* | −57% |
 | **Horizontale overflow (`scrollWidth > innerWidth`)** | niet in json | 0 *(in shoot.js)* | **0 / 28** *(1440, 1280, 768, 390)* | 0 pagina's met overflow |
 
-*Toelichting bij de 13 resterende computed `spacing`-waarden op 1440 px:* 8 ervan zijn de exacte systeemtokens (`4, 8, 16, 24, 32, 48, 64, 96 px`). De overige 5 komen niet uit off-scale tokens maar uit berekende marges/uitlijning: `20 px` en `258 px` (`margin: 0 auto` centrering op 1440 px), `186 px` (`calc(var(--space-8) + 90px)` ruimte onder de vaste navbar), en `2,2 px` / `4,2 px` (`0.08em` / `0.04em` optische afstand van `.logo-dot` en `.typ-cursor`).
+**Nieuwe meetmethode (ronde 2): verhoudingen in plaats van px.** De regel "unieke `letter-spacing` in px" is misleidend: `-0,03em` geeft op 176 px een andere px-waarde dan op 40 px, terwijl het systeemwaarde één is. Daarom meet `measure.js` nu `letterSpacing / fontSize` (em, 3 decimalen) en `lineHeight / fontSize` (2 decimalen). Alle drie de punten zijn opnieuw gemeten met dezelfde methode (nulmeting `8c5494f` en tussenstand `9de26f4` via worktrees; `nulmeting/meting-r2.json`, `tussenstand/meting-r2.json`, `na-r2-fase2/meting.json`):
+
+| Metriek (runtime, alle 7 pagina's) | Nulmeting (`8c5494f`) | Tussenstand (`9de26f4`) | Eind ronde 2 (`bab592f`) |
+|---|---:|---:|---:|
+| Unieke tracking-verhoudingen (em), 1440 / 768 / 390 px | 12 / 12 / 12 | 12 / 12 / 12 | **5 / 5 / 5** |
+| Unieke regelhoogte-verhoudingen, 1440 / 768 / 390 px | 9 / 9 / 9 | 9 / 9 / 9 | **7 / 7 / 7** |
+| Unieke `font-size` (px), 1440 / 768 / 390 px | 20 / 22 / 19 | 20 / 22 / 19 | **10 / 8 / 8** |
+| Unieke `spacing`-waarden (px), 1440 / 768 / 390 px | 28 / 27 / 24 | 28 / 27 / 24 | **14 / 13 / 13** |
+| Pagina's met overflow (1440 / 768 / 390 px) | 0 / 0 / 0 | 0 / 0 / 0 | **0 / 0 / 0** |
+
+- *Tracking op 1440 px, eind:* `-0,035` (logo), `-0,030` (Display), `0` (Body, H3 enz.), `0,040` (`figcaption`, geen Figma-stijl) en `0,120` (Label). Nulmeting: `-0,050, -0,040, -0,035, -0,030, -0,029, -0,020, 0, 0,040, 0,060, 0,100, 0,120, 0,140`.
+- *Regelhoogte op 1440 px, eind:* `0,95` (Display), `1,00` (UI-stijlen), `1,05` (Display MD), `1,20` (H3), `1,40` (de maten-labels `<b>`, geen Figma-stijl), `1,50` (Body SM) en `1,60` (Body). Dit zijn 7 waarden, niet de verwachte ~5: `1,40` (maten-label) en `1,05` (de bewust behouden D11-afwijking, óók de officiële Display MD) staan er extra in. Nulmeting: `0,90, 0,95, 1,00, 1,05, 1,10, 1,40, 1,60, 1,70, 1,80`.
+- *Spacing eind ronde 2: 14 in plaats van 13 (ronde 1).* De 2 extra waarden (`12 px` op `span.project-nummer` en `20 px` op `.sectie-kop-boven`) zijn **samengestelde compensaties** (`calc(var(--space-2) + var(--space-1))` en `calc(var(--space-3) + var(--space-1))`) en vallen dus buiten de 8-px-schaal; zie "Beslissing nodig". *(Op 1440 px komt alleen `12 px` erbij; `20 px` verschijnt op 768/390 px.)*
+- *Eerlijke noot:* de verhoudingen zijn voor het eindresultaat van ronde 1 (`b6a3d3f`) niet gemeten; alleen de drie punten hierboven.
+
+*Toelichting bij de 13 resterende computed `spacing`-waarden op 1440 px (eind ronde 1):* 8 ervan zijn de exacte systeemtokens (`4, 8, 16, 24, 32, 48, 64, 96 px`). De overige 5 komen niet uit off-scale tokens maar uit berekende marges/uitlijning: `20 px` en `258 px` (`margin: 0 auto` centrering op 1440 px), `186 px` (`calc(var(--space-8) + 90px)` ruimte onder de vaste navbar), en `2,2 px` / `4,2 px` (`0.08em` / `0.04em` optische afstand van `.logo-dot` en `.typ-cursor`).
 
 ---
 
@@ -176,7 +194,9 @@
 
 ## 4. Pixelvergelijking: Tussenstand (`9de26f4`) vs. Eindresultaat (`b6a3d3f`)
 
-Alle 28 screenshots zijn vergeleken tussen `tussenstand/screenshots/` en `na/screenshots/` (diff-afbeeldingen lokaal opgeslagen in `design-system-checks/na/diff/`). Omdat de totale paginahoogte overal afnam (vooral door D13 sectie-padding `128 → 96 px` en D11/D12), geeft het overlap-percentage het aandeel verschoven/gewijzigde pixels binnen de gedeelde hoogte weer.
+> **Let op (ronde 2): de percentages in de tabel hieronder zijn indicatief en niet vergelijkbaar.** Doordat secties korter werden, schuift alle inhoud onder de eerste verandering op; een pixelvergelijking over de volle hoogte telt dan vooral verschuiving, geen visueel verschil. Gebruik daarvoor de nieuwe vergelijking hieronder (alleen boven de vouw) en de naast-elkaar-afbeeldingen.
+
+Alle 28 screenshots zijn vergeleken tussen `tussenstand/screenshots/` en `na/screenshots/` (diff-afbeeldingen lokaal opgeslagen in `design-system-checks/na/diff/`). Omdat de totale paginahoogte overal afnam (vooral door D13 sectie-padding `128 → 96 px` en D11/D12), geeft het overlap-percentage het aandeel verschoven/gewijzigde pixels binnen de gedeelde hoogte weer. **Indicatief, niet vergelijkbaar.**
 
 | Pagina | 1440 px (hoogte & overlap-diff) | 1280 px (hoogte & overlap-diff) | 768 px (hoogte & overlap-diff) | 390 px (hoogte & overlap-diff) | Bedoeld? |
 |---|---|---|---|---|---|
@@ -187,6 +207,23 @@ Alle 28 screenshots zijn vergeleken tussen `tussenstand/screenshots/` en `na/scr
 | `project-s4y` | 4775 → 4324 (−451 px, 12,31%) | 4767 → 4229 (−538 px, 16,65%) | 4945 → 4341 (−604 px, 17,48%) | 6021 → 5190 (−831 px, 15,78%) | **Ja** (D10–D13, D20) |
 | `project-licht-en-liefde` | 5501 → 5093 (−408 px, 12,51%) | 5341 → 4902 (−439 px, 16,07%) | 5643 → 5087 (−556 px, 18,63%) | 5992 → 5272 (−720 px, 16,53%) | **Ja** (D10–D13, D20) |
 | `project-sitr` | 2146 → 2002 (−144 px, 13,07%) | 2112 → 1895 (−217 px, 21,02%) | 1941 → 1725 (−216 px, 29,93%) | 1880 → 1681 (−199 px, 26,01%) | **Ja** (D11–D13, D17, D20) |
+
+### 4b. Betere vergelijking (ronde 2): naast elkaar en alleen boven de vouw
+
+- **(a) Naast-elkaar-afbeeldingen** (links tussenstand `9de26f4`, rechts huidige stand `bab592f`) voor elke pagina op 390 en 1440 px: `design-system-checks/vergelijking/<pagina>-<breedte>-naast-elkaar.png` (14 bestanden, vallen onder `.gitignore`; elders bewaren). Twee ervan zijn visueel gecontroleerd (`index` 390 px en `projecten` 1440 px): navbar, hero, knoppen en labels staan op de verwachte plek; er is niets afgekapt.
+- **(b) Pixelvergelijking van alleen de eerste 900 px** (tussenstand → huidige stand). Posities zijn daar het best vergelijkbaar, maar *niet identiek*: sinds de tussenstand zijn Inter, de typeschaal, de spacingschaal en de labels veranderd. De percentages zijn dus een **maat voor hoeveel er veranderd is, geen foutpercentage**. Volledige tabel: `design-system-checks/vergelijking-boven-de-vouw.md`.
+
+| Pagina | 390 px: afwijkende pixels (% van 900 px) | 1440 px: afwijkende pixels (% van 900 px) |
+|---|---|---|
+| `index` | 50 456 (14,4%) | 99 165 (7,7%) |
+| `projecten` | 45 861 (13,1%) | 102 966 (7,9%) |
+| `project-next` | 31 201 (8,9%) | 83 585 (6,4%) |
+| `project-habit-tracker` | 40 127 (11,4%) | 125 617 (9,7%) |
+| `project-s4y` | 41 440 (11,8%) | 101 850 (7,9%) |
+| `project-licht-en-liefde` | 36 721 (10,5%) | 116 369 (9,0%) |
+| `project-sitr` | 25 842 (7,4%) | 91 923 (7,1%) |
+
+Alleen het effect van ronde 2 (einde ronde 1 `b6a3d3f` → `bab592f`, boven de vouw): 390 px 4,8 tot 9,0%, 1440 px 2,2 tot 4,0% (`vergelijking-ronde2-boven-de-vouw.md`). Dat is vooral Inter (andere glyphs en regeleinden).
 
 **Oorzaken per tussenstap (ter controle van onbedoelde verschuivingen):**
 - **D10 + D11 (`na-d10-d11`):** `index-1440` −109 px (door `1.05` op `.slogan`/`.life-statement` en H3 `24→20 px`), case-pagina's −1 tot +25 px (`project-s4y` +25 px door tweeregelige 20 px H3).
@@ -226,9 +263,9 @@ Alle 28 screenshots zijn vergeleken tussen `tussenstand/screenshots/` en `na/scr
 Eerlijk overzicht van beperkingen en bewuste afwijkingen:
 1. **Geen echte fysieke toestellen of andere browser-engines getest:** alles is gemeten in Chromium Headless Shell op macOS. Mobile Safari (iOS), Android Chrome, Firefox en echte touch-interactie zijn niet getest.
 2. **Geen screenreaders getest:** geen handmatige test met VoiceOver of NVDA uitgevoerd (enkel DOM-structuur, contrast en visuele toetsenbord-Tab-navigatie).
-3. **Figma-bestand niet rechtstreeks uitgelezen:** geen Figma MCP-toegang beschikbaar; gewerkt op basis van de meegegeven specificatie (D10 t/m D20). Overige beslissingen zijn met rust gelaten.
+3. **Figma-bestand:** *(gecorrigeerd in ronde 2)* in ronde 1 zijn de Figma-waarden via de Figma-MCP uitgelezen (alleen lezen, niets geschreven). In ronde 2 zijn de Figma-tekststijlen en tokens uit de opdracht van Hamza overgenomen; ze zijn in ronde 2 niet opnieuw door mij uit Figma gelezen. Overige beslissingen zijn met rust gelaten.
 4. **Engels en Frans (i18n):** `scrollWidth > innerWidth` en navbar-hoogte/uitlijning zijn op `390 px` getest op alle 7 pagina's voor zowel `?lang=en` als `?lang=fr` (alle 14 combinaties `0 overflow`). Volledige pixel-diffs en screenshots voor EN/FR zijn niet gemaakt. Bovendien bevatten enkele nieuwere SEO-alinea's (zie `SEO-wijzigingen.md`) nog geen EN/FR-vertaling in `i18n.js`.
-5. **Breedte `360 px` en `inapp.js`:** na het verwijderen van `@media (max-width: 360px)` is `390 px` volledig gescreenshot en gemeten (met 31+ px marge in de navbar), maar `360 px` is niet apart gescreenshot. `inapp.js` (alleen actief in Instagram/Facebook/LinkedIn-webviews) is niet getest.
+5. **Breedte `360 px` en `inapp.js`:** *(bijgewerkt in ronde 2)* na het verwijderen van `@media (max-width: 360px)` is `390 px` volledig gescreenshot en gemeten. In ronde 2 is `360 px` wél gemeten op overflow en navbar-hoogte (alle 7 pagina's, 0 overflow, navbar 65 px, index 70,2 px), maar niet gescreenshot. `inapp.js` (alleen actief in Instagram/Facebook/LinkedIn-webviews) is niet getest.
 6. **Bewuste afwijkingen van de oorspronkelijke beslissingen:**
    - **D11:** `.slogan` en `.life-statement` staan op `1.05` (`--leading-display-md`) i.p.v. `0.95` om staartjes-botsing op `390 px` en `768 px` te vermijden.
    - **D12:** `.case-title` kreeg een extra tussenstap op `1280 px` (`176 → 104 px`, onder `768 px` `72 px`) om de sprong op `769–1100 px` te voorkomen.
@@ -242,13 +279,13 @@ Eerlijk overzicht van beperkingen en bewuste afwijkingen:
 
 | Plek | Huidige waarde | Waarom niet in het systeem |
 |---|---|---|
-| `body` lettertype (`--font-body`) | Systeemfont (`-apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif`) | Figma gebruikt **Inter**, maar Google Fonts laadt in de 7 HTML-bestanden alleen *Space Grotesk*. HTML-structuur mocht niet wijzigen en overschakelen op Inter zou elke alinea doen verschuiven. |
+| ~~`body` lettertype (`--font-body`)~~ | ~~Systeemfont~~ | **Vervallen in ronde 2:** Inter 400/500/600 wordt geladen (`9fa8247`); `--font-body` is `"Inter", -apple-system, …` (systeemfont blijft als fallback). Gemeten: computed familie is Inter. |
 | `.project-beeld-uitsnede.licht-en-liefde-beeld` | `background: #222b4c` | Enige overgebleven hex buiten `:root`: exacte achtergrondkleur van de Licht & Liefde-screenshot zodat `object-fit: contain` geen harde zwarte balken toont op `projecten.html`. |
 | Transparante `rgba()`-waarden (11× in `style.css`) | `rgba(255,255,255,0.95)`, `0.7`, `0.35`, `rgba(255,107,0,0.08)`, `0.35`, `0.2`, `rgba(10,10,10,0.04)`, `rgba(0,0,0,0.1)` | Alpha-varianten voor backdrop-blur, hero-gloed/raster, footer-links op donker en Figma-rand; nog geen aparte alpha-tokens in het Figma-systeem. |
 | Inline `style` op 2 Figma `<iframe>`'s (`project-next.html`, `project-licht-en-liefde.html`) | `border: 1px solid rgba(0, 0, 0, 0.1)` | Zit in de HTML-embedcode van Figma; HTML mocht niet worden aangepast. |
 | `.hero::before` | `border-radius: 50%` | Decoratieve radiale achtergrondgloed (geen UI-component); zichtbare UI-componenten blijven 100% hoekig (`borderRadius: 0` in runtime). |
 | `script.js` (canvas) & `inapp.js` (in-app banner) | `#ff6b00`, `#ffffff` in canvas; `#0a0a0a`, `#fff`, `#ff6b00`, `border-radius: 14px`/`999px` in `inapp.js` | JS bleef ongewijzigd volgens opdrachtregels. De kleuren in `script.js` zijn wel identiek aan de primitives. |
-| `#hero`, `.projects-page`, `.case-hero` top-padding | `calc(var(--space-8) + 90px)` | `90px` compenseert de vaste `#navbar`-hoogte; heeft nog geen apart `--nav-height`-token. |
+| `#hero`, `.projects-page`, `.case-hero` top-padding | `calc(var(--space-8) + 90px)` | `--nav-height` bestaat nu (94 px desktop, 65 px mobiel, gemeten) en stuurt de `min-height` van de navbar. Maar vervangen van de `90px` in deze paddings verschuift de inhoud +4 px op 1440 px en −25 px op 390 px (gemeten), dus de `90px` is een ontwerpwaarde en blijft. Zie "Beslissing nodig". |
 | Optische glyph-spacing (`.logo-dot`, `.typ-cursor`, `.case-columns h3::before`) | `0.08em`, `0.04em`, `0.45em` | Moet proportioneel meeschalen met de lettergrootte. |
 | *(Historische noot bij D12-commit `c41c9d0`)* | `0.65rem` (`.nav-back` op `<= 360px`), `0.75rem` & `0.95rem` (`.case-soon*`) | Stonden nog letterlijk op commit `c41c9d0`; inmiddels opgelost via `--text-label` (D13/D20) en verwijdering van het ongebruikte `.case-soon*` (D17). In het eindresultaat (`b6a3d3f`) staan **0** letterlijke `font-size`-waarden in `style.css`. |
 
@@ -289,8 +326,105 @@ Eerlijk overzicht van beperkingen en bewuste afwijkingen:
 - `b6a3d3f` — `refactor(css): D20 breakpoints geharmoniseerd naar 1280, 768 en 480 px`
 - *(laatste commit na dit rapport)* — `docs(design-system): voeg RAPPORT.md, eindmeting en overflow-check in meetscripts toe`
 
+### Ronde 2 (lokaal, na `b167424`)
+Zie sectie 10 voor de volledige lijst met commits per stap.
+
 ### Wat jij zelf nog moet doen
 1. **Lokaal nakijken en pushen:** bekijk de commits (`git log --oneline -n 15`) en push handmatig naar `origin main` (`git push`) zodra je akkoord bent. Vercel publiceert dan de nieuwe `style.css` (en slaat `design-system-checks/` over dankzij `.vercelignore`).
 2. **Controleren op je eigen telefoon:** open de live site na het pushen op je eigen smartphone (iOS Safari / Android Chrome) in NL, EN en FR, test de taalschakelaar, de hero-animatie en alle case-pagina's (inclusief *Habit Tracker* en *Licht & Liefde*).
 3. **Screenshots een tweede plek / back-up geven:** de mappen `design-system-checks/*/screenshots/` en `design-system-checks/na/diff/` staan in `.gitignore` en zitten dus **niet** op GitHub. Kopieer ze naar een tweede opslagplek (bv. OneDrive, Google Drive of een USB-stick) zodat je de figuren voor je paper niet kwijtraakt.
 4. **Worktree opruimen pas na inleveren:** laat `~/Downloads/portfolio-nulmeting` staan zolang je eventueel nog nulmeting-screenshots wilt herhalen.
+
+
+---
+
+## 10. Ronde 2: code en Figma gelijktrekken
+
+**Methode.** Alle metingen met Playwright (Chromium Headless Shell 1217, `nl-BE`, instant scroll, analytics geblokkeerd, woordenwisselaar stil). Per stap is *elke* commit in een tijdelijke worktree (`~/Downloads/portfolio-r2-meting/<hash>`, poort 5601 en hoger) gemeten met `tools/elpos.js` (positie en grootte van alle zichtbare elementen, 390 / 768 / 1280 / 1440 px, 7 pagina's) en vergeleken met de vorige commit (`tools/elcmp.js`). Tabellen per stap: `design-system-checks/na-r2-stappen/*.md`. Overflow gemeten als `scrollWidth > innerWidth`. Lighthouse 12 (mobiel, standaard gesimuleerde throttling, 3 runs per pagina, mediaan) tegen een lokale `python3 -m http.server`, met de headless Chromium van Playwright. Zelfde methode voor, na Inter en na fase 2. Lighthouse op een lokale, ongecomprimeerde server is **niet** hetzelfde als PageSpeed Insights op Vercel: draai PageSpeed Insights zelf op de preview.
+
+### 10.1 Fase 0: paritietsaudit (`370aba3`)
+`PARITEIT.md` (tabel per tekststijl, gemeten op 1440 en 390 px). Daarna toegevoegd (zie onderaan `PARITEIT.md`): de onverklaarde tracking van "Denk het." (hieronder) en de stand na ronde 2 (`na-r2-fase2/PARITEIT-na.md`, gemeten op `f8b629a`; `bab592f` is daarna als laatste kleine fix toegevoegd).
+
+### 10.2 Fase 1: Inter laden (`9fa8247`, `da3d825`)
+
+| Meting (Lighthouse mobiel, mediaan van 3) | Vóór Inter | Na Inter | Eind fase 2 |
+|---|---:|---:|---:|
+| `index`: Performance | 97 | 97 | 97 |
+| `index`: LCP / FCP | 2,28 s / 1,83 s | 2,28 s / 1,83 s | 2,34 s / 1,83 s |
+| `index`: TBT / CLS | 54 ms / 0,0367 | 50 ms / 0,0390 | 46 ms / 0,0389 |
+| `index`: fonts (verzoeken / KB) | 2 / 23,3 | 3 / 70,9 | 3 / 70,9 |
+| `project-next`: Performance | 47 *(runs 56, 46, 47)* | 46 *(46, 46, 46)* | 47 *(47, 47, 47)* |
+| `project-next`: LCP / FCP | 3,98 s / 1,57 s | 3,99 s / 1,83 s | 4,06 s / 1,56 s |
+| `project-next`: TBT / CLS | 5361 ms / 0,0008 | 5575 ms / 0,0014 | 4933 ms / 0,0010 |
+
+- **Stopcriterium niet gehaald:** performance daalde niet (>5 punten), LCP steeg niet >0,3 s (index +0,00, `project-next` +0,01), geen overflow. CLS steeg met 0,0023 (index) en 0,0006, dus ruim onder 0,01: **de fallback-`@font-face` met `size-adjust` (stap 1e) is niet nodig en niet gemaakt.**
+- `project-next` heeft een lage score door de ingebedde Figma-iframe (TBT ≈ 5 s); die score schommelt (46 tot 56) en zegt weinig over Inter. De 3 runs ná Inter geven 46 / 46 / 46.
+- Fontverzoeken in de Lighthouse-netwerklijst van `index`: 2 vóór, 3 na Inter. Gemeten **+47,6 KB** fontdata op `index` (23,3 → 70,9 KB). Het `project-next`-getal (520 KB) is niet uitgesplitst; de Figma-iframe kan daar ook fonts aan toevoegen.
+- **Paginahoogtes veranderden** (Inter is breder, regels breken anders af): `index` 390 px 9110 → 9219 (+109), `project-next` 390 px 6172 → 6307 (+135), `index` 1440 px 6176 → 6201 (+25), `project-next` 1440 px 6073 → 6073 (0). Navbar-hoogte onveranderd (360/390/768/1280/1440 px). Overflow: 0 op 360, 390, 768, 1280 en 1440 px voor alle 7 pagina's.
+- Gewichten (`da3d825`): 43 losse `font-weight`-getallen zijn tokens geworden (`--weight-regular/medium/semibold/bold`). Waarden zijn gelijk gebleven, de audit toonde al dat Nav 500, Button 600, Label 600 en Body 400 kloppen.
+
+### 10.3 Fase 2: overige pariteit
+
+| Stap | Commit | Wat | Gemeten effect (zie `na-r2-stappen/`) |
+|---|---|---|---|
+| Hero-tracking | `02ebaea` | "Denk het." (104 px / 40 px) had `-0,0092em` / `-0,024em` i.p.v. `-0,03em`. Oorzaak: `.slogan` (de h1) zette `letter-spacing: -0.03em`; kinderen erven die als vaste px (`-0,96 px`), niet als em. Fix: tracking op `.slogan-regel` (waar de grootte staat) | Na: `-0,030em` op 1440 en 390 px (audit). Hoogtes: 0 px verschil (`01-…md`). *Breedte van de regel is niet apart vergeleken.* |
+| Display/MD mobiel | `4123e2f`, `bab592f` | 40 px op ≤768/≤480 px naar regelhoogte 1,05 (`.sectie-kop h1/h2/.about-titel`, `.project-titel`, `.skill-fase-woord`, `.life-statement`, `.slogan-regel`, `.case-media .coming-soon-name`); `.project-beeld .coming-soon-name` apart in `bab592f` | **Bedoeld** maar >2 px: `index` 390 px +59, 768 px +56; andere pagina's +4 tot +28 (+4 px per regel). Geen overflow. `bab592f`: 0 px |
+| H3 mobiel | `59e24b9` | `.contact-value` en `.meer-projecten .project-titel` op ≤480 px: regelhoogte 1,2, tracking 0 | `index` 390 px +12, `projecten` +3. E-mailadres breekt af via bestaande `overflow-wrap: anywhere`; 0 overflow |
+| `.life-item h3` | `3208ce4` | tracking `-0,02em` → 0 | 0 px |
+| Logo | `971fa56` | `.logo` en `.footer-logo`: tracking `-0,035em` (`--tracking-logo`), regelhoogte 1 (`--leading-ui`); `.nav-container` kreeg `min-height` uit `--nav-height` | Navbar-hoogte onveranderd (94 / 65 px; `index` 105,4 / 70,2 px). `.footer-logo` −16,8 px (later gecompenseerd) |
+| Logo mobiel | `d898bb9` | `--text-logo-compact` = 20 px voor het logo op ≤480 px | 0 px. **Bewuste afwijking van Figma (Logo 28 px)** |
+| Label | `f874a59`, `6abbf0f` | 14 selectors met `--leading-ui`; NL/EN/FR-knoppen `text-transform: uppercase` (tekst staat al in hoofdletters) | −7,2 px per label; pagina's tot −122 px (`index` 390 px). Gecompenseerd, zie onder |
+| Number | `9b6811e` | `.project-nummer`, `.case-chapter-num`, `.life-nummer` met regelhoogte 1 | −8,4 px per nummer; gecompenseerd |
+| Nav link | `bbb860e` | `.nav-links a` met regelhoogte 1 | 0 px |
+| Button | `1154e1f` | `.knop`, `.knop-rand`: `min-height: var(--size-control)` (52 px), `inline-flex`, regelhoogte 1; compacte mobiele nav-CTA ongewijzigd | Knop 56,4 → **52 px (−4,4 px per knop, bedoeld)**; pagina's −4 tot −13 px. Navbar `index` desktop 105,4 → 101 px |
+| Compensatie | `ea10352`, `bca7b9d` | Padding uit de spacing-schaal (+4 px boven/onder labels, numbers, footer-logo +8, footer-links) | Zie totaal hieronder |
+| `--radius-none` | `b9f8583` | Gebruik verzonnen? Nee: token blijft, commentaar toegevoegd | Geen gebruiksplek; `0` is de standaard. De enige `border-radius` in de CSS is `50%` op de decoratieve `.hero::before`-gloed |
+| `--nav-height` voor `90px` | `e30acfa`, `f8b629a` | Test: vaste `90px` in 3 paddings vervangen door `--nav-height` | **Mislukt**: +4 px op 1440 px, −25 px op 390 px. Teruggedraaid |
+
+**Totaal fase 2 t.o.v. de stand vóór regelhoogte 1** (`3208ce4`, na Inter, na Display/MD- en H3-mobiel): alle 28 combinaties binnen **−8 tot +7 px** paginahoogte, 0 overflow (`na-r2-stappen/99-totaal-…md`). Daarin zit −4,4 px per knop (bedoeld) en +4 px per Display/MD-regel (bedoeld).
+
+| Paginahoogte | Na Inter (`ea19897`) | Eind (`bab592f`) |
+|---|---:|---:|
+| `index` 390 px | 9219 | 9289 |
+| `project-next` 390 px | 6307 | 6303 |
+| `index` 1440 px | 6201 | 6197 |
+| `project-next` 1440 px | 6073 | 6071 |
+| Pagina's met overflow (alle 7 × 5 breedtes, 360/390/768/1280/1440) | 0 | 0 |
+
+**Wat NIET gelukt is zoals gevraagd:**
+- Tijdens fase 2 gebruikte ik `git revert` + `--amend` verkeerd: commit `e30acfa` heet "Revert…" maar bevat nog de `--nav-height`-vervanging; `f8b629a` draait die echt terug (de hash `33ca024` in dat bericht bestaat niet meer; bedoeld is `e30acfa`). Ik heb geen geschiedenis herschreven.
+- De compensatie levert 2 spacing-waarden op die niet op de schaal liggen (12 px, 20 px).
+
+### 10.4 Beslissing nodig (niet door mij beslist)
+
+1. **Stijl ontbreekt in Figma:** `figcaption` (12 px / 400 / 0,04em), de maten-labels `<b>` op `index` (12 px / 600 / regelhoogte 1,4, niet hoofdletters) en `li` op gewicht 500 (Body/LG 18 px is 400). Ongewijzigd gelaten.
+2. **`<strong>` in lopende tekst:** 11 plaatsen op 6 pagina's, gewicht 600 (Body kent in Figma geen vette variant; `fase0/strong.json`).
+3. **Display/MD op 28 px:** `.case-chapter h2`, `.sectie-kop .about-titel`, `.life-statement` (≤480 px) hebben 28 px met regelhoogte 1,05 en tracking −0,03em. Dat is geen Logo (1,0 / −0,035em) en er is geen Figma-stijl op 28 px voor koppen.
+4. **`.life-statement` 72 px op regelhoogte 1,05** (Figma 0,95): D11-afwijking uit ronde 1 (staartjes); ongewijzigd.
+5. **`span.project-nummer`:** 12 px op Space Grotesk 500 (Label is Inter 600) en 20 px op 500 in "Meer projecten" (H3 is 700). Geen Figma-stijl.
+6. **Compacte CTA in mobiele navbar** (`.nav-actions .knop` ≤480 px): 12 px, geen hoofdletters, regelhoogte 1,6, geen 52 px. Alles forceren zou de navbar 5 px lager maken en de knop onbedoeld groter (52 px) maken.
+7. **`--nav-height` voor de `90px`-paddings:** meting toont +4 px (1440) en −25 px (390). Ontwerpkeuze of aanpassen?
+8. **Spacing buiten de schaal:** 12 px en 20 px door de compensatie. Alternatief op de schaal: 8 of 16 px, maar dan verschuiven nummers en sectiekoppen ca. 4 px.
+9. **Index-navbar op desktop** is 4,4 px lager (105,4 → 101 px) doordat de knop nu 52 px is.
+10. **Inter laden:** +47,6 KB fonts op `index`; geen meetbaar effect op Lighthouse. Geen actie nodig, tenzij je het zwaarder wilt wegen.
+11. **Figma-iframe op `project-next` en `project-licht-en-liefde`** vangt 8 Tab-aanslagen: niet oplosbaar zonder HTML-wijziging. Alleen gedocumenteerd.
+12. **Contrast grote oranje tekst op wit (`#ff6b00` op `#ffffff` = 2,86 : 1, D2):** bewuste keuze, niets gewijzigd. Grote tekst heeft 3 : 1 nodig, dus deze combinaties zitten eronder:
+
+| Selector | Grootte | Contrast |
+|---|---|---:|
+| `.slogan-regel[data-stage="design"] .regel-tekst` ("Ontwerp het.") | 104 / 72 / 40 px | 2,86 : 1 |
+| `.woorden-wissel` | 72 / 40 / 28 px | 2,86 : 1 |
+| `.life-statement span` | 72 / 28 px | 2,86 : 1 |
+| `.project-item:hover .project-titel` | 72 / 40 px | 2,86 : 1 |
+| `.skill-fase:hover .skill-fase-woord` | 72 / 40 px | 2,86 : 1 |
+| `.contact-row:hover .contact-value` | 40 / 28 / 20 px | 2,86 : 1 |
+| `.life-item:hover .life-nummer` | **14 px (klein, geen grote tekst)** | 2,86 : 1 |
+| `.hero-rol-plus` (decoratief "+", `aria-hidden`) | 12 px | 2,86 : 1 |
+
+*Opmerking:* de grootte-kolom komt uit de CSS (grootte per breakpoint), het contrast uit berekening (`#ff6b00` op `#ffffff`); niet opnieuw per element met de browser gemeten. De laatste twee rijen zijn kleine tekst en vallen buiten de "grote tekst"-uitzondering.
+
+### 10.5 Nog bestaande afwijkingen van Figma
+Mobiel logo 20 px (bewust), de punten 1 t/m 8 hierboven, en in `na-r2-fase2/PARITEIT-na.md`: Label 4 combinaties met verschil, Logo 2 (`h2` en `p.life-statement` op 28 px), Display/LG 1, Display/MD 1, H3 1, Body/LG 1.
+
+### 10.6 Niet gemeten
+Echte toestellen, Safari, Firefox, screenreaders, PageSpeed Insights op Vercel, EN/FR-schermen na ronde 2 (alleen NL gemeten), `inapp.js`, hover-/focusstanden na ronde 2, Lighthouse op andere pagina's dan `index` en `project-next`, en de breedte van tekstregels (alleen hoogte en positie vergeleken).

@@ -221,3 +221,11 @@ Gemeten op dezelfde data (1440 en 390 px, alle 7 pagina's).
 - Het token komt uit de CSSOM-regel die het element raakt; bij meerdere regels met `font-size` kies ik de laatst gedeclareerde. Specificiteit is niet meegewogen. Een paar elementen in "Tekst zonder token" (grootte geërfd) erven in werkelijkheid een token van hun ouder; ze staan daarom apart.
 - "Breedte" toont alleen de breedtes waarop die combinatie voorkomt (1440 en/of 390).
 - Gemeten in Chromium headless. Safari, Firefox en echte toestellen: niet gemeten.
+
+## Aanvulling (ronde 2): onverklaarde letter-spacing in "Tekst zonder token"
+
+Twee rijen (index, `span`, "Denk het."): 104 px met `-0,009em` (1440 px) en 40 px met `-0,024em` (390 px). Beide zijn `-0,96 px`. Oorzaak: `.slogan` (de `<h1>`) stelde `letter-spacing: var(--tracking-display)` (`-0.03em`) in. Een `em`-waarde wordt op het element zelf omgerekend en daarna als vaste px geërfd door `.slogan-regel`; `-0,96 px` komt bij `-0,03em` overeen met een eigen `font-size` van 32 px van de h1 (die grootte heb ik niet apart gemeten). Selector en regel: `.slogan` in `style.css` (nu verwijderd); de tracking staat sinds `02ebaea` op `.slogan-regel`, waar ook `font-size` staat. Gemeten na de fix: `-0,030em` op 104, 72 en 40 px. Een derde element met onverklaarde tracking vond ik in de audit niet: de audit toont alleen deze twee waarden (1440 en 390 px).
+
+## Stand na ronde 2
+
+Zelfde audit opnieuw gedraaid op `f8b629a` (`na-r2-fase2/audit.json`; de fix `bab592f` voor `.project-beeld .coming-soon-name` kwam daarna); tabellen in `na-r2-fase2/PARITEIT-na.md`. Combinaties met verschil per stijl: Display/LG 1, Display/MD 1, H3 1, Logo 2, Body/LG 1, Label 4; alle andere stijlen 0. De rest staat in RAPPORT.md sectie 10.4 ("Beslissing nodig").

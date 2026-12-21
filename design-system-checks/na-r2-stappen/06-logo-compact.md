@@ -1,0 +1,30 @@
+| Breedte | Pagina | Hoogte voor → na | Δ | Overflow na | Elementen met |Δhoogte|>2 px (aantal) | Max |Δy| | Grootste oorzaken (selector: Δh) |
+|---|---|---|---|---|---|---|---|
+| 390 | index | 9273 → 9273 | 0 | nee | 0 | 0.0 |  |
+| 390 | projecten | 6160 → 6160 | 0 | nee | 0 | 0.0 |  |
+| 390 | project-next | 6294 → 6294 | 0 | nee | 0 | 0.0 |  |
+| 390 | project-habit-tracker | 5264 → 5264 | 0 | nee | 0 | 0.0 |  |
+| 390 | project-s4y | 5295 → 5295 | 0 | nee | 0 | 0.0 |  |
+| 390 | project-licht-en-liefde | 5288 → 5288 | 0 | nee | 0 | 0.0 |  |
+| 390 | project-sitr | 1697 → 1697 | 0 | nee | 0 | 0.0 |  |
+| 768 | index | 8900 → 8900 | 0 | nee | 0 | 0.0 |  |
+| 768 | projecten | 6130 → 6130 | 0 | nee | 0 | 0.0 |  |
+| 768 | project-next | 6752 → 6752 | 0 | nee | 0 | 0.0 |  |
+| 768 | project-habit-tracker | 5494 → 5494 | 0 | nee | 0 | 0.0 |  |
+| 768 | project-s4y | 4375 → 4375 | 0 | nee | 0 | 0.0 |  |
+| 768 | project-licht-en-liefde | 5128 → 5128 | 0 | nee | 0 | 0.0 |  |
+| 768 | project-sitr | 1741 → 1741 | 0 | nee | 0 | 0.0 |  |
+| 1280 | index | 6240 → 6240 | 0 | nee | 0 | 0.0 |  |
+| 1280 | projecten | 3674 → 3674 | 0 | nee | 0 | 0.0 |  |
+| 1280 | project-next | 5751 → 5751 | 0 | nee | 0 | 0.0 |  |
+| 1280 | project-habit-tracker | 3303 → 3303 | 0 | nee | 0 | 0.0 |  |
+| 1280 | project-s4y | 4238 → 4238 | 0 | nee | 0 | 0.0 |  |
+| 1280 | project-licht-en-liefde | 4911 → 4911 | 0 | nee | 0 | 0.0 |  |
+| 1280 | project-sitr | 1878 → 1878 | 0 | nee | 0 | 0.0 |  |
+| 1440 | index | 6185 → 6185 | 0 | nee | 0 | 0.0 |  |
+| 1440 | projecten | 3765 → 3765 | 0 | nee | 0 | 0.0 |  |
+| 1440 | project-next | 6056 → 6056 | 0 | nee | 0 | 0.0 |  |
+| 1440 | project-habit-tracker | 3372 → 3372 | 0 | nee | 0 | 0.0 |  |
+| 1440 | project-s4y | 4333 → 4333 | 0 | nee | 0 | 0.0 |  |
+| 1440 | project-licht-en-liefde | 5130 → 5130 | 0 | nee | 0 | 0.0 |  |
+| 1440 | project-sitr | 2014 → 2014 | 0 | nee | 0 | 0.0 |  |

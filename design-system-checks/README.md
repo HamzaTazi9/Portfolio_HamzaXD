@@ -37,3 +37,19 @@ node design-system-checks/tools/diff.js <mapA/screenshots> <mapB/screenshots> [d
 
 De enige bedoelde verschillen zijn de tokenlaag (geen uiterlijke wijziging) en de kleine oranje tekst (#FF6B00 naar #B84900, D15). Er is geen verschil in hoogte of positie.
 Locale staat op `nl-BE`, anders toont de site (via i18n.js) de Engelse tekst. Twee opnames van dezelfde commit zijn identiek (gecontroleerd op 4 pagina/breedte-combinaties).
+
+## Ronde 2 (code gelijktrekken met Figma)
+
+| Map / bestand | Commit | Inhoud |
+|---|---|---|
+| `fase0/audit.json`, `../PARITEIT.md` | `b167424` (CSS) | Paritietsaudit: computed typografie per element + gebruikt `--text-*` token |
+| `na-r2-voor-inter/` | `b167424` | Hoogtes, overflow (360/390/768/1280/1440) en Lighthouse vóór Inter |
+| `na-r2-inter/` | `da3d825` | Zelfde meting na Inter 400/500/600 |
+| `na-r2-fase2/` | `f8b629a` (audit, check, Lighthouse, `meting.json`, `PARITEIT-na.md`); screenshots op `bab592f` | Eindmeting fase 2 |
+| `na-r2-stappen/` | per commit | Per stap: voor/na-vergelijking van alle elementen (hoogte, verschuiving) |
+| `nulmeting/meting-r2.json`, `tussenstand/meting-r2.json` | `8c5494f`, `9de26f4` | Opnieuw gemeten met verhoudingen (regelhoogte en tracking) |
+| `vergelijking/` (niet in git), `vergelijking-*.md` | `9de26f4` of `b6a3d3f` → `bab592f` | Naast-elkaar-afbeeldingen en pixelvergelijking boven de vouw (900 px) |
+
+Extra scripts: `audit.js` + `pariteit.js` (audit en tabellen), `check.js` (hoogtes, overflow, sleutelelementen), `elpos.js` + `elcmp.js` + `elshow.sh` (alle elementen voor/na), `r2measure.sh` (tijdelijke worktree + server + `elpos`), `lh.sh` + `lhsum.js` (Lighthouse), `vergelijk.js` (naast-elkaar en boven de vouw). `ONLYPAGES=index,projecten` beperkt de pagina's. Lighthouse is geïnstalleerd buiten het project (`lighthouse@12`, pad in `lh.sh`).
+
+De ruwe `elpos`-bestanden (groot) staan alleen in de scratchpad van de sessie en zijn niet bewaard; de tabellen uit `elcmp.js` staan in `na-r2-stappen/`.

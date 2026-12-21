@@ -1,0 +1,30 @@
+| Breedte | Pagina | Hoogte voor → na | Δ | Overflow na | Elementen met |Δhoogte|>2 px (aantal) | Max |Δy| | Grootste oorzaken (selector: Δh) |
+|---|---|---|---|---|---|---|---|
+| 390 | index | 9290 → 9289 | -1 | nee | 34 | 9.1 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 390 | projecten | 6177 → 6184 | 7 | nee | 17 | 11.2 | a.logo: -12; span.project-nummer: -12; button: -7.2; button: -7.2 |
+| 390 | project-next | 6311 → 6303 | -8 | nee | 21 | 10.3 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 390 | project-habit-tracker | 5281 → 5274 | -7 | nee | 19 | 9.1 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 390 | project-s4y | 5312 → 5304 | -8 | nee | 21 | 9.9 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 390 | project-licht-en-liefde | 5305 → 5297 | -8 | nee | 21 | 9.9 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 390 | project-sitr | 1713 → 1712 | -1 | nee | 20 | 6.0 | a.logo: -12; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | index | 8917 → 8920 | 3 | nee | 38 | 10.6 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | projecten | 6147 → 6152 | 5 | nee | 17 | 11.3 | a.logo: -16.8; span.project-nummer: -12; button: -7.2; button: -7.2 |
+| 768 | project-next | 6768 → 6764 | -4 | nee | 23 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | project-habit-tracker | 5511 → 5507 | -4 | nee | 19 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | project-s4y | 4391 → 4387 | -4 | nee | 21 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | project-licht-en-liefde | 5145 → 5141 | -4 | nee | 21 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 768 | project-sitr | 1758 → 1756 | -2 | nee | 20 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | index | 6257 → 6254 | -3 | nee | 33 | 10.6 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | projecten | 3691 → 3693 | 2 | nee | 17 | 8.8 | a.logo: -16.8; span.project-nummer: -12; button: -7.2; button: -7.2 |
+| 1280 | project-next | 5768 → 5766 | -2 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | project-habit-tracker | 3320 → 3321 | 1 | nee | 16 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | project-s4y | 4254 → 4257 | 3 | nee | 19 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | project-licht-en-liefde | 4928 → 4925 | -3 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1280 | project-sitr | 1895 → 1891 | -4 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | index | 6201 → 6197 | -4 | nee | 34 | 10.6 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | projecten | 3782 → 3782 | 0 | nee | 14 | 8.5 | a.logo: -16.8; span.project-nummer: -12; button: -7.2; button: -7.2 |
+| 1440 | project-next | 6073 → 6071 | -2 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | project-habit-tracker | 3389 → 3389 | 0 | nee | 16 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | project-s4y | 4350 → 4352 | 2 | nee | 19 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | project-licht-en-liefde | 5147 → 5145 | -2 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
+| 1440 | project-sitr | 2031 → 2027 | -4 | nee | 22 | 8.5 | a.logo: -16.8; button: -7.2; button: -7.2; button: -7.2 |
