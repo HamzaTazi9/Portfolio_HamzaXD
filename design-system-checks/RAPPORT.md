@@ -377,7 +377,7 @@ Zie sectie 10 voor de volledige lijst met commits per stap.
 | Number | `9b6811e` | `.project-nummer`, `.case-chapter-num`, `.life-nummer` met regelhoogte 1 | −8,4 px per nummer; gecompenseerd |
 | Nav link | `bbb860e` | `.nav-links a` met regelhoogte 1 | 0 px |
 | Button | `1154e1f` | `.knop`, `.knop-rand`: `min-height: var(--size-control)` (52 px), `inline-flex`, regelhoogte 1; compacte mobiele nav-CTA ongewijzigd | Knop 56,4 → **52 px (−4,4 px per knop, bedoeld)**; pagina's −4 tot −13 px. Navbar `index` desktop 105,4 → 101 px |
-| Compensatie | `ea10352`, `bca7b9d` | Padding uit de spacing-tokens: +4 px (`--space-1`) boven/onder labels en numbers, +8 px (`--space-2`) op footer-logo en `.status-label`; **daarnaast twee samengestelde waarden buiten de schaal: 12 px (`.project-nummer`, `.case-chapter-num`, `.coming-soon-label`, `.tijdlijn-wanneer`: `calc(space-2 + space-1)`) en 20 px (`.sectie-kop-boven`: `calc(space-3 + space-1)`)** *(correctie ronde 3: eerder stond hier alleen 4 en 8 px)* | Zie totaal hieronder |
+| Compensatie | `ea10352`, `bca7b9d` | Padding uit de spacing-tokens: +4 px (`--space-1`) boven/onder labels en numbers, +8 px (`--space-2`) op footer-logo en `.status-label`; **daarnaast twee samengestelde waarden buiten de schaal: 12 px (`.project-nummer`, `.case-chapter-num`, `.coming-soon-label`: `calc(space-2 + space-1)`; `.tijdlijn-wanneer` krijgt 8 + 4 px en ligt wel op de schaal) en 20 px (`.sectie-kop-boven`: `calc(space-3 + space-1)`)** *(correctie ronde 3: eerder stond hier alleen 4 en 8 px)* | Zie totaal hieronder |
 | `--radius-none` | `b9f8583` | Gebruik verzonnen? Nee: token blijft, commentaar toegevoegd | Geen gebruiksplek; `0` is de standaard. De enige `border-radius` in de CSS is `50%` op de decoratieve `.hero::before`-gloed |
 | `--nav-height` voor `90px` | `e30acfa`, `f8b629a` | Test: vaste `90px` in 3 paddings vervangen door `--nav-height` | **Mislukt**: +4 px op 1440 px, −25 px op 390 px. Teruggedraaid |
 
@@ -512,7 +512,7 @@ Effecten zijn gemeten of, waar aangegeven, direct uit de gemeten waarden bereken
 | 7 | `90px` in hero/projecten/case-padding | Ongewijzigd | Naar `--nav-height`: **gemeten** +4 px op 1440 px, −25 px op 390 px |
 | 8 | Spacing 12 px en 20 px (compensatie) | Ongewijzigd | Naar 8 en 16 px (op de schaal): ca. −4 px per element (berekend), tekst staat dan ca. 4 px hoger |
 | 9 | Navbar `index` desktop 101 px (was 105,4 px) | Ongewijzigd | `min-height` op de navbar-actie terug naar 105,4 px: +4,4 px (gemeten 105,4 → 101) |
-| 10 | Inter laden (+47,6 KB, CLS +0,0023, LCP +0,06 s) | Ongewijzigd | Terug naar systeemfont: Figma-Body (Inter) niet meer gehaald; paginahoogtes veranderen (Inter → systeemfont: ronde 2 mat +25 tot +135 px op `index`/`project-next`) |
+| 10 | Inter laden (+47,6 KB, CLS +0,0023, LCP +0,06 s) | Ongewijzigd | Terug naar systeemfont: Figma-Body (Inter) niet meer gehaald; paginahoogtes veranderen (de Inter-wissel gaf in ronde 2 +0 tot +154 px per pagina, het meest op `projecten` bij 360 px) |
 | 11 | Figma-iframe vangt 8 Tab-aanslagen (`project-next`, `project-licht-en-liefde`) | Ongewijzigd | HTML aanpassen (niet binnen de regels van ronde 2 en 3): gemeten 8 aanslagen minder |
 | 12 | Grote oranje tekst `#ff6b00` op wit, 2,86 : 1 (D2) | Ongewijzigd | Naar `#b84900` (5,26 : 1): contrast +2,4, maar de merkkleur van de koppen verandert. Twee kleine teksten (`.life-nummer` hover 14 px, "+" in de hero) vallen onder 3 : 1 en zijn geen grote tekst |
 
