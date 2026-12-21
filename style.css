@@ -4,20 +4,67 @@
   box-sizing: border-box;
 }
 
+/* ==========================================================================
+   DESIGN TOKENS (design system v1.0, Figma-bestand "Reverse engineer portfolio")
+   Laag 1: primitives (ruwe waarden). Laag 2: semantic tokens (rollen).
+   Componenten gebruiken alleen semantic tokens.
+   ========================================================================== */
 :root {
-  --primary: #ffffff;
-  --secondary: #f5f5f5;
-  --dark: #0a0a0a;
-  --dark-secondary: #1a1a1a;
-  --accent: #ff6b00;
-  --accent-light: #ff8533;
-  --ink: #1a1a2e;
-  --ink-light: #33334d;
-  --text: #0a0a0a;
-  --text-muted: #666666;
-  --border: #e0e0e0;
+  /* Primitives: kleur */
+  --color-black-950: #0a0a0a;
+  --color-grey-600: #666666;
+  --color-grey-200: #e0e0e0;
+  --color-white: #ffffff;
+  --color-orange-500: #ff6b00;
+  --color-orange-700: #b84900;
+
+  /* Semantic: kleur */
+  --color-text-primary: var(--color-black-950);
+  --color-text-secondary: var(--color-grey-600);
+  --color-text-inverse: var(--color-white);
+  --color-text-accent: var(--color-orange-700); /* D15, nog niet toegepast */
+  --color-text-on-accent: var(--color-black-950);
+  --color-surface-default: var(--color-white);
+  --color-surface-inverse: var(--color-black-950);
+  --color-accent-fill: var(--color-orange-500);
+  --color-border-default: var(--color-grey-200);
+  --color-border-strong: var(--color-black-950);
+
+  /* Semantic: spacing (D13), schaal op 8 px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 64px;
+  --space-8: 96px;
+
+  /* Semantic: vorm en layout (D1, D5, D6) */
+  --radius-none: 0;
+  --border-width-hairline: 1px;
+  --size-control: 52px;
+  --size-icon-button: 48px;
+  --layout-container-max: 1400px;
+  --layout-margin: 32px;
+
+  /* Lettertype */
   --font-display:
     "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Legacy-namen: aliassen naar de tokens hierboven, zodat niets breekt.
+     Vervang ze geleidelijk door de tokens en verwijder ze daarna (D17). */
+  --primary: var(--color-surface-default);
+  --dark: var(--color-surface-inverse);
+  --accent: var(--color-accent-fill);
+  --text: var(--color-text-primary);
+  --text-muted: var(--color-text-secondary);
+  --border: var(--color-border-default);
+  --secondary: #f5f5f5;       /* D17: niet in systeem, gebruik nog te controleren */
+  --dark-secondary: #1a1a1a;  /* D17 */
+  --accent-light: #ff8533;    /* D17: nog 2 keer in gebruik */
+  --ink: #1a1a2e;             /* D17 */
+  --ink-light: #33334d;       /* D17 */
 }
 
 body {
@@ -129,7 +176,7 @@ html {
   z-index: 1;
   width: 7px;
   height: 7px;
-  background: #ffffff;
+  background: var(--color-text-inverse);
   border: 1px solid var(--accent);
 }
 
@@ -343,7 +390,7 @@ html {
 .knop:hover {
   background: var(--text);
   border-color: var(--text);
-  color: #ffffff;
+  color: var(--color-text-inverse);
 }
 
 .hero {
@@ -434,7 +481,7 @@ html {
   z-index: 0;
   padding: 0.2rem 0.45rem;
   background: var(--accent);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -585,7 +632,7 @@ html {
   position: absolute;
   width: 9px;
   height: 9px;
-  background: #ffffff;
+  background: var(--color-text-inverse);
   border: 1px solid var(--accent);
 }
 
@@ -613,7 +660,7 @@ html {
   transform: translateX(-50%);
   padding: 0.2rem 0.45rem;
   background: var(--accent);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
   font-size: 0.75rem;
@@ -1021,7 +1068,7 @@ section {
 .contact-row:hover .pijl {
   background: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   transform: rotate(45deg);
 }
 
@@ -1055,7 +1102,7 @@ section {
 /* ===== Footer: one quiet dark row that closes the page ===== */
 footer {
   background: var(--dark);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   padding: 2.5rem 2rem;
 }
 
@@ -1078,7 +1125,7 @@ footer {
   font-weight: 700;
   letter-spacing: -0.02em;
   text-transform: none;
-  color: #ffffff;
+  color: var(--color-text-inverse);
   text-decoration: none;
 }
 
@@ -1190,7 +1237,7 @@ footer {
       transparent 50%
     ),
     var(--dark);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   text-align: center;
 }
 
@@ -1426,7 +1473,7 @@ footer {
   position: absolute;
   width: 9px;
   height: 9px;
-  background: #ffffff;
+  background: var(--color-text-inverse);
   border: 1px solid var(--accent);
 }
 
@@ -1509,7 +1556,7 @@ footer {
 .project-item:hover .pijl {
   background: var(--accent);
   border-color: var(--accent);
-  color: #ffffff;
+  color: var(--color-text-inverse);
   transform: rotate(45deg);
 }
 
@@ -1714,7 +1761,7 @@ footer {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.1);
-  background: #ffffff;
+  background: var(--color-text-inverse);
 }
 
 .figma-kader iframe {
@@ -2262,7 +2309,7 @@ footer {
   z-index: 1;
   width: 7px;
   height: 7px;
-  background: #ffffff;
+  background: var(--color-text-inverse);
   border: 1px solid var(--accent);
   transform: scale(0);
   transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
