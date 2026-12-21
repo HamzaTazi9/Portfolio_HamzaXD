@@ -612,7 +612,6 @@ html {
 .slogan {
   font-family: var(--font-display);
   font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-display);
   /* D11-afwijking: 1.05 i.p.v. 0.95 zodat staartjes op 390/768 px vrij blijven */
   line-height: var(--leading-display-md);
   margin-bottom: var(--space-5);
@@ -622,6 +621,8 @@ html {
 .slogan-regel {
   display: block;
   font-size: var(--text-display-xl);
+  /* hier en niet op .slogan: em wordt anders omgerekend naar de kleine h1-grootte en geerfd als vaste px */
+  letter-spacing: var(--tracking-display);
 }
 
 .slogan-regel .regel-tekst {
