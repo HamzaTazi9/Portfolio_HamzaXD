@@ -357,7 +357,7 @@ Zie sectie 10 voor de volledige lijst met commits per stap.
 | `project-next`: LCP / FCP | 3,98 s / 1,57 s | 3,99 s / 1,83 s | 4,06 s / 1,56 s |
 | `project-next`: TBT / CLS | 5361 ms / 0,0008 | 5575 ms / 0,0014 | 4933 ms / 0,0010 |
 
-- **Stopcriterium niet gehaald:** performance daalde niet (>5 punten), LCP steeg niet >0,3 s (index +0,00, `project-next` +0,01), geen overflow. CLS steeg met 0,0023 (index) en 0,0006, dus ruim onder 0,01: **de fallback-`@font-face` met `size-adjust` (stap 1e) is niet nodig en niet gemaakt.**
+- **Stopcriterium niet gehaald:** performance daalde niet (>5 punten), LCP steeg niet >0,3 s (index 2,28 s vóór en na Inter, +0,00; `project-next` 3,98 → 3,99 s). *Correctie ronde 3:* aan het **eind van ronde 2** is de LCP van `index` 2,34 s (+0,06 s t.o.v. vóór Inter) en van `project-next` 4,06 s (+0,08 s). Dat blijft ver onder de 0,3 s-drempel, maar het is wel een meetbare stijging; of die door Inter of door ruis komt is niet te zeggen (3 runs, performance bleef 97). CLS steeg met 0,0023 (index) en 0,0006, dus ruim onder 0,01: **de fallback-`@font-face` met `size-adjust` (stap 1e) is niet nodig en niet gemaakt.**
 - `project-next` heeft een lage score door de ingebedde Figma-iframe (TBT ≈ 5 s); die score schommelt (46 tot 56) en zegt weinig over Inter. De 3 runs ná Inter geven 46 / 46 / 46.
 - Fontverzoeken in de Lighthouse-netwerklijst van `index`: 2 vóór, 3 na Inter. Gemeten **+47,6 KB** fontdata op `index` (23,3 → 70,9 KB). Het `project-next`-getal (520 KB) is niet uitgesplitst; de Figma-iframe kan daar ook fonts aan toevoegen.
 - **Paginahoogtes veranderden** (Inter is breder, regels breken anders af): `index` 390 px 9110 → 9219 (+109), `project-next` 390 px 6172 → 6307 (+135), `index` 1440 px 6176 → 6201 (+25), `project-next` 1440 px 6073 → 6073 (0). Navbar-hoogte onveranderd (360/390/768/1280/1440 px). Overflow: 0 op 360, 390, 768, 1280 en 1440 px voor alle 7 pagina's.
@@ -377,7 +377,7 @@ Zie sectie 10 voor de volledige lijst met commits per stap.
 | Number | `9b6811e` | `.project-nummer`, `.case-chapter-num`, `.life-nummer` met regelhoogte 1 | −8,4 px per nummer; gecompenseerd |
 | Nav link | `bbb860e` | `.nav-links a` met regelhoogte 1 | 0 px |
 | Button | `1154e1f` | `.knop`, `.knop-rand`: `min-height: var(--size-control)` (52 px), `inline-flex`, regelhoogte 1; compacte mobiele nav-CTA ongewijzigd | Knop 56,4 → **52 px (−4,4 px per knop, bedoeld)**; pagina's −4 tot −13 px. Navbar `index` desktop 105,4 → 101 px |
-| Compensatie | `ea10352`, `bca7b9d` | Padding uit de spacing-schaal (+4 px boven/onder labels, numbers, footer-logo +8, footer-links) | Zie totaal hieronder |
+| Compensatie | `ea10352`, `bca7b9d` | Padding uit de spacing-tokens: +4 px (`--space-1`) boven/onder labels en numbers, +8 px (`--space-2`) op footer-logo en `.status-label`; **daarnaast twee samengestelde waarden buiten de schaal: 12 px (`.project-nummer`, `.case-chapter-num`, `.coming-soon-label`, `.tijdlijn-wanneer`: `calc(space-2 + space-1)`) en 20 px (`.sectie-kop-boven`: `calc(space-3 + space-1)`)** *(correctie ronde 3: eerder stond hier alleen 4 en 8 px)* | Zie totaal hieronder |
 | `--radius-none` | `b9f8583` | Gebruik verzonnen? Nee: token blijft, commentaar toegevoegd | Geen gebruiksplek; `0` is de standaard. De enige `border-radius` in de CSS is `50%` op de decoratieve `.hero::before`-gloed |
 | `--nav-height` voor `90px` | `e30acfa`, `f8b629a` | Test: vaste `90px` in 3 paddings vervangen door `--nav-height` | **Mislukt**: +4 px op 1440 px, −25 px op 390 px. Teruggedraaid |
 
@@ -406,7 +406,7 @@ Zie sectie 10 voor de volledige lijst met commits per stap.
 7. **`--nav-height` voor de `90px`-paddings:** meting toont +4 px (1440) en −25 px (390). Ontwerpkeuze of aanpassen?
 8. **Spacing buiten de schaal:** 12 px en 20 px door de compensatie. Alternatief op de schaal: 8 of 16 px, maar dan verschuiven nummers en sectiekoppen ca. 4 px.
 9. **Index-navbar op desktop** is 4,4 px lager (105,4 → 101 px) doordat de knop nu 52 px is.
-10. **Inter laden:** +47,6 KB fonts op `index`; geen meetbaar effect op Lighthouse. Geen actie nodig, tenzij je het zwaarder wilt wegen.
+10. **Inter laden:** kost **+47,6 KB fonts** op `index` (23,3 → 70,9 KB), **CLS +0,0023** (0,0367 → 0,0390) en aan het eind van ronde 2 **LCP +0,06 s** (2,28 → 2,34 s); de Lighthouse-score bleef 97 *(correctie ronde 3: eerder stond hier "geen meetbaar effect", dat was te stellig)*. Geen overschrijding van de gestelde drempels.
 11. **Figma-iframe op `project-next` en `project-licht-en-liefde`** vangt 8 Tab-aanslagen: niet oplosbaar zonder HTML-wijziging. Alleen gedocumenteerd.
 12. **Contrast grote oranje tekst op wit (`#ff6b00` op `#ffffff` = 2,86 : 1, D2):** bewuste keuze, niets gewijzigd. Grote tekst heeft 3 : 1 nodig, dus deze combinaties zitten eronder:
 
@@ -427,4 +427,104 @@ Zie sectie 10 voor de volledige lijst met commits per stap.
 Mobiel logo 20 px (bewust), de punten 1 t/m 8 hierboven, en in `na-r2-fase2/PARITEIT-na.md`: Label 4 combinaties met verschil, Logo 2 (`h2` en `p.life-statement` op 28 px), Display/LG 1, Display/MD 1, H3 1, Body/LG 1.
 
 ### 10.6 Niet gemeten
-Echte toestellen, Safari, Firefox, screenreaders, PageSpeed Insights op Vercel, EN/FR-schermen na ronde 2 (alleen NL gemeten), `inapp.js`, hover-/focusstanden na ronde 2, Lighthouse op andere pagina's dan `index` en `project-next`, en de breedte van tekstregels (alleen hoogte en positie vergeleken).
+Echte toestellen, Safari, Firefox, screenreaders, PageSpeed Insights op Vercel, EN/FR-schermen na ronde 2 (alleen NL gemeten), `inapp.js`, hover-/focusstanden na ronde 2, Lighthouse op andere pagina's dan `index` en `project-next`, en de breedte van tekstregels (alleen hoogte en positie vergeleken). *In ronde 3 is hiervan alsnog gemeten: WebKit (de engine van Safari), EN/FR, hover en focus, regellengte; zie sectie 11. Nog steeds niet gemeten: Firefox, echte toestellen, screenreaders, PageSpeed Insights, `inapp.js`.*
+
+
+---
+
+## 11. Ronde 3: wat in ronde 2 "niet gemeten" of "open" was
+
+### 11.1 Omgeving en methode
+- **Browsers:** Chromium Headless Shell **161.0.8219.4** en WebKit **27.2** (Playwright 1.66.1). **Firefox is niet gemeten:** de Playwright-Firefox 162.0.1 start in deze omgeving niet (`Could not find profile folder`, ook met een eigen profielmap en zonder sandbox).
+- **Let op, Chromium-versie:** bij het installeren van WebKit en Firefox ruimde Playwright de oude Chromium (1217) op; ik gebruik nu 161. Controle: de NL-paginahoogtes van 35 pagina/breedte-combinaties zijn **identiek** aan de eerdere meting (`na-r2-fase2/check.json`, maximaal 0 px verschil), dus de reeks blijft vergelijkbaar.
+- **Talen:** `?lang=en` en `?lang=fr` (zoals `i18n.js` het doet); gecontroleerd dat `html[lang]` klopt en dat de knoptekst vertaald is (`Let's talk`, `Parlons-en`).
+- **Foutbron in mijn eigen meting (gecorrigeerd):** in de eerste EN/FR-runs draaiden vier metingen tegelijk op één simpele server. Daardoor kwam er één keer een pagina zonder stylesheet (EN, 360 px) en één keer een niet-vertaalde pagina (FR, 390 px) in de data. Die cellen zijn verwijderd en opnieuw gemeten; `tekstpassing.js` controleert nu of CSS, Inter en taal geladen zijn en herlaadt anders (1 herlaadactie nodig in EN en 1 in FR, daarna correct). `chromium-en/fr.json` (360 px `index` en `projecten`) zijn vervangen door de herhaalde meting. Twee metingen (`lines.js` en `hoverkind.js`) hadden bovendien een eigen fout (spaties uit de HTML meegeteld, resp. een `evaluate` met twee argumenten die stil alles oversloeg); beide zijn gecorrigeerd en opnieuw gedraaid.
+- Scripts: `tools/r3.js`, `tekstpassing.js`, `interactie.js`, `hoverkind.js`, `lines.js`, `reduced.js`. Data: `na-r3-stappen/fase1/`, `na-r3-stappen/fase2/`.
+
+### 11.2 Resultaten (fase 1, gemeten op `f6b4bf2`, dus vóór de fixes van ronde 3)
+
+**EN, FR en browsers: overflow en paginahoogte** (7 pagina's × 360/390/768/1280/1440 px = 35 combinaties per rij)
+
+| Browser / taal | Overflow (`scrollWidth > innerWidth`) | Hoogte t.o.v. Chromium-NL |
+|---|---:|---|
+| Chromium NL | 0 / 35 | — |
+| Chromium EN | 0 / 35 | 0,96 – 1,00 × |
+| Chromium FR | 0 / 35 | 0,97 – 1,02 × |
+| WebKit NL | 0 / 35 | verschil > 4 px bij 2 combinaties (zie onder) |
+| WebKit EN | 0 / 35 | 0,96 – 1,00 × |
+| WebKit FR | 0 / 35 | 0,97 – 1,02 × |
+
+- Een aantal EN/FR-pagina's heeft dezelfde hoogte als NL (o.a. `project-habit-tracker`, `project-sitr`). Dat past bij het eerder genoemde punt dat enkele SEO-alinea's nog geen EN/FR-vertaling hebben; niet apart onderzocht.
+
+**Tekst, knoppen en navbar** (Chromium NL/EN/FR en WebKit FR; `tekstpassing.js`)
+- **Tekst breder dan het eigen vak:** alleen `a.logo` ("Hamza"), en dat is het bewust uitstekende selectiekader (decoratief). Geen enkele andere tekst loopt uit zijn vak.
+- **Overlap tussen navbar-elementen** (logo, taalknoppen, CTA, terug-link, nav-links): 0 in alle vier.
+- **Knoppen en terug-link:** altijd 1 tekstregel, in alle talen en op alle breedtes (0 uitzonderingen). Kleinste marge tussen navbar-inhoud en rechterrand: **16 px** (op 360 en 390 px).
+- Franse CTA's: `Parlons-en` (97,9 px) is smaller dan NL `Laten we praten` (126,9 px). De terug-link is in FR breder (79,3 px op `projecten`, 156,1 px op case-pagina's) maar past (marge 16 px).
+- *Beperking:* mijn eerste, grovere test (bounding-box-overlap op alle tekst) gaf 35 "overlap"-meldingen. Die bleken uitsluitend de hero-slogan (regelhoogte 1,05 is kleiner dan het lettervak, de tekst zelf overlapt niet) en de bewust gestapelde woordenwisselaar. Dat is aan de hand van de elementlijst beoordeeld, niet met glyph-per-glyph-controle; twee schermafbeeldingen (`index` 390 px en `projecten` 1440 px) heb ik bekeken.
+
+**Verschil WebKit en Chromium groter dan 4 px (paginahoogte)**
+| Combinatie | Verschil | Oorzaak |
+|---|---:|---|
+| 360 px `index` (NL / EN / FR) | +42 px (NL, EN en FR gelijk) | `h3.project-titel` "Habit Tracker" (40 px) breekt in WebKit over 2 regels (84 px) in een vak van 240 px, in Chromium 1 regel (42 px) |
+| 360 px `projecten` (NL / EN / FR) | +12 tot +13 px | zelfde soort afbreking |
+Alle andere 33 combinaties per taal: verschil ≤ 4 px. Geen overflow in WebKit. (De oorzaak is met `elpos.js` op elementniveau vastgesteld.)
+
+**Hover en focus-visible** (Chromium, alle 7 pagina's; focus op 1440 en 390 px via Tab, hover op 1440 px; `interactie.js`, `hoverkind.js`)
+- **115 interactieve elementen op 1440 px en 111 op 390 px:** alle worden met Tab bereikt, alle tonen `:focus-visible`, alle hebben een `2px solid` focusring. 0 zonder zichtbare indicator.
+- **Contrast van de ring** (tegen de dichtstbijzijnde effen achtergrond van de ouder): `#b84900` op wit 5,26 : 1 (60 elementen op 1440 px), `#0a0a0a` op wit 19,80 : 1 (7), `#ff6b00` op `#0a0a0a` 6,93 : 1 (42), `#b84900` op `#0a0a0a` **3,76 : 1** (6, de kleinste). Alle ≥ 3 : 1. *Beperking:* waar een element op een afbeelding of verloop staat, is niet tegen de afbeelding gemeten; de navbar (wit 95%) is als wit gerekend.
+- **Hover:** 7 logo's schalen (transform, geen lay-out), 65 links wisselen kleur, 7 knoppen wisselen achtergrond en kleur; bij 36 elementen verandert het element zelf niets (de taalknop NL die al actief is, en kaarten/rijen waar de hover op de kinderen werkt). Op 36 kaarten/rijen/nav-links/footer-links (`hoverkind.js`, eerste 3 per type) is bij hover **0** lay-outverschuiving gemeten (offsetgeometrie van het element en alle kinderen, buren en documenthoogte). *Beperking:* alleen de eerste 3 per type; Safari tabt standaard niet naar links (browserinstelling), dat is niet gemeten.
+
+**Regellengte** (tekens per volle regel van lopende tekst, norm 45–80; `lines.js`, na correctie van de telling)
+- **390 px:** alle alineatypes zitten tussen 6 en 44 tekens per volle regel (vak 260 – 326 px). Dat is onder 45, wat bij zo'n smal scherm normaal is; niets aangepast.
+- **768 en 1440 px:** het merendeel van de tekst ligt binnen 45–80 (`hero-uitleg` 61–67, `.sectie-kop p` 47–57, `.about-body p` 73–81). Daarbuiten: **onder 45** bij `.project-uitleg` (37–54), `.skill-fase-uitleg` (35–39), `.life-item p` (28–38), `.tijdlijn li` (21–35) en `.case-changes li` (9–95, tabelrijen); **boven 80** bij `.case-lead p` (67–83), `.case-chapter-body p` (61–86), `.about-body p` (tot 81) en een 14 px-`p` op 768 px (90–96). Geen wijziging: de afwijkingen zijn klein of horen bij kolombreedtes/tabelrijen, en je vroeg niets te wijzigen zonder noodzaak.
+
+**Reduced motion** (`reduced.js`, na 6,5 s en direct na hover)
+- Vóór de fix liepen onder `prefers-reduced-motion: reduce` nog door: `pulse` (logo-punt, alle 7 pagina's) en `float` (hero-gloed), `scroll-behavior` bleef `smooth`, en 79 van 79 gemeten hover-transities liepen. Alleen `statusPulse` en 2 transities waren afgedekt (2 `reduce`-regels in `style.css`).
+
+### 11.3 Hersteld (fase 2)
+| Commit | Wat | Voor → na |
+|---|---|---|
+| `09d52cf` | Reduced motion: `html { scroll-behavior: auto }` en alle `animation-` en `transition-duration` naar 0,01 ms met 1 iteratie en zonder vertraging | Lopende oneindige animaties 2 → **0**; `scroll-behavior` `smooth` → `auto`; hover-transities lopend 79/79 → **0/79**. Zonder reduce **ongewijzigd** (`pulse` 14 combinaties, hover 79/79; `na-r3-stappen/fase2/reduced-na.json`). Alle keyframes eindigen op de rustwaarde; schermafbeelding `index` 1440 px in reduce-modus bekeken (hero, logo-kader, knoppen normaal) |
+| `248321b` | `body { font-weight: var(--weight-regular) }` (was impliciet 400) | Histogram van `font-weight`, `font-size`, `line-height` en `font-family` op 7 pagina's × 1440/390 px: **0 verschillen** (`gewichten-voor/na.json`) |
+
+- **Niet gedaan, met reden:** geen overflow, afgekapte tekst of onzichtbare focusring gevonden, dus daar valt niets te herstellen. `--radius-none` blijft staan zoals gedocumenteerd: er bestaat geen radius om op `0` te zetten (de enige `border-radius` is `50%` op de decoratieve hero-gloed).
+
+### 11.4 Wat niet gelukt is
+- Firefox start niet (zie 11.1).
+- Mijn eerste EN/FR-metingen waren deels onbetrouwbaar door parallelle belasting; hersteld door opnieuw meten, maar het toont dat de metingen gevoelig zijn voor belasting.
+- `figcaption` en andere stijlen zonder Figma-equivalent zijn niet getoetst op iets anders dan afmetingen.
+
+### 11.5 Nog niet gemeten
+Firefox, echte toestellen (iOS Safari, Android Chrome, touch), screenreaders (VoiceOver, NVDA), PageSpeed Insights op Vercel, `inapp.js`, hover op alle kaarten (alleen eerste 3 per type), Tab-volgorde in Safari, focus tegen afbeeldingsachtergronden, EN/FR-schermafbeeldingen (alleen maten en overflow), prestaties in EN/FR.
+
+### 11.6 Keuzetabel: de 12 punten uit 10.4 (niet door mij beslist)
+Effecten zijn gemeten of, waar aangegeven, direct uit de gemeten waarden berekend; "niet gemeten" betekent dat ik het effect niet heb gemeten.
+
+| # | Punt | Laten zoals het is | Aanpassen (effect) |
+|---|---|---|---|
+| 1 | `figcaption`, maten-labels `<b>`, `li` op 500 hebben geen Figma-stijl | Ongewijzigd | Naar Label/Body: Label heeft regelhoogte 1 (−7,2 px per 12 px-regel; maten-label 1,4 → 1: −4,8 px, berekend) en bij `figcaption` hoofdletters en tracking 0,04 → 0,12em (breedte niet gemeten); `li` 500 → 400 (breedte niet gemeten) |
+| 2 | `<strong>` op 600 in lopende tekst (11 plaatsen) | Ongewijzigd | Naar 500 of 400: geen lay-outhoogte-effect verwacht, regeleinden kunnen verschuiven (niet gemeten) |
+| 3 | Koppen op 28 px (Display-regelhoogte 1,05, tracking −0,03em) | Ongewijzigd | Naar Logo (1,0 / −0,035em): −1,4 px per regel (berekend); of een nieuwe 28 px-stijl in Figma |
+| 4 | `.life-statement` 72 px op 1,05 (Figma 0,95) | Ongewijzigd | Naar 0,95: −7,2 px per regel (berekend); risico op botsende staartjes (ronde 1) |
+| 5 | `span.project-nummer` 12 px op 500 en 20 px op 500 | Ongewijzigd | Naar Inter 600 (Label) en Space Grotesk 700 (H3): alleen gewicht; breedte niet gemeten |
+| 6 | Mobiele nav-CTA: 12 px, geen hoofdletters, 37,2 px hoog | Ongewijzigd | Naar Button/52 px: +14,8 px hoog; navbar op `index` ≤ 480 px van 70,2 → ca. 85 px (berekend) |
+| 7 | `90px` in hero/projecten/case-padding | Ongewijzigd | Naar `--nav-height`: **gemeten** +4 px op 1440 px, −25 px op 390 px |
+| 8 | Spacing 12 px en 20 px (compensatie) | Ongewijzigd | Naar 8 en 16 px (op de schaal): ca. −4 px per element (berekend), tekst staat dan ca. 4 px hoger |
+| 9 | Navbar `index` desktop 101 px (was 105,4 px) | Ongewijzigd | `min-height` op de navbar-actie terug naar 105,4 px: +4,4 px (gemeten 105,4 → 101) |
+| 10 | Inter laden (+47,6 KB, CLS +0,0023, LCP +0,06 s) | Ongewijzigd | Terug naar systeemfont: Figma-Body (Inter) niet meer gehaald; paginahoogtes veranderen (Inter → systeemfont: ronde 2 mat +25 tot +135 px op `index`/`project-next`) |
+| 11 | Figma-iframe vangt 8 Tab-aanslagen (`project-next`, `project-licht-en-liefde`) | Ongewijzigd | HTML aanpassen (niet binnen de regels van ronde 2 en 3): gemeten 8 aanslagen minder |
+| 12 | Grote oranje tekst `#ff6b00` op wit, 2,86 : 1 (D2) | Ongewijzigd | Naar `#b84900` (5,26 : 1): contrast +2,4, maar de merkkleur van de koppen verandert. Twee kleine teksten (`.life-nummer` hover 14 px, "+" in de hero) vallen onder 3 : 1 en zijn geen grote tekst |
+
+### 11.7 Samenvatting in gewone taal (voor Hamza)
+**Wat goed is.** In Chromium en WebKit (Safari-engine), in NL, EN en FR, op 360, 390, 768, 1280 en 1440 px is er nergens horizontale overflow. Knoppen en navigatie passen overal op één regel en overlappen niet, ook niet met de lange Franse teksten. Elk klikbaar element heeft een duidelijke focusring van minstens 3 : 1 contrast (kleinste 3,76 : 1) en hover verschuift niets. De Chromium-wissel veranderde je meetreeks niet (0 px verschil).
+
+**Wat fout was en hersteld is.** Voor mensen die "minder beweging" aan hebben staan, bleven de pulserende logo-punt en de zwevende gloed nonstop bewegen, de pagina scrolde vloeiend en alle hover-effecten liepen. Dat is nu uit (commit `09d52cf`); voor andere bezoekers is niets veranderd. Daarnaast gebruikt `body` nu het gewichtstoken (`248321b`); dat is zonder zichtbaar verschil gemeten.
+
+**Wat ik niet kon of kan zeggen.** Firefox start niet in mijn testomgeving. WebKit toont op 360 px de kop "Habit Tracker" over twee regels (index +42 px); dat is geen fout maar wel een verschil. Echte telefoons, screenreaders en PageSpeed Insights op Vercel zijn niet gemeten.
+
+**Wat jij moet beslissen.** De 12 punten in 11.6, elk met "laten" of "aanpassen" en het effect in px. Ik heb er geen enkele zelf beslist.
+
+**Eerlijk over mezelf.** Mijn eerste EN/FR-metingen waren deels onbetrouwbaar (pagina zonder stijl, niet-vertaalde pagina) doordat ik te veel tegelijk draaide; die zijn herhaald. De conclusies hierboven rusten op de herhaalde metingen.
+
+**Bewijs:** `design-system-checks/na-r3-stappen/fase1/` (ruwe metingen), `.../fase2/` (na-metingen), `design-system-checks/tools/` (scripts), `RAPPORT.md` sectie 10 en 11. Niets is gepusht; de screenshotmappen zitten niet in git.
