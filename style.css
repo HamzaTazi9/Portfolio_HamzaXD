@@ -2505,3 +2505,22 @@ footer a:focus-visible {
     letter-spacing: 0;
   }
 }
+
+/* ===== Reduced motion (ronde 3): geen oneindige animaties, geen vloeiend scrollen, geen lopende transities =====
+   Gemeten vóór deze regel: `pulse` (logo-punt, 7 pagina's) en `float` (hero-gloed) bleven oneindig lopen,
+   scroll-behavior bleef smooth en alle gemeten hover-transities liepen door. Alle keyframes eindigen op hun rustwaarde. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}
