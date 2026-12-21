@@ -47,15 +47,22 @@ function collect() {
   const widths = (process.argv[3] || "1440,390").split(",").map(Number);
   const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined });
   const result = {};
+  const overflow = {};
   for (const w of widths) {
     result[w] = {};
+    overflow[w] = {};
     for (const p of PAGES) {
       const { ctx, page } = await openPage(browser, p, w);
       result[w][p] = await page.evaluate(collect);
+      overflow[w][p] = await page.evaluate(() => ({
+        scrollWidth: document.documentElement.scrollWidth,
+        innerWidth: window.innerWidth,
+        hasOverflow: document.documentElement.scrollWidth > window.innerWidth,
+      }));
       await ctx.close();
     }
   }
-  // samenvatting: aantal verschillende waarden per eigenschap, over alle pagina's
+  // samenvatting: aantal verschillende waarden per eigenschap, over alle pagina's, plus overflow-check
   const summary = {};
   for (const w of widths) {
     summary[w] = {};
@@ -64,8 +71,9 @@ function collect() {
       for (const p of PAGES) Object.keys(result[w][p][prop]).forEach((v) => all.add(v));
       summary[w][prop] = all.size;
     }
+    summary[w].overflowPages = PAGES.filter((p) => overflow[w][p].hasOverflow);
   }
-  fs.writeFileSync(out, JSON.stringify({ gemeten: new Date().toISOString(), summary, result }, null, 1));
+  fs.writeFileSync(out, JSON.stringify({ gemeten: new Date().toISOString(), summary, overflow, result }, null, 1));
   console.log(JSON.stringify(summary, null, 1));
   await browser.close();
 })();

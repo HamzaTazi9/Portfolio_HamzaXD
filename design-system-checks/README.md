@@ -8,7 +8,7 @@ Metingen en screenshots om te laten zien dat het design system in de code het ui
 |---|---|---|
 | `nulmeting/` | `8c5494f` | Site vóór de tokenlaag. Gemeten in een aparte worktree (`../portfolio-nulmeting`, poort 5598). |
 | `tussenstand/` | `9de26f4` | Na tokenlaag (`683b474`) en kleine oranje tekst #B84900 (`9de26f4`), vóór D10 tot D20. Gemeten in de projectmap (poort 5599). |
-| `na/` | zie RAPPORT.md | Eindstand na D10 tot D20. |
+| `na/` | `b6a3d3f` | Eindstand na D10 t/m D20 (zie `RAPPORT.md`). |
 
 Gemeten op: 2026-12-21 (nulmeting en tussenstand met dezelfde scripts, in dezelfde sessie)
 
