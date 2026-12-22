@@ -1,0 +1,670 @@
+{
+ "gemeten": "2026-12-21T19:21:10.965Z",
+ "engine": "webkit",
+ "lang": "en",
+ "version": "27.2",
+ "res": {
+  "360": {
+   "index": {
+    "sh": 9174,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw447/cw360 sh878/ch878",
+     "span.woorden-wissel sw258/cw153 sh59/ch31"
+    ],
+    "overlap": [
+     "span(\"Think it.\") x span(\"Design it.\") 146x9",
+     "span(\"Design it.\") x span(\"Build it.\") 138x9",
+     "span(\"I'm a\") x span.woord(\"UX designer\") 59x3",
+     "span.woord(\"front-end developer\") x span.woord(\"problem solver\") 188x29",
+     "span.woord(\"front-end developer\") x span.woord(\"detail fanatic\") 170x29",
+     "span.woord(\"problem solver\") x span.woord(\"detail fanatic\") 170x29"
+    ],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "projecten": {
+    "sh": 6350,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [],
+    "lang": "en"
+   },
+   "project-next": {
+    "sh": 6274,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw238/cw238 sh135/ch133"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-habit-tracker": {
+    "sh": 5271,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-s4y": {
+    "sh": 5383,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5271,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw238/cw238 sh135/ch133"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-sitr": {
+    "sh": 1696,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   }
+  },
+  "390": {
+   "index": {
+    "sh": 9048,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw447/cw390 sh849/ch849",
+     "span.woorden-wissel sw258/cw153 sh59/ch31"
+    ],
+    "overlap": [
+     "span(\"Think it.\") x span(\"Design it.\") 146x9",
+     "span(\"Design it.\") x span(\"Build it.\") 138x9",
+     "span(\"I'm a\") x span.woord(\"UX designer\") 59x3",
+     "span.woord(\"front-end developer\") x span.woord(\"problem solver\") 188x29",
+     "span.woord(\"front-end developer\") x span.woord(\"detail fanatic\") 170x29",
+     "span.woord(\"problem solver\") x span.woord(\"detail fanatic\") 170x29",
+     "strong(\"Hamza Tazi\") x strong(\"Digital Experience Desig\") 101x22"
+    ],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "projecten": {
+    "sh": 5989,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [],
+    "lang": "en"
+   },
+   "project-next": {
+    "sh": 6153,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw268/cw268 sh152/ch150"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-habit-tracker": {
+    "sh": 5115,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-s4y": {
+    "sh": 5129,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5107,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw268/cw268 sh152/ch150"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-sitr": {
+    "sh": 1684,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   }
+  },
+  "768": {
+   "index": {
+    "sh": 8808,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw368/cw219 sh72/ch44"
+    ],
+    "overlap": [
+     "span(\"Think it.\") x span(\"Design it.\") 263x16",
+     "span(\"Design it.\") x span(\"Build it.\") 249x16",
+     "span(\"I'm a\") x span.woord(\"UX designer\") 84x5",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 219x12",
+     "span.woord(\"UX designer\") x span.woord(\"problem solver\") 219x12",
+     "span.woord(\"UX designer\") x span.woord(\"detail fanatic\") 219x12",
+     "span.woord(\"front-end developer\") x span.woord(\"problem solver\") 268x42",
+     "span.woord(\"front-end developer\") x span.woord(\"detail fanatic\") 243x42",
+     "span.woord(\"problem solver\") x span.woord(\"detail fanatic\") 243x42"
+    ],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "projecten": {
+    "sh": 6024,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [],
+    "lang": "en"
+   },
+   "project-next": {
+    "sh": 6735,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw646/cw646 sh365/ch363"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-habit-tracker": {
+    "sh": 5508,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-s4y": {
+    "sh": 4367,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5087,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw646/cw646 sh365/ch363"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-sitr": {
+    "sh": 1727,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   }
+  },
+  "1280": {
+   "index": {
+    "sh": 6118,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw663/cw394 sh98/ch79"
+    ],
+    "overlap": [
+     "span(\"Think it.\") x span(\"Design it.\") 380x24",
+     "span(\"Design it.\") x span(\"Build it.\") 359x24",
+     "span(\"I'm a\") x span.woord(\"UX designer\") 151x12",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"problem solver\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"detail fanatic\") 394x38",
+     "span.woord(\"front-end developer\") x span.woord(\"problem solver\") 483x68",
+     "span.woord(\"front-end developer\") x span.woord(\"detail fanatic\") 437x68",
+     "span.woord(\"problem solver\") x span.woord(\"detail fanatic\") 437x68"
+    ],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "projecten": {
+    "sh": 3588,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [],
+    "lang": "en"
+   },
+   "project-next": {
+    "sh": 5716,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw633/cw633 sh357/ch355"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-habit-tracker": {
+    "sh": 3321,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-s4y": {
+    "sh": 4215,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-licht-en-liefde": {
+    "sh": 4829,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw633/cw633 sh357/ch355"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-sitr": {
+    "sh": 1891,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   }
+  },
+  "1440": {
+   "index": {
+    "sh": 5993,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw663/cw394 sh98/ch79"
+    ],
+    "overlap": [
+     "span(\"Think it.\") x span(\"Design it.\") 380x24",
+     "span(\"Design it.\") x span(\"Build it.\") 359x24",
+     "span(\"I'm a\") x span.woord(\"UX designer\") 151x12",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"problem solver\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"detail fanatic\") 394x38",
+     "span.woord(\"front-end developer\") x span.woord(\"problem solver\") 483x68",
+     "span.woord(\"front-end developer\") x span.woord(\"detail fanatic\") 437x68",
+     "span.woord(\"problem solver\") x span.woord(\"detail fanatic\") 437x68"
+    ],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "projecten": {
+    "sh": 3697,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [],
+    "lang": "en"
+   },
+   "project-next": {
+    "sh": 6042,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw703/cw703 sh396/ch394"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-habit-tracker": {
+    "sh": 3390,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-s4y": {
+    "sh": 4311,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5090,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw703/cw703 sh396/ch394"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   },
+   "project-sitr": {
+    "sh": 1998,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "en"
+   }
+  }
+ }
+}

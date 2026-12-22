@@ -1,0 +1,669 @@
+{
+ "gemeten": "2026-12-21T19:21:12.605Z",
+ "engine": "webkit",
+ "lang": "fr",
+ "version": "27.2",
+ "res": {
+  "360": {
+   "index": {
+    "sh": 9355,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw449/cw360 sh907/ch907",
+     "span.woorden-wissel sw297/cw153 sh59/ch31"
+    ],
+    "overlap": [
+     "span(\"Pense-le.\") x span(\"Conçois-le.\") 167x9",
+     "span(\"Conçois-le.\") x span(\"Construis-le.\") 204x9",
+     "span(\"Je suis un\") x span.woord(\"designer UX\") 127x3",
+     "span.woord(\"développeur front-end\") x span.woord(\"résolveur de problèmes\") 291x29",
+     "span.woord(\"développeur front-end\") x span.woord(\"perfectionniste\") 199x29",
+     "span.woord(\"résolveur de problèmes\") x span.woord(\"perfectionniste\") 199x29"
+    ],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "projecten": {
+    "sh": 6445,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [],
+    "lang": "fr"
+   },
+   "project-next": {
+    "sh": 6607,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw238/cw238 sh135/ch133"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-habit-tracker": {
+    "sh": 5444,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-s4y": {
+    "sh": 5711,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5581,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw238/cw238 sh135/ch133"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-sitr": {
+    "sh": 1750,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   }
+  },
+  "390": {
+   "index": {
+    "sh": 9130,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw449/cw390 sh878/ch878",
+     "span.woorden-wissel sw297/cw153 sh59/ch31"
+    ],
+    "overlap": [
+     "span(\"Pense-le.\") x span(\"Conçois-le.\") 167x9",
+     "span(\"Conçois-le.\") x span(\"Construis-le.\") 204x9",
+     "span(\"Je suis un\") x span.woord(\"designer UX\") 127x3",
+     "span.woord(\"développeur front-end\") x span.woord(\"résolveur de problèmes\") 291x29",
+     "span.woord(\"développeur front-end\") x span.woord(\"perfectionniste\") 199x29",
+     "span.woord(\"résolveur de problèmes\") x span.woord(\"perfectionniste\") 199x29"
+    ],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "projecten": {
+    "sh": 6091,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [],
+    "lang": "fr"
+   },
+   "project-next": {
+    "sh": 6407,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw268/cw268 sh152/ch150"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-habit-tracker": {
+    "sh": 5333,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-s4y": {
+    "sh": 5351,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5363,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw268/cw268 sh152/ch150"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-sitr": {
+    "sh": 1712,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   }
+  },
+  "768": {
+   "index": {
+    "sh": 9013,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw424/cw219 sh72/ch44"
+    ],
+    "overlap": [
+     "span(\"Pense-le.\") x span(\"Conçois-le.\") 301x16",
+     "span(\"Conçois-le.\") x span(\"Construis-le.\") 367x16",
+     "span(\"Je suis un\") x span.woord(\"designer UX\") 181x5",
+     "span.woord(\"designer UX\") x span.woord(\"développeur front-end\") 219x12",
+     "span.woord(\"designer UX\") x span.woord(\"résolveur de problèmes\") 219x12",
+     "span.woord(\"designer UX\") x span.woord(\"perfectionniste\") 219x12",
+     "span.woord(\"développeur front-end\") x span.woord(\"résolveur de problèmes\") 416x42",
+     "span.woord(\"développeur front-end\") x span.woord(\"perfectionniste\") 284x42",
+     "span.woord(\"résolveur de problèmes\") x span.woord(\"perfectionniste\") 284x42"
+    ],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "projecten": {
+    "sh": 6100,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [],
+    "lang": "fr"
+   },
+   "project-next": {
+    "sh": 6790,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw646/cw646 sh365/ch363"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-habit-tracker": {
+    "sh": 5508,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-s4y": {
+    "sh": 4430,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5159,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw646/cw646 sh365/ch363"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-sitr": {
+    "sh": 1782,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   }
+  },
+  "1280": {
+   "index": {
+    "sh": 6237,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw764/cw394 sh98/ch79"
+    ],
+    "overlap": [
+     "span(\"Pense-le.\") x span(\"Conçois-le.\") 435x24",
+     "span(\"Conçois-le.\") x span(\"Construis-le.\") 530x24",
+     "span(\"Je suis un\") x span.woord(\"designer UX\") 325x12",
+     "span.woord(\"designer UX\") x span.woord(\"développeur front-end\") 394x38",
+     "span.woord(\"designer UX\") x span.woord(\"résolveur de problèmes\") 394x38",
+     "span.woord(\"designer UX\") x span.woord(\"perfectionniste\") 394x38",
+     "span.woord(\"développeur front-end\") x span.woord(\"résolveur de problèmes\") 749x68",
+     "span.woord(\"développeur front-end\") x span.woord(\"perfectionniste\") 510x68",
+     "span.woord(\"résolveur de problèmes\") x span.woord(\"perfectionniste\") 510x68"
+    ],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "projecten": {
+    "sh": 3622,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [],
+    "lang": "fr"
+   },
+   "project-next": {
+    "sh": 5857,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw633/cw633 sh357/ch355"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-habit-tracker": {
+    "sh": 3321,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-s4y": {
+    "sh": 4281,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-licht-en-liefde": {
+    "sh": 4943,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw633/cw633 sh357/ch355"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-sitr": {
+    "sh": 1916,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   }
+  },
+  "1440": {
+   "index": {
+    "sh": 6180,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw764/cw394 sh98/ch79"
+    ],
+    "overlap": [
+     "span(\"Pense-le.\") x span(\"Conçois-le.\") 435x24",
+     "span(\"Conçois-le.\") x span(\"Construis-le.\") 530x24",
+     "span(\"Je suis un\") x span.woord(\"designer UX\") 325x12",
+     "span.woord(\"designer UX\") x span.woord(\"développeur front-end\") 394x38",
+     "span.woord(\"designer UX\") x span.woord(\"résolveur de problèmes\") 394x38",
+     "span.woord(\"designer UX\") x span.woord(\"perfectionniste\") 394x38",
+     "span.woord(\"développeur front-end\") x span.woord(\"résolveur de problèmes\") 749x68",
+     "span.woord(\"développeur front-end\") x span.woord(\"perfectionniste\") 510x68",
+     "span.woord(\"résolveur de problèmes\") x span.woord(\"perfectionniste\") 510x68"
+    ],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "projecten": {
+    "sh": 3705,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [],
+    "lang": "fr"
+   },
+   "project-next": {
+    "sh": 6117,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw703/cw703 sh396/ch394"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-habit-tracker": {
+    "sh": 3390,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-s4y": {
+    "sh": 4395,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5184,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "div.figma-kader sw703/cw703 sh396/ch394"
+    ],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   },
+   "project-sitr": {
+    "sh": 2052,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "fr"
+   }
+  }
+ }
+}

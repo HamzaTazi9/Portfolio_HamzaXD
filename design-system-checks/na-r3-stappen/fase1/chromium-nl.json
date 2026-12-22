@@ -1,0 +1,644 @@
+{
+ "gemeten": "2026-12-21T18:37:08.585Z",
+ "engine": "chromium",
+ "lang": "nl",
+ "version": "161.0.8219.4",
+ "res": {
+  "360": {
+   "index": {
+    "sh": 9384,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw400/cw360 sh907/ch907"
+    ],
+    "overlap": [
+     "span(\"Denk het.\") x span(\"Ontwerp het.\") 174x9",
+     "span(\"Ontwerp het.\") x span(\"Bouw het.\") 184x9"
+    ],
+    "uitvak": [
+     "a.logo sw79/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "projecten": {
+    "sh": 6613,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw79/cw66"
+    ],
+    "wrap": [],
+    "lang": "nl"
+   },
+   "project-next": {
+    "sh": 6485,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-habit-tracker": {
+    "sh": 5480,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-s4y": {
+    "sh": 5635,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5514,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-sitr": {
+    "sh": 1736,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw352/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   }
+  },
+  "390": {
+   "index": {
+    "sh": 9289,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "section.hero sw449/cw390 sh907/ch907",
+     "span.woorden-wissel sw258/cw153 sh62/ch31"
+    ],
+    "overlap": [
+     "span(\"Denk het.\") x span(\"Ontwerp het.\") 174x9",
+     "span(\"Ontwerp het.\") x span(\"Bouw het.\") 184x9",
+     "span(\"Ik ben een\") x span.woord(\"UX designer\") 130x3",
+     "span.woord(\"front-end developer\") x span.woord(\"probleemoplosser\") 230x29",
+     "span.woord(\"front-end developer\") x span.woord(\"detail-fanaat\") 168x29",
+     "span.woord(\"probleemoplosser\") x span.woord(\"detail-fanaat\") 168x29"
+    ],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "projecten": {
+    "sh": 6184,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [],
+    "lang": "nl"
+   },
+   "project-next": {
+    "sh": 6303,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-habit-tracker": {
+    "sh": 5274,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-s4y": {
+    "sh": 5304,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5297,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-sitr": {
+    "sh": 1712,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw382/cw66"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   }
+  },
+  "768": {
+   "index": {
+    "sh": 8920,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw368/cw219 sh76/ch44"
+    ],
+    "overlap": [
+     "span(\"Denk het.\") x span(\"Ontwerp het.\") 312x16",
+     "span(\"Ontwerp het.\") x span(\"Bouw het.\") 331x16",
+     "span(\"Ik ben een\") x span.woord(\"UX designer\") 185x4",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 219x12",
+     "span.woord(\"UX designer\") x span.woord(\"probleemoplosser\") 219x12",
+     "span.woord(\"UX designer\") x span.woord(\"detail-fanaat\") 219x12",
+     "span.woord(\"front-end developer\") x span.woord(\"probleemoplosser\") 328x42",
+     "span.woord(\"front-end developer\") x span.woord(\"detail-fanaat\") 239x42",
+     "span.woord(\"probleemoplosser\") x span.woord(\"detail-fanaat\") 239x42"
+    ],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "projecten": {
+    "sh": 6152,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [],
+    "lang": "nl"
+   },
+   "project-next": {
+    "sh": 6764,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-habit-tracker": {
+    "sh": 5507,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw106/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-s4y": {
+    "sh": 4387,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5141,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-sitr": {
+    "sh": 1756,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw760/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   }
+  },
+  "1280": {
+   "index": {
+    "sh": 6254,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw663/cw394 sh110/ch79"
+    ],
+    "overlap": [
+     "span(\"Denk het.\") x span(\"Ontwerp het.\") 451x23",
+     "span(\"Ontwerp het.\") x span(\"Bouw het.\") 477x23",
+     "span(\"Ik ben een\") x span.woord(\"UX designer\") 334x12",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"probleemoplosser\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"detail-fanaat\") 394x38",
+     "span.woord(\"front-end developer\") x span.woord(\"probleemoplosser\") 591x68",
+     "span.woord(\"front-end developer\") x span.woord(\"detail-fanaat\") 431x68",
+     "span.woord(\"probleemoplosser\") x span.woord(\"detail-fanaat\") 431x68"
+    ],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "projecten": {
+    "sh": 3693,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [],
+    "lang": "nl"
+   },
+   "project-next": {
+    "sh": 5766,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-habit-tracker": {
+    "sh": 3321,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-s4y": {
+    "sh": 4257,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-licht-en-liefde": {
+    "sh": 4925,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-sitr": {
+    "sh": 1891,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1272/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   }
+  },
+  "1440": {
+   "index": {
+    "sh": 6197,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [
+     "span.woorden-wissel sw663/cw394 sh110/ch79"
+    ],
+    "overlap": [
+     "span(\"Denk het.\") x span(\"Ontwerp het.\") 451x23",
+     "span(\"Ontwerp het.\") x span(\"Bouw het.\") 477x23",
+     "span(\"Ik ben een\") x span.woord(\"UX designer\") 334x12",
+     "span.woord(\"UX designer\") x span.woord(\"front-end developer\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"probleemoplosser\") 394x38",
+     "span.woord(\"UX designer\") x span.woord(\"detail-fanaat\") 394x38",
+     "span.woord(\"front-end developer\") x span.woord(\"probleemoplosser\") 591x68",
+     "span.woord(\"front-end developer\") x span.woord(\"detail-fanaat\") 431x68",
+     "span.woord(\"probleemoplosser\") x span.woord(\"detail-fanaat\") 431x68"
+    ],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "projecten": {
+    "sh": 3782,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [],
+    "lang": "nl"
+   },
+   "project-next": {
+    "sh": 6071,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-habit-tracker": {
+    "sh": 3389,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-s4y": {
+    "sh": 4352,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-licht-en-liefde": {
+    "sh": 5145,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop h=52",
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   },
+   "project-sitr": {
+    "sh": 2027,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "buiten": [],
+    "clip": [],
+    "overlap": [],
+    "uitvak": [
+     "a.logo sw1432/cw93"
+    ],
+    "wrap": [
+     "a.knop-rand h=52"
+    ],
+    "lang": "nl"
+   }
+  }
+ }
+}

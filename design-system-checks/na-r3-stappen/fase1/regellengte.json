@@ -1,0 +1,3269 @@
+{
+ "gemeten": "2026-12-21T19:08:31.621Z",
+ "res": {
+  "390": {
+   "index": [
+    {
+     "key": "p.hero-uitleg in .hero-tekst",
+     "chars": 179,
+     "lines": [
+      26,
+      30,
+      33,
+      28,
+      32,
+      25
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 98,
+     "lines": [
+      42,
+      36,
+      18
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      29,
+      34,
+      28,
+      31,
+      14
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      30,
+      31,
+      12
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      27,
+      35,
+      33,
+      11
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 94,
+     "lines": [
+      44,
+      41,
+      7
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 69,
+     "lines": [
+      39,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 73,
+     "lines": [
+      35,
+      37
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 67,
+     "lines": [
+      37,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 290,
+     "lines": [
+      36,
+      29,
+      27,
+      34,
+      39,
+      32,
+      28,
+      37,
+      20
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 234,
+     "lines": [
+      34,
+      36,
+      30,
+      32,
+      36,
+      35,
+      25
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 85,
+     "lines": [
+      28,
+      6,
+      21,
+      26
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 83,
+     "lines": [
+      20,
+      13,
+      26,
+      20
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 88,
+     "lines": [
+      43,
+      44
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 109,
+     "lines": [
+      32,
+      36,
+      32,
+      6
+     ],
+     "width": 260,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 101,
+     "lines": [
+      31,
+      32,
+      28,
+      7
+     ],
+     "width": 260,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 67,
+     "lines": [
+      24,
+      26,
+      15
+     ],
+     "width": 260,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 72,
+     "lines": [
+      26,
+      29,
+      15
+     ],
+     "width": 260,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 126,
+     "lines": [
+      35,
+      40,
+      40,
+      8
+     ],
+     "width": 326,
+     "font": "16px"
+    }
+   ],
+   "projecten": [
+    {
+     "key": "p in .sectie-kop",
+     "chars": 314,
+     "lines": [
+      40,
+      42,
+      42,
+      34,
+      34,
+      39,
+      39,
+      37
+     ],
+     "width": 326,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      29,
+      34,
+      28,
+      31,
+      14
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      30,
+      31,
+      12
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      27,
+      35,
+      33,
+      11
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 92,
+     "lines": [
+      30,
+      30,
+      30
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 64,
+     "lines": [
+      29,
+      34
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 237,
+     "lines": [
+      29,
+      31,
+      29,
+      31,
+      32,
+      34,
+      33,
+      11
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 195,
+     "lines": [
+      33,
+      33,
+      22,
+      26,
+      19,
+      29,
+      27
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      30,
+      34,
+      30,
+      34,
+      34,
+      25,
+      13
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 98,
+     "lines": [
+      34,
+      29,
+      33
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 234,
+     "lines": [
+      29,
+      35,
+      16,
+      26,
+      32,
+      29,
+      29,
+      31
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 159,
+     "lines": [
+      27,
+      32,
+      25,
+      31,
+      28,
+      11
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 201,
+     "lines": [
+      33,
+      32,
+      33,
+      32,
+      34,
+      32
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 169,
+     "lines": [
+      27,
+      33,
+      35,
+      35,
+      35
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 171,
+     "lines": [
+      33,
+      31,
+      34,
+      29,
+      26,
+      13
+     ],
+     "width": 270,
+     "font": "16px"
+    }
+   ],
+   "project-next": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      35,
+      36,
+      36,
+      30,
+      33,
+      35,
+      36,
+      7
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 262,
+     "lines": [
+      33,
+      33,
+      37,
+      37,
+      36,
+      29,
+      36,
+      14
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 177,
+     "lines": [
+      31,
+      34,
+      26,
+      32,
+      28,
+      21
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 138,
+     "lines": [
+      31,
+      32,
+      33,
+      33,
+      5
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      37,
+      32,
+      27,
+      35,
+      38,
+      33
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 118,
+     "lines": [
+      29,
+      34,
+      35,
+      17
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 172,
+     "lines": [
+      32,
+      33,
+      25,
+      26,
+      35,
+      16
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      33,
+      29
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 193,
+     "lines": [
+      33,
+      34,
+      30,
+      23,
+      31,
+      30,
+      6
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 164,
+     "lines": [
+      32,
+      32,
+      26,
+      34,
+      36
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 77,
+     "lines": [
+      32,
+      38,
+      5
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 97,
+     "lines": [
+      40,
+      38,
+      17
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 93,
+     "lines": [
+      22,
+      33,
+      36
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 106,
+     "lines": [
+      31,
+      27,
+      32,
+      13
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 113,
+     "lines": [
+      29,
+      29,
+      25,
+      27
+     ],
+     "width": 270,
+     "font": "16px"
+    }
+   ],
+   "project-habit-tracker": [
+    {
+     "key": "p in .case-lead",
+     "chars": 104,
+     "lines": [
+      30,
+      37,
+      35
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 144,
+     "lines": [
+      28,
+      36,
+      36,
+      35,
+      5
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 96,
+     "lines": [
+      29,
+      34,
+      31
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 223,
+     "lines": [
+      32,
+      31,
+      35,
+      36,
+      28,
+      26,
+      29
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 149,
+     "lines": [
+      33,
+      31,
+      32,
+      30,
+      19
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 151,
+     "lines": [
+      35,
+      37,
+      29,
+      33,
+      13
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      22,
+      36,
+      35,
+      27,
+      28,
+      27,
+      26
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      22,
+      29,
+      29,
+      34,
+      36,
+      35,
+      15
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 175,
+     "lines": [
+      30,
+      27,
+      29,
+      34,
+      35,
+      15
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 163,
+     "lines": [
+      20,
+      36,
+      32,
+      31,
+      33,
+      7
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 190,
+     "lines": [
+      33,
+      33,
+      32,
+      35,
+      30,
+      22
+     ],
+     "width": 270,
+     "font": "16px"
+    }
+   ],
+   "project-s4y": [
+    {
+     "key": "p in .case-lead",
+     "chars": 283,
+     "lines": [
+      35,
+      35,
+      34,
+      35,
+      29,
+      36,
+      28,
+      33,
+      10
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 249,
+     "lines": [
+      23,
+      35,
+      24,
+      32,
+      35,
+      30,
+      28,
+      27,
+      7
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 110,
+     "lines": [
+      35,
+      35,
+      38
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 100,
+     "lines": [
+      32,
+      33,
+      33
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 220,
+     "lines": [
+      27,
+      28,
+      28,
+      32,
+      33,
+      32,
+      34
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 112,
+     "lines": [
+      23,
+      32,
+      38,
+      16
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 156,
+     "lines": [
+      35,
+      12,
+      39,
+      36,
+      30
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 118,
+     "lines": [
+      26,
+      35,
+      36,
+      18
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 108,
+     "lines": [
+      15,
+      36,
+      30,
+      24
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 210,
+     "lines": [
+      32,
+      32,
+      32,
+      20,
+      32,
+      31,
+      26
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 90,
+     "lines": [
+      38,
+      37,
+      13
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 121,
+     "lines": [
+      38,
+      39,
+      29,
+      12
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 114,
+     "lines": [
+      32,
+      38,
+      34,
+      7
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 179,
+     "lines": [
+      35,
+      26,
+      35,
+      27,
+      31,
+      20
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 192,
+     "lines": [
+      31,
+      27,
+      29,
+      34,
+      35,
+      31
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 103,
+     "lines": [
+      43,
+      35,
+      23
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 120,
+     "lines": [
+      38,
+      38,
+      37,
+      4
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 104,
+     "lines": [
+      36,
+      36,
+      30
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 63,
+     "lines": [
+      26,
+      25,
+      10
+     ],
+     "width": 262,
+     "font": "16px"
+    }
+   ],
+   "project-licht-en-liefde": [
+    {
+     "key": "p in .case-lead",
+     "chars": 125,
+     "lines": [
+      33,
+      32,
+      37,
+      20
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 238,
+     "lines": [
+      32,
+      34,
+      26,
+      30,
+      31,
+      36,
+      32,
+      10
+     ],
+     "width": 326,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 225,
+     "lines": [
+      31,
+      31,
+      34,
+      33,
+      34,
+      23,
+      33
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 111,
+     "lines": [
+      30,
+      33,
+      28,
+      17
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 94,
+     "lines": [
+      37,
+      39,
+      16
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 119,
+     "lines": [
+      38,
+      40,
+      39
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 186,
+     "lines": [
+      28,
+      31,
+      30,
+      26,
+      34,
+      32
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 94,
+     "lines": [
+      29,
+      35,
+      28
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 83,
+     "lines": [
+      35,
+      34,
+      12
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 102,
+     "lines": [
+      21,
+      37,
+      23,
+      18
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 85,
+     "lines": [
+      37,
+      37,
+      9
+     ],
+     "width": 270,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      33,
+      29
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 166,
+     "lines": [
+      25,
+      35,
+      32,
+      31,
+      30,
+      8
+     ],
+     "width": 270,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 323,
+     "lines": [
+      33,
+      29,
+      33,
+      35,
+      29,
+      29,
+      33,
+      27,
+      31,
+      35
+     ],
+     "width": 270,
+     "font": "16px"
+    }
+   ],
+   "project-sitr": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      33,
+      34,
+      33,
+      38,
+      38,
+      28,
+      36,
+      8
+     ],
+     "width": 326,
+     "font": "18px"
+    }
+   ]
+  },
+  "768": {
+   "index": [
+    {
+     "key": "p.hero-uitleg in .hero-tekst",
+     "chars": 179,
+     "lines": [
+      67,
+      61,
+      49
+     ],
+     "width": 620,
+     "font": "18px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 98,
+     "lines": [
+      51,
+      46
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      54,
+      50,
+      34
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      52,
+      22
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      37,
+      42,
+      28
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 94,
+     "lines": [
+      56,
+      37
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 69,
+     "lines": [
+      39,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 73,
+     "lines": [
+      35,
+      37
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 67,
+     "lines": [
+      37,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 290,
+     "lines": [
+      73,
+      75,
+      81,
+      58
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 234,
+     "lines": [
+      76,
+      76,
+      80
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 85,
+     "lines": [
+      35,
+      21,
+      26
+     ],
+     "width": 704,
+     "font": "16px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 83,
+     "lines": [
+      34,
+      47
+     ],
+     "width": 704,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 88,
+     "lines": [
+      55,
+      32
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 109,
+     "lines": [
+      35,
+      38,
+      34
+     ],
+     "width": 287,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 101,
+     "lines": [
+      31,
+      36,
+      32
+     ],
+     "width": 287,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 67,
+     "lines": [
+      33,
+      33
+     ],
+     "width": 287,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 72,
+     "lines": [
+      35,
+      29,
+      6
+     ],
+     "width": 287,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 126,
+     "lines": [
+      51,
+      54,
+      19
+     ],
+     "width": 440,
+     "font": "16px"
+    }
+   ],
+   "projecten": [
+    {
+     "key": "p in .sectie-kop",
+     "chars": 314,
+     "lines": [
+      56,
+      57,
+      53,
+      47,
+      55,
+      41
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      54,
+      50,
+      34
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      52,
+      22
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      37,
+      42,
+      28
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 92,
+     "lines": [
+      53,
+      38
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 64,
+     "lines": [
+      53,
+      10
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 237,
+     "lines": [
+      81,
+      77,
+      77
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 195,
+     "lines": [
+      75,
+      61,
+      57
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      83,
+      82,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 98,
+     "lines": [
+      82,
+      15
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 234,
+     "lines": [
+      79,
+      77,
+      76
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 159,
+     "lines": [
+      82,
+      76
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 201,
+     "lines": [
+      77,
+      77,
+      45
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 169,
+     "lines": [
+      77,
+      80,
+      10
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 171,
+     "lines": [
+      82,
+      74,
+      13
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-next": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      79,
+      73,
+      76,
+      24
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 262,
+     "lines": [
+      70,
+      83,
+      77,
+      29
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 177,
+     "lines": [
+      73,
+      74,
+      28
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 138,
+     "lines": [
+      79,
+      58
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      86,
+      86,
+      33
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 118,
+     "lines": [
+      78,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 172,
+     "lines": [
+      76,
+      78,
+      16
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      63
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 193,
+     "lines": [
+      75,
+      74,
+      42
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 164,
+     "lines": [
+      92,
+      71
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 77,
+     "lines": [
+      32,
+      44
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 97,
+     "lines": [
+      40,
+      56
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 93,
+     "lines": [
+      56,
+      36
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 106,
+     "lines": [
+      72,
+      33
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 113,
+     "lines": [
+      73,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-habit-tracker": [
+    {
+     "key": "p in .case-lead",
+     "chars": 104,
+     "lines": [
+      78,
+      25
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 144,
+     "lines": [
+      73,
+      70
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 96,
+     "lines": [
+      78,
+      17
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 223,
+     "lines": [
+      80,
+      85,
+      56
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 149,
+     "lines": [
+      79,
+      69
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 151,
+     "lines": [
+      84,
+      66
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      80,
+      71,
+      54
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      75,
+      78,
+      51
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 175,
+     "lines": [
+      77,
+      81,
+      15
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 163,
+     "lines": [
+      80,
+      74,
+      7
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 190,
+     "lines": [
+      78,
+      78,
+      32
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-s4y": [
+    {
+     "key": "p in .case-lead",
+     "chars": 283,
+     "lines": [
+      71,
+      74,
+      78,
+      57
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 249,
+     "lines": [
+      78,
+      77,
+      77,
+      14
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 110,
+     "lines": [
+      96,
+      13
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 100,
+     "lines": [
+      91,
+      8
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 220,
+     "lines": [
+      73,
+      78,
+      67
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 112,
+     "lines": [
+      23,
+      88
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 156,
+     "lines": [
+      48,
+      89,
+      17
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 118,
+     "lines": [
+      26,
+      91
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 108,
+     "lines": [
+      15,
+      92
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 210,
+     "lines": [
+      82,
+      80,
+      46
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 90,
+     "lines": [
+      90
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 121,
+     "lines": [
+      95,
+      25
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 114,
+     "lines": [
+      91,
+      22
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 179,
+     "lines": [
+      79,
+      78,
+      20
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 192,
+     "lines": [
+      75,
+      78,
+      37
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 103,
+     "lines": [
+      90,
+      12
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 120,
+     "lines": [
+      93,
+      26
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 104,
+     "lines": [
+      93,
+      10
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 63,
+     "lines": [
+      52,
+      10
+     ],
+     "width": 440,
+     "font": "16px"
+    }
+   ],
+   "project-licht-en-liefde": [
+    {
+     "key": "p in .case-lead",
+     "chars": 125,
+     "lines": [
+      76,
+      48
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 238,
+     "lines": [
+      67,
+      74,
+      75,
+      19
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 225,
+     "lines": [
+      71,
+      75,
+      77
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 111,
+     "lines": [
+      78,
+      32
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 94,
+     "lines": [
+      94
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 119,
+     "lines": [
+      94,
+      24
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 186,
+     "lines": [
+      68,
+      74,
+      42
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 94,
+     "lines": [
+      29,
+      64
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 83,
+     "lines": [
+      35,
+      47
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 102,
+     "lines": [
+      21,
+      80
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 85,
+     "lines": [
+      37,
+      47
+     ],
+     "width": 648,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      63
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 166,
+     "lines": [
+      80,
+      76,
+      8
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 323,
+     "lines": [
+      79,
+      83,
+      76,
+      69,
+      12
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-sitr": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      77,
+      82,
+      76,
+      17
+     ],
+     "width": 704,
+     "font": "18px"
+    }
+   ]
+  },
+  "1440": {
+   "index": [
+    {
+     "key": "p.hero-uitleg in .hero-tekst",
+     "chars": 179,
+     "lines": [
+      67,
+      61,
+      49
+     ],
+     "width": 620,
+     "font": "18px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 98,
+     "lines": [
+      51,
+      46
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      54,
+      50,
+      34
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      52,
+      22
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      37,
+      42,
+      28
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 94,
+     "lines": [
+      56,
+      37
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 69,
+     "lines": [
+      39,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 73,
+     "lines": [
+      35,
+      37
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p.skill-fase-uitleg in .skill-fase",
+     "chars": 67,
+     "lines": [
+      37,
+      29
+     ],
+     "width": 320,
+     "font": "16px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 290,
+     "lines": [
+      73,
+      75,
+      81,
+      58
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .about-body",
+     "chars": 234,
+     "lines": [
+      76,
+      76,
+      80
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 85,
+     "lines": [
+      35,
+      21,
+      26
+     ],
+     "width": 530,
+     "font": "16px"
+    },
+    {
+     "key": "li in .tijdlijn",
+     "chars": 83,
+     "lines": [
+      34,
+      47
+     ],
+     "width": 530,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 88,
+     "lines": [
+      55,
+      32
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 109,
+     "lines": [
+      35,
+      33,
+      32,
+      6
+     ],
+     "width": 269,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 101,
+     "lines": [
+      31,
+      32,
+      28,
+      7
+     ],
+     "width": 269,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 67,
+     "lines": [
+      33,
+      33
+     ],
+     "width": 269,
+     "font": "16px"
+    },
+    {
+     "key": "p in .life-item",
+     "chars": 72,
+     "lines": [
+      35,
+      29,
+      6
+     ],
+     "width": 269,
+     "font": "16px"
+    },
+    {
+     "key": "p in .sectie-kop",
+     "chars": 126,
+     "lines": [
+      51,
+      54,
+      19
+     ],
+     "width": 440,
+     "font": "16px"
+    }
+   ],
+   "projecten": [
+    {
+     "key": "p in .sectie-kop",
+     "chars": 314,
+     "lines": [
+      56,
+      57,
+      53,
+      47,
+      55,
+      41
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 140,
+     "lines": [
+      54,
+      50,
+      34
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 75,
+     "lines": [
+      52,
+      22
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 109,
+     "lines": [
+      37,
+      42,
+      28
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 92,
+     "lines": [
+      53,
+      38
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 64,
+     "lines": [
+      53,
+      10
+     ],
+     "width": 440,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 237,
+     "lines": [
+      81,
+      77,
+      77
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 195,
+     "lines": [
+      75,
+      61,
+      57
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      83,
+      82,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 98,
+     "lines": [
+      82,
+      15
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 234,
+     "lines": [
+      79,
+      77,
+      76
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 159,
+     "lines": [
+      82,
+      76
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 201,
+     "lines": [
+      77,
+      77,
+      45
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 169,
+     "lines": [
+      77,
+      80,
+      10
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 171,
+     "lines": [
+      82,
+      74,
+      13
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-next": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      79,
+      73,
+      76,
+      24
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 262,
+     "lines": [
+      70,
+      83,
+      77,
+      29
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 177,
+     "lines": [
+      73,
+      74,
+      28
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 138,
+     "lines": [
+      79,
+      58
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      86,
+      86,
+      33
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 118,
+     "lines": [
+      78,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 172,
+     "lines": [
+      76,
+      78,
+      16
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      63
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 193,
+     "lines": [
+      75,
+      74,
+      42
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 164,
+     "lines": [
+      46,
+      45,
+      44,
+      26
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 77,
+     "lines": [
+      76
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 97,
+     "lines": [
+      89,
+      6
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 93,
+     "lines": [
+      46,
+      9,
+      36
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 106,
+     "lines": [
+      72,
+      33
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 113,
+     "lines": [
+      73,
+      39
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-habit-tracker": [
+    {
+     "key": "p in .case-lead",
+     "chars": 104,
+     "lines": [
+      78,
+      25
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 144,
+     "lines": [
+      73,
+      70
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 96,
+     "lines": [
+      78,
+      17
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 223,
+     "lines": [
+      80,
+      85,
+      56
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 149,
+     "lines": [
+      79,
+      69
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 151,
+     "lines": [
+      84,
+      66
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 207,
+     "lines": [
+      80,
+      71,
+      54
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 206,
+     "lines": [
+      75,
+      78,
+      51
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 175,
+     "lines": [
+      77,
+      81,
+      15
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 163,
+     "lines": [
+      80,
+      74,
+      7
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 190,
+     "lines": [
+      78,
+      78,
+      32
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-s4y": [
+    {
+     "key": "p in .case-lead",
+     "chars": 283,
+     "lines": [
+      71,
+      74,
+      78,
+      57
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 249,
+     "lines": [
+      78,
+      77,
+      77,
+      14
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 110,
+     "lines": [
+      42,
+      50,
+      16
+     ],
+     "width": 336,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 100,
+     "lines": [
+      43,
+      47,
+      8
+     ],
+     "width": 336,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 220,
+     "lines": [
+      73,
+      78,
+      67
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 112,
+     "lines": [
+      69,
+      41
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 156,
+     "lines": [
+      95,
+      41,
+      17
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 118,
+     "lines": [
+      73,
+      43
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 108,
+     "lines": [
+      64,
+      42
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 210,
+     "lines": [
+      82,
+      80,
+      46
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 90,
+     "lines": [
+      31,
+      26,
+      31
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 121,
+     "lines": [
+      24,
+      25,
+      27,
+      29,
+      12
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 114,
+     "lines": [
+      27,
+      29,
+      30,
+      25
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 179,
+     "lines": [
+      79,
+      78,
+      20
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 192,
+     "lines": [
+      75,
+      78,
+      37
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 103,
+     "lines": [
+      27,
+      31,
+      30,
+      12
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 120,
+     "lines": [
+      23,
+      20,
+      28,
+      29,
+      16
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 104,
+     "lines": [
+      29,
+      27,
+      28,
+      17
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p.project-uitleg in .project-tekst",
+     "chars": 63,
+     "lines": [
+      52,
+      10
+     ],
+     "width": 440,
+     "font": "16px"
+    }
+   ],
+   "project-licht-en-liefde": [
+    {
+     "key": "p in .case-lead",
+     "chars": 125,
+     "lines": [
+      76,
+      48
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-lead",
+     "chars": 238,
+     "lines": [
+      67,
+      74,
+      75,
+      19
+     ],
+     "width": 704,
+     "font": "18px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 225,
+     "lines": [
+      71,
+      75,
+      77
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 111,
+     "lines": [
+      78,
+      32
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p",
+     "chars": 94,
+     "lines": [
+      27,
+      25,
+      27,
+      12
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p",
+     "chars": 119,
+     "lines": [
+      26,
+      31,
+      26,
+      23,
+      9
+     ],
+     "width": 214,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 186,
+     "lines": [
+      68,
+      74,
+      42
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 94,
+     "lines": [
+      73,
+      19
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 83,
+     "lines": [
+      82
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 102,
+     "lines": [
+      68,
+      32
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "li in .case-changes",
+     "chars": 85,
+     "lines": [
+      84
+     ],
+     "width": 705,
+     "font": "14px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 63,
+     "lines": [
+      63
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 166,
+     "lines": [
+      80,
+      76,
+      8
+     ],
+     "width": 626,
+     "font": "16px"
+    },
+    {
+     "key": "p in .case-chapter-body",
+     "chars": 323,
+     "lines": [
+      79,
+      83,
+      76,
+      69,
+      12
+     ],
+     "width": 626,
+     "font": "16px"
+    }
+   ],
+   "project-sitr": [
+    {
+     "key": "p in .case-lead",
+     "chars": 255,
+     "lines": [
+      77,
+      82,
+      76,
+      17
+     ],
+     "width": 704,
+     "font": "18px"
+    }
+   ]
+  }
+ }
+}

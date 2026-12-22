@@ -1,0 +1,2274 @@
+{
+ "gemeten": "2026-12-21T17:32:16.151Z",
+ "samen": {
+  "360": {
+   "overflow": [],
+   "hoogte": {
+    "index": 9384,
+    "projecten": 6613,
+    "project-next": 6485,
+    "project-habit-tracker": 5480,
+    "project-s4y": 5635,
+    "project-licht-en-liefde": 5514,
+    "project-sitr": 1736
+   }
+  },
+  "390": {
+   "overflow": [],
+   "hoogte": {
+    "index": 9289,
+    "projecten": 6184,
+    "project-next": 6303,
+    "project-habit-tracker": 5274,
+    "project-s4y": 5304,
+    "project-licht-en-liefde": 5297,
+    "project-sitr": 1712
+   }
+  },
+  "768": {
+   "overflow": [],
+   "hoogte": {
+    "index": 8920,
+    "projecten": 6152,
+    "project-next": 6764,
+    "project-habit-tracker": 5507,
+    "project-s4y": 4387,
+    "project-licht-en-liefde": 5141,
+    "project-sitr": 1756
+   }
+  },
+  "1280": {
+   "overflow": [],
+   "hoogte": {
+    "index": 6254,
+    "projecten": 3693,
+    "project-next": 5766,
+    "project-habit-tracker": 3321,
+    "project-s4y": 4257,
+    "project-licht-en-liefde": 4925,
+    "project-sitr": 1891
+   }
+  },
+  "1440": {
+   "overflow": [],
+   "hoogte": {
+    "index": 6197,
+    "projecten": 3782,
+    "project-next": 6071,
+    "project-habit-tracker": 3389,
+    "project-s4y": 4352,
+    "project-licht-en-liefde": 5145,
+    "project-sitr": 2027
+   }
+  }
+ },
+ "res": {
+  "360": {
+   "index": {
+    "sh": 9384,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 70.2,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 69.2,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 24.6
+      }
+     ],
+     ".hero": [
+      {
+       "w": 360,
+       "h": 906.8,
+       "y": 0
+      }
+     ],
+     ".projects-page": [],
+     ".case-hero": [],
+     ".knop": [
+      {
+       "w": 126.9,
+       "h": 37.2,
+       "y": 16
+      },
+      {
+       "w": 192.3,
+       "h": 52,
+       "y": 616.8
+      },
+      {
+       "w": 218.2,
+       "h": 52,
+       "y": 2982.3
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 181.5,
+       "h": 52,
+       "y": 684.8
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 9147.9
+      }
+     ]
+    },
+    "buiten": []
+   },
+   "projecten": {
+    "sh": 6613,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [
+      {
+       "w": 360,
+       "h": 3610.4,
+       "y": 0
+      }
+     ],
+     ".case-hero": [],
+     ".knop": [],
+     ".knop-rand": [],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 6376.9
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-next": {
+    "sh": 6485,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 360,
+       "h": 1779.4,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 978.7
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 1046.7
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 6249.4
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-habit-tracker": {
+    "sh": 5480,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 360,
+       "h": 2590.9,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 228.4,
+       "h": 52,
+       "y": 788
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 856
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 5243.6
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-s4y": {
+    "sh": 5635,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 360,
+       "h": 1581.8,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 724.4
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 792.4
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 5398.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-licht-en-liefde": {
+    "sh": 5514,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 360,
+       "h": 1545.5,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 218.4,
+       "h": 52,
+       "y": 874.3
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 942.3
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 5277.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-sitr": {
+    "sh": 1736,
+    "sw": 360,
+    "iw": 360,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 360,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 360,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 360,
+       "h": 1228.5,
+       "y": 0
+      }
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 695.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 360,
+       "h": 236,
+       "y": 1499.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   }
+  },
+  "390": {
+   "index": {
+    "sh": 9289,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 70.2,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 69.2,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 24.6
+      }
+     ],
+     ".hero": [
+      {
+       "w": 390,
+       "h": 906.8,
+       "y": 0
+      }
+     ],
+     ".projects-page": [],
+     ".case-hero": [],
+     ".knop": [
+      {
+       "w": 126.9,
+       "h": 37.2,
+       "y": 16
+      },
+      {
+       "w": 192.3,
+       "h": 52,
+       "y": 616.8
+      },
+      {
+       "w": 218.2,
+       "h": 52,
+       "y": 2974.2
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 181.5,
+       "h": 52,
+       "y": 684.8
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 9064.6
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "projecten": {
+    "sh": 6184,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [
+      {
+       "w": 390,
+       "h": 3512.5,
+       "y": 0
+      }
+     ],
+     ".case-hero": [],
+     ".knop": [],
+     ".knop-rand": [],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 5960.5
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-next": {
+    "sh": 6303,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 390,
+       "h": 1712.9,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 921.1
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 989.1
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 6078.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-habit-tracker": {
+    "sh": 5274,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 390,
+       "h": 2644.5,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 228.4,
+       "h": 52,
+       "y": 759.2
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 827.2
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 5050.5
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-s4y": {
+    "sh": 5304,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 390,
+       "h": 1549.9,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 695.6
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 763.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 5080.3
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-licht-en-liefde": {
+    "sh": 5297,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 390,
+       "h": 1557.6,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 218.4,
+       "h": 52,
+       "y": 874.3
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 942.3
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 5073.2
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-sitr": {
+    "sh": 1712,
+    "sw": 390,
+    "iw": 390,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 390,
+       "h": 65,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 390,
+       "h": 64,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 66.2,
+       "h": 20,
+       "y": 22
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 390,
+       "h": 1216.6,
+       "y": 0
+      }
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 666.8
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 390,
+       "h": 224,
+       "y": 1487.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   }
+  },
+  "768": {
+   "index": {
+    "sh": 8920,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 101,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 100,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 36
+      }
+     ],
+     ".hero": [
+      {
+       "w": 768,
+       "h": 832.2,
+       "y": 0
+      }
+     ],
+     ".projects-page": [],
+     ".case-hero": [],
+     ".knop": [
+      {
+       "w": 174.3,
+       "h": 52,
+       "y": 24
+      },
+      {
+       "w": 192.3,
+       "h": 52,
+       "y": 631.2
+      },
+      {
+       "w": 218.2,
+       "h": 52,
+       "y": 3469.1
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 181.5,
+       "h": 52,
+       "y": 631.2
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 8724.1
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "projecten": {
+    "sh": 6152,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [
+      {
+       "w": 768,
+       "h": 4503.7,
+       "y": 0
+      }
+     ],
+     ".case-hero": [],
+     ".knop": [],
+     ".knop-rand": [],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 5955.5
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-next": {
+    "sh": 6764,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 768,
+       "h": 1625.1,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 690.8
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 690.8
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 6567.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-habit-tracker": {
+    "sh": 5507,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 768,
+       "h": 3734.5,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 228.4,
+       "h": 52,
+       "y": 575.6
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 575.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 5311.4
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-s4y": {
+    "sh": 4387,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 768,
+       "h": 1621.5,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 551.6
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 551.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 4191.1
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-licht-en-liefde": {
+    "sh": 5141,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 768,
+       "h": 1400.7,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 218.4,
+       "h": 52,
+       "y": 633.2
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 633.2
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 4944.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-sitr": {
+    "sh": 1756,
+    "sw": 768,
+    "iw": 768,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 768,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 768,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 768,
+       "h": 1314,
+       "y": 0
+      }
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 551.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 768,
+       "h": 196,
+       "y": 1559.6
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   }
+  },
+  "1280": {
+   "index": {
+    "sh": 6254,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 101,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 100,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 36
+      }
+     ],
+     ".hero": [
+      {
+       "w": 1280,
+       "h": 933,
+       "y": 0
+      }
+     ],
+     ".projects-page": [],
+     ".case-hero": [],
+     ".knop": [
+      {
+       "w": 174.3,
+       "h": 52,
+       "y": 24
+      },
+      {
+       "w": 192.3,
+       "h": 52,
+       "y": 732
+      },
+      {
+       "w": 218.2,
+       "h": 52,
+       "y": 2184.1
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 181.5,
+       "h": 52,
+       "y": 732
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 6145.5
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "projecten": {
+    "sh": 3693,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [
+      {
+       "w": 1280,
+       "h": 2154.1,
+       "y": 0
+      }
+     ],
+     ".case-hero": [],
+     ".knop": [],
+     ".knop-rand": [],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 3585.2
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-next": {
+    "sh": 5766,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1280,
+       "h": 1643.2,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 753.2
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 753.2
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 5657.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-habit-tracker": {
+    "sh": 3321,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1280,
+       "h": 1665.4,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 228.4,
+       "h": 52,
+       "y": 638
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 638
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 3212.6
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-s4y": {
+    "sh": 4257,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1280,
+       "h": 1820.7,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 614
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 614
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 4148.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-licht-en-liefde": {
+    "sh": 4925,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1280,
+       "h": 1398.5,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 218.4,
+       "h": 52,
+       "y": 695.6
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 695.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 4817.3
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-sitr": {
+    "sh": 1891,
+    "sw": 1280,
+    "iw": 1280,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1280,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1280,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1280,
+       "h": 1510.9,
+       "y": 0
+      }
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 614
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1280,
+       "h": 108,
+       "y": 1782.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   }
+  },
+  "1440": {
+   "index": {
+    "sh": 6197,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 101,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 100,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 36
+      }
+     ],
+     ".hero": [
+      {
+       "w": 1440,
+       "h": 933,
+       "y": 0
+      }
+     ],
+     ".projects-page": [],
+     ".case-hero": [],
+     ".knop": [
+      {
+       "w": 174.3,
+       "h": 52,
+       "y": 24
+      },
+      {
+       "w": 192.3,
+       "h": 52,
+       "y": 732
+      },
+      {
+       "w": 218.2,
+       "h": 52,
+       "y": 2278.7
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 181.5,
+       "h": 52,
+       "y": 732
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 6089.2
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "projecten": {
+    "sh": 3782,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [
+      {
+       "w": 1400,
+       "h": 2284.8,
+       "y": 0
+      }
+     ],
+     ".case-hero": [],
+     ".knop": [],
+     ".knop-rand": [],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 3673.8
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-next": {
+    "sh": 6071,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1400,
+       "h": 1778.4,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 821.6
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 821.6
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 5962.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-habit-tracker": {
+    "sh": 3389,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1400,
+       "h": 1733.8,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 228.4,
+       "h": 52,
+       "y": 706.4
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 706.4
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 3281
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-s4y": {
+    "sh": 4352,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1400,
+       "h": 1979.1,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 227.3,
+       "h": 52,
+       "y": 682.4
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 682.4
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 4244.1
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-licht-en-liefde": {
+    "sh": 5145,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1400,
+       "h": 1515.3,
+       "y": 0
+      }
+     ],
+     ".knop": [
+      {
+       "w": 218.4,
+       "h": 52,
+       "y": 764
+      }
+     ],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 764
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 5036.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   },
+   "project-sitr": {
+    "sh": 2027,
+    "sw": 1440,
+    "iw": 1440,
+    "overflow": false,
+    "el": {
+     "#navbar": [
+      {
+       "w": 1440,
+       "h": 94,
+       "y": 0
+      }
+     ],
+     ".nav-container": [
+      {
+       "w": 1400,
+       "h": 93,
+       "y": 0
+      }
+     ],
+     ".logo": [
+      {
+       "w": 92.7,
+       "h": 28,
+       "y": 32.5
+      }
+     ],
+     ".hero": [],
+     ".projects-page": [],
+     ".case-hero": [
+      {
+       "w": 1400,
+       "h": 1646.8,
+       "y": 0
+      }
+     ],
+     ".knop": [],
+     ".knop-rand": [
+      {
+       "w": 199.7,
+       "h": 52,
+       "y": 682.4
+      }
+     ],
+     ".taal-knop": [],
+     "footer": [
+      {
+       "w": 1440,
+       "h": 108,
+       "y": 1918.7
+      }
+     ]
+    },
+    "buiten": [
+     "b.hulplijn hulplijn-boven",
+     "b.hulplijn hulplijn-onder"
+    ]
+   }
+  }
+ }
+}

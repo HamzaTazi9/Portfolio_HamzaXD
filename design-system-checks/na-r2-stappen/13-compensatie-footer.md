@@ -1,0 +1,30 @@
+| Breedte | Pagina | Hoogte voor → na | Δ | Overflow na | Elementen met |Δhoogte|>2 px (aantal) | Max |Δy| | Grootste oorzaken (selector: Δh) |
+|---|---|---|---|---|---|---|---|
+| 390 | index | 9265 → 9264 | -1 | nee | 15 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | projecten | 6160 → 6159 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | project-next | 6279 → 6278 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | project-habit-tracker | 5250 → 5249 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | project-s4y | 5280 → 5279 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | project-licht-en-liefde | 5273 → 5272 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 390 | project-sitr | 1688 → 1687 | -1 | nee | 12 | 33.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | index | 8904 → 8924 | 20 | nee | 15 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | projecten | 6136 → 6156 | 20 | nee | 12 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | project-next | 6748 → 6768 | 20 | nee | 12 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | project-habit-tracker | 5491 → 5511 | 20 | nee | 12 | 20.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | project-s4y | 4371 → 4391 | 20 | nee | 12 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | project-licht-en-liefde | 5125 → 5145 | 20 | nee | 12 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 768 | project-sitr | 1740 → 1760 | 20 | nee | 12 | 24.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | index | 6254 → 6258 | 4 | nee | 14 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | projecten | 3693 → 3697 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | project-next | 5766 → 5770 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | project-habit-tracker | 3321 → 3325 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | project-s4y | 4257 → 4261 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | project-licht-en-liefde | 4925 → 4929 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1280 | project-sitr | 1891 → 1895 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | index | 6197 → 6201 | 4 | nee | 14 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | projecten | 3782 → 3786 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | project-next | 6071 → 6075 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | project-habit-tracker | 3389 → 3393 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | project-s4y | 4352 → 4356 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | project-licht-en-liefde | 5145 → 5149 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |
+| 1440 | project-sitr | 2027 → 2031 | 4 | nee | 11 | 4.0 | a.footer-logo: 16; a: 8; a: 8; a: 8 |

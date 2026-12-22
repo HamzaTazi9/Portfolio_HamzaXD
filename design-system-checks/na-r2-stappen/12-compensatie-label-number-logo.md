@@ -1,0 +1,30 @@
+| Breedte | Pagina | Hoogte voor → na | Δ | Overflow na | Elementen met |Δhoogte|>2 px (aantal) | Max |Δy| | Grootste oorzaken (selector: Δh) |
+|---|---|---|---|---|---|---|---|
+| 390 | index | 9105 → 9265 | 160 | nee | 63 | 152.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 390 | projecten | 6088 → 6160 | 72 | nee | 30 | 64.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 390 | project-next | 6248 → 6279 | 31 | nee | 16 | 23.1 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 390 | project-habit-tracker | 5221 → 5250 | 29 | nee | 14 | 21.2 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 390 | project-s4y | 5250 → 5280 | 30 | nee | 16 | 22.5 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 390 | project-licht-en-liefde | 5243 → 5273 | 30 | nee | 15 | 22.4 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 390 | project-sitr | 1660 → 1688 | 28 | nee | 12 | 20.0 | dt: 8; dt: 8; span.status-label: 8; span.coming-soon-label: 8 |
+| 768 | index | 8752 → 8904 | 152 | nee | 63 | 144.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 768 | projecten | 6060 → 6136 | 76 | nee | 32 | 67.1 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 768 | project-next | 6716 → 6748 | 32 | nee | 16 | 23.7 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 768 | project-habit-tracker | 5461 → 5491 | 30 | nee | 16 | 22.5 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 768 | project-s4y | 4340 → 4371 | 31 | nee | 16 | 23.1 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 768 | project-licht-en-liefde | 5094 → 5125 | 31 | nee | 15 | 23.1 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 768 | project-sitr | 1712 → 1740 | 28 | nee | 12 | 20.0 | dt: 8; dt: 8; span.status-label: 8; span.coming-soon-label: 8 |
+| 1280 | index | 6150 → 6254 | 104 | nee | 58 | 96.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 1280 | projecten | 3645 → 3693 | 48 | nee | 27 | 40.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 1280 | project-next | 5734 → 5766 | 32 | nee | 22 | 24.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1280 | project-habit-tracker | 3293 → 3321 | 28 | nee | 15 | 20.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1280 | project-s4y | 4221 → 4257 | 36 | nee | 25 | 28.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1280 | project-licht-en-liefde | 4893 → 4925 | 32 | nee | 21 | 24.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1280 | project-sitr | 1867 → 1891 | 24 | nee | 10 | 16.0 | dt: 8; dt: 8; span.status-label: 8; span.coming-soon-label: 8 |
+| 1440 | index | 6117 → 6197 | 80 | nee | 55 | 72.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 1440 | projecten | 3758 → 3782 | 24 | nee | 23 | 16.0 | span.project-nummer: 8; span.status-label.is-live: 8; span.project-nummer: 8; span.status-label.is-live: 8 |
+| 1440 | project-next | 6039 → 6071 | 32 | nee | 22 | 24.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1440 | project-habit-tracker | 3361 → 3389 | 28 | nee | 15 | 20.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1440 | project-s4y | 4316 → 4352 | 36 | nee | 25 | 28.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1440 | project-licht-en-liefde | 5113 → 5145 | 32 | nee | 21 | 24.0 | dt: 8; dt: 8; dt: 8; dt: 8 |
+| 1440 | project-sitr | 2003 → 2027 | 24 | nee | 10 | 16.0 | dt: 8; dt: 8; span.status-label: 8; span.coming-soon-label: 8 |
