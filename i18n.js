@@ -52,6 +52,10 @@
       "s4y.lang": "French & Dutch",
       "s4y.role": "UX/UI design & front-end",
       "s4y.alt": "Homepage of the S4Y website",
+      "home.next.desc": "A website for young people who are (temporarily) stuck at school. I designed and built the site and improved the design after tests with five users.",
+      "home.s4y.desc": "Request a quote in about a minute: one question at a time, in Dutch or French.",
+      "home.habit.desc": "For students who want more rhythm. Check off a habit and see your streak and daily progress right away.",
+      "ht.ch1.p2": "My audience: students who want more rhythm and overview. That is why the tracker also got a weekly schedule for classes and activities.",
       "life.eyebrow": "Beyond the screen",
       "life.title": "What<br />drives me",
       "life.intro":
@@ -85,7 +89,7 @@
       "hero.contact": "Get in touch",
       "hero.status": "Looking for an internship and new collaborations",
       "work.intro.featured":
-        "A selection of my work: three projects that show my approach, research and visual choices.",
+        "Three live projects. Each case shows the question, my choices and what I built.",
       "work.all":
         "View all projects →",
       "work.all.eyebrow":
@@ -99,7 +103,7 @@
       "meta.projects.desc":
         "All projects by Hamza, UX designer and front-end developer: from first idea to working website.",
       "work.eyebrow": "Selected work",
-      "work.title": "Featured projects",
+      "work.title": "See what I design and build",
       "work.intro":
         "Five projects that show my approach, research and visual choices — from first idea to working website.",
       "work.next.desc":
@@ -116,7 +120,7 @@
       "status.progress": "In progress",
       "skills.title": "Three hats,<br />one head",
       "skills.intro":
-        "My skills follow the same process as my work: first understand, then design, then build.",
+        "First understand, then design, then build. You get an intern who thinks along from first research to working code.",
       "skills.think.label": "01 — UX Research",
       "skills.design.label": "02 — UI / UX Design",
       "skills.build.label": "03 — Development",
@@ -132,8 +136,8 @@
       "about.lead": "I'm a",
       "about.w1": "UX designer",
       "about.w2": "front-end developer",
-      "about.w3": "problem solver",
-      "about.w4": "detail fanatic",
+      "about.w3": "researcher",
+      "about.w4": "maker",
       "about.p1":
         "I'm <strong>Hamza Tazi</strong>, a third-year <strong>Digital Experience Design</strong> student at Thomas More in Mechelen. I design digital products and then build them myself.",
       "about.p2":
@@ -152,9 +156,9 @@
         "Human Sciences (general secondary)",
       "about.before.d":
         "Psychology, sociology and cultural studies",
-      "contact.title": "Let's work<br />together",
+      "contact.title": "Looking for a<br />UX intern?",
       "contact.intro":
-        "I'm open to <strong>collaborations</strong> with people who want to make something. Got a project or an idea? Feel free to send me a message.",
+        "I'm looking for a <strong>UX design internship in Belgium</strong>. Does my work fit your team? <strong>Email me</strong> and let's plan a chat.",
       "contact.email": "Email",
       "nav.projects": "Projects",
       "nav.about": "About",
@@ -205,11 +209,11 @@
       "ht.ch4":
         "What I learned",
       "ht.ch1.p":
-        "Habits should be simple: <strong>add, check off and instantly see how you're doing</strong>. Nothing more.",
+        "Habits should be simple: <strong>add, check off and instantly see how you're doing</strong>. I left out everything else.",
       "ht.ch2.p":
-        "I chose a <strong>soft colour palette</strong> and one clear action per habit: checking it off. Streaks and a 7-day history give <strong>motivation without pressure</strong>, and the progress bar shows at a glance how your day is going.",
+        "I chose a <strong>soft colour palette</strong> and one clear action per habit: checking it off. Streaks and a 7-day history give <strong>motivation without pressure</strong>, and the progress bar shows at a glance how your day is going. The tracker should feel like a helper, not a supervisor.",
       "ht.ch3.p":
-        "Habits with streaks, daily progress, search and inline editing, plus a <strong>weekly schedule</strong> for classes and activities. Everything is saved in LocalStorage, even after a refresh.",
+        "Habits with streaks, daily progress, search and inline editing, plus a <strong>weekly schedule</strong> for classes and activities. Everything stays in your own browser (LocalStorage), even after a refresh. I built the app myself; it runs on Vercel.",
       "ht.ch4.p":
         "Because I made both the design and the code, I could test ideas right away. I learned how much <strong>small interactions</strong> matter: clear feedback, good empty states and data that stays put.",
       "next.lead1":
@@ -398,6 +402,10 @@
       "s4y.lang": "Français & néerlandais",
       "s4y.role": "Design UX/UI & front-end",
       "s4y.alt": "Page d'accueil du site S4Y",
+      "home.next.desc": "Un site pour les jeunes qui décrochent (temporairement) à l'école. J'ai conçu et développé le site et amélioré le design après des tests avec cinq utilisateurs.",
+      "home.s4y.desc": "Demander un devis en une minute environ : une question à la fois, en français ou en néerlandais.",
+      "home.habit.desc": "Pour les étudiants qui veulent plus de rythme. Cochez une habitude et voyez aussitôt votre série et la progression du jour.",
+      "ht.ch1.p2": "Mon public : les étudiants qui veulent plus de rythme et de clarté. C'est pourquoi l'outil propose aussi un planning hebdomadaire pour les cours et activités.",
       "life.eyebrow": "Hors de l'écran",
       "life.title": "Ce qui<br />me motive",
       "life.intro":
@@ -432,7 +440,7 @@
       "hero.contact": "Me contacter",
       "hero.status": "À la recherche d'un stage et de nouvelles collaborations",
       "work.intro.featured":
-        "Une sélection de mon travail : trois projets qui montrent mon approche, ma recherche et mes choix visuels.",
+        "Trois projets en ligne. Chaque étude de cas montre la question, mes choix et ce que j'ai développé.",
       "work.all":
         "Voir tous les projets →",
       "work.all.eyebrow":
@@ -446,7 +454,7 @@
       "meta.projects.desc":
         "Tous les projets de Hamza, UX designer et développeur front-end : de la première idée au site fonctionnel.",
       "work.eyebrow": "Projets choisis",
-      "work.title": "Projets à la une",
+      "work.title": "Ce que je conçois et développe",
       "work.intro":
         "Cinq projets qui montrent mon approche, ma recherche et mes choix visuels — de la première idée au site fonctionnel.",
       "work.next.desc":
@@ -464,7 +472,7 @@
       "status.progress": "En cours",
       "skills.title": "Trois casquettes,<br />une seule tête",
       "skills.intro":
-        "Mes compétences suivent le même processus que mon travail : d'abord comprendre, puis concevoir, puis construire.",
+        "D'abord comprendre, puis concevoir, puis développer. Vous avez un stagiaire qui réfléchit avec vous, de la première recherche au code.",
       "skills.think.label": "01 — Recherche UX",
       "skills.design.label": "02 — Design UI / UX",
       "skills.build.label": "03 — Développement",
@@ -480,8 +488,8 @@
       "about.lead": "Je suis un",
       "about.w1": "designer UX",
       "about.w2": "développeur front-end",
-      "about.w3": "résolveur de problèmes",
-      "about.w4": "perfectionniste",
+      "about.w3": "chercheur",
+      "about.w4": "créateur",
       "about.p1":
         "Je suis <strong>Hamza Tazi</strong>, étudiant en troisième année de <strong>Digital Experience Design</strong> à Thomas More, à Malines. Je conçois des produits numériques, puis je les développe moi-même.",
       "about.p2":
@@ -500,9 +508,9 @@
         "Sciences humaines (enseignement général)",
       "about.before.d":
         "Psychologie, sociologie et sciences culturelles",
-      "contact.title": "Travaillons<br />ensemble",
+      "contact.title": "Vous cherchez un<br />stagiaire UX ?",
       "contact.intro":
-        "Je suis ouvert aux <strong>collaborations</strong> avec des personnes qui veulent créer quelque chose. Vous avez un projet ou une idée ? N'hésitez pas à m'écrire.",
+        "Je cherche un <strong>stage en UX design en Belgique</strong>. Mon travail correspond à votre équipe ? <strong>Écrivez-moi</strong> et planifions une rencontre.",
       "contact.email": "E-mail",
       "nav.projects": "Projets",
       "nav.about": "À propos",
@@ -553,11 +561,11 @@
       "ht.ch4":
         "Ce que j'ai appris",
       "ht.ch1.p":
-        "Les habitudes doivent rester simples : <strong>ajouter, cocher et voir tout de suite où l'on en est</strong>. Rien de plus.",
+        "Les habitudes doivent rester simples : <strong>ajouter, cocher et voir tout de suite où l'on en est</strong>. J'ai laissé de côté tout le reste.",
       "ht.ch2.p":
-        "J'ai choisi une <strong>palette douce</strong> et une seule action claire par habitude : la cocher. Les séries et l'historique sur 7 jours apportent de la <strong>motivation sans pression</strong>, et la barre de progression montre d'un coup d'œil comment se passe la journée.",
+        "J'ai choisi une <strong>palette douce</strong> et une seule action claire par habitude : la cocher. Les séries et l'historique sur 7 jours apportent de la <strong>motivation sans pression</strong>, et la barre de progression montre comment se passe la journée. L'outil doit aider, pas contrôler.",
       "ht.ch3.p":
-        "Des habitudes avec séries, progression du jour, recherche et modification en ligne, plus un <strong>planning hebdomadaire</strong> pour les cours et activités. Tout est conservé dans le LocalStorage, même après un rafraîchissement.",
+        "Des habitudes avec séries, progression du jour, recherche et modification en ligne, plus un <strong>planning hebdomadaire</strong>. Tout reste dans votre navigateur (LocalStorage), même après un rafraîchissement. J'ai développé l'application moi-même ; elle est en ligne via Vercel.",
       "ht.ch4.p":
         "Comme j'ai réalisé à la fois le design et le code, j'ai pu tester mes idées immédiatement. J'ai appris l'importance des <strong>petites interactions</strong> : un retour clair, de bons états vides et des données qui restent.",
       "next.lead1":
