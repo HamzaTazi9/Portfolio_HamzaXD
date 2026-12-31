@@ -96,22 +96,28 @@
 
   // Stijl: gebruikt de kleuren van de site, met veilige terugvalwaarden
   var css =
-    ".cc-banner{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(420px,calc(100% - 32px));z-index:10000;" +
-    "box-sizing:border-box;background:var(--color-white,#fff);color:var(--color-text-primary,#0a0a0a);" +
-    "border:1px solid var(--color-black-950,#0a0a0a);border-radius:0;padding:16px 20px;text-align:center;" +
-    "font-family:var(--font-body,inherit)}" +
-    ".cc-banner h2{margin:0 0 6px;font-family:var(--font-display,inherit);font-size:var(--font-size-14,14px);font-weight:700;line-height:1.3}" +
-    ".cc-banner p{margin:0 0 14px;font-size:var(--font-size-14,14px);line-height:1.5;color:var(--color-text-secondary,#666)}" +
-    ".cc-actions{display:flex;gap:8px;justify-content:center}" +
-    ".cc-btn{flex:1 1 0;min-height:40px;padding:8px 12px;border-radius:0;cursor:pointer;font:inherit;font-size:var(--font-size-14,14px);font-weight:600;" +
-    "background:var(--color-white,#fff);color:var(--color-black-950,#0a0a0a);border:1px solid var(--color-black-950,#0a0a0a)}" +
-    ".cc-btn:hover{background:var(--color-black-950,#0a0a0a);color:var(--color-white,#fff)}" +
+    ".cc-banner{position:fixed;left:50%;bottom:var(--space-3,16px);transform:translateX(-50%);width:min(440px,calc(100% - 32px));z-index:10000;" +
+    "box-sizing:border-box;background:var(--color-surface-inverse,#0a0a0a);color:var(--color-text-inverse,#fff);" +
+    "border:1px solid var(--color-black-950,#0a0a0a);border-radius:0;padding:var(--space-4,24px);" +
+    "font-family:var(--font-body,inherit);text-align:left}" +
+    ".cc-label{display:flex;align-items:center;margin:0 0 var(--space-3,16px);font-family:inherit;font-size:var(--font-size-12,12px);" +
+    "line-height:1;font-weight:600;letter-spacing:var(--tracking-label,.12em);text-transform:uppercase}" +
+    ".cc-label::before{content:'';display:inline-block;width:8px;height:8px;margin-right:var(--space-2,8px);background:var(--color-orange-500,#ff6b00)}" +
+    ".cc-banner p{margin:0 0 var(--space-4,24px);font-size:var(--font-size-14,14px);line-height:1.6;color:var(--color-grey-200,#e0e0e0)}" +
+    ".cc-actions{display:flex;gap:var(--space-2,8px)}" +
+    ".cc-btn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-2,8px) var(--space-4,24px);" +
+    "border-radius:0;cursor:pointer;font-family:inherit;font-size:var(--font-size-14,14px);line-height:1;font-weight:600;" +
+    "background:transparent;color:var(--color-white,#fff);border:1px solid var(--color-white,#fff);" +
+    "transition:background .3s ease,border-color .3s ease,color .3s ease}" +
+    ".cc-btn:hover{background:var(--color-orange-500,#ff6b00);border-color:var(--color-orange-500,#ff6b00);color:var(--color-black-950,#0a0a0a)}" +
     ".cc-btn:focus-visible,.cc-open:focus-visible{outline:3px solid var(--color-orange-500,#ff6b00);outline-offset:2px}" +
-    ".cc-open{position:fixed;left:12px;bottom:12px;z-index:9990;min-height:28px;padding:2px 8px;border-radius:0;cursor:pointer;" +
-    "font:inherit;font-size:var(--font-size-12,12px);background:var(--color-white,#fff);color:var(--color-text-secondary,#666);" +
-    "border:1px solid var(--color-grey-200,#e0e0e0)}" +
-    ".cc-open:hover{color:var(--color-text-primary,#0a0a0a);border-color:var(--color-black-950,#0a0a0a)}" +
-    "@media (max-width:600px){.cc-banner{bottom:8px;width:calc(100% - 16px);padding:14px 16px}.cc-open{bottom:76px}}";
+    ".cc-open{position:fixed;left:var(--space-3,16px);bottom:var(--space-3,16px);z-index:9990;display:inline-flex;align-items:center;min-height:32px;padding:0 var(--space-3,16px);" +
+    "border-radius:0;cursor:pointer;font-family:inherit;font-size:var(--font-size-12,12px);line-height:1;font-weight:600;" +
+    "letter-spacing:var(--tracking-label,.12em);text-transform:uppercase;background:var(--color-white,#fff);color:var(--color-black-950,#0a0a0a);" +
+    "border:1px solid var(--color-black-950,#0a0a0a);transition:border-color .3s ease,color .3s ease}" +
+    ".cc-open:hover{border-color:var(--color-text-accent,#b84900);color:var(--color-text-accent,#b84900)}" +
+    "@media (max-width:600px){.cc-banner{bottom:var(--space-2,8px);width:calc(100% - 16px);padding:var(--space-3,16px)}" +
+    ".cc-banner p{margin-bottom:var(--space-3,16px)}.cc-open{bottom:76px;left:var(--space-2,8px)}}";
 
   var banner = null, openBtn = null;
 
@@ -162,7 +168,7 @@
     banner.setAttribute("aria-labelledby", "cc-title");
     banner.setAttribute("aria-describedby", "cc-body");
     banner.innerHTML =
-      '<h2 id="cc-title"></h2><p id="cc-body"></p>' +
+      '<div class="cc-label" id="cc-title"></div><p id="cc-body"></p>' +
       '<div class="cc-actions"><button type="button" class="cc-btn" data-v="denied"></button>' +
       '<button type="button" class="cc-btn" data-v="granted"></button></div>';
     banner.querySelector("#cc-title").textContent = t.title;
