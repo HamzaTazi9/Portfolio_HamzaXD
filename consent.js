@@ -18,6 +18,7 @@
       accept: "Accepteren",
       reject: "Weigeren",
       settings: "Cookie-instellingen",
+      more: "Privacy en cookies",
     },
     en: {
       title: "Cookies",
@@ -25,6 +26,7 @@
       accept: "Accept",
       reject: "Reject",
       settings: "Cookie settings",
+      more: "Privacy and cookies",
     },
     fr: {
       title: "Cookies",
@@ -32,6 +34,7 @@
       accept: "Accepter",
       reject: "Refuser",
       settings: "Paramètres des cookies",
+      more: "Confidentialité et cookies",
     },
   };
 
@@ -105,6 +108,7 @@
     "line-height:1;font-weight:600;letter-spacing:var(--tracking-label,.12em);text-transform:uppercase}" +
     ".cc-label::before{content:'';display:inline-block;width:8px;height:8px;margin-right:var(--space-2,8px);background:var(--color-orange-500,#ff6b00)}" +
     ".cc-banner p{margin:0;font-size:var(--font-size-14,14px);line-height:1.6;color:var(--color-grey-200,#e0e0e0)}" +
+    ".cc-more{margin-top:var(--space-2,8px)!important}.cc-more a{color:var(--color-white,#fff);font-size:var(--font-size-14,14px);text-decoration:underline}" +
     ".cc-actions{display:flex;flex:0 0 auto;gap:var(--space-2,8px)}" +
     ".cc-btn{flex:0 0 auto;min-width:140px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:var(--space-2,8px) var(--space-4,24px);" +
     "border-radius:0;cursor:pointer;font-family:inherit;font-size:var(--font-size-14,14px);line-height:1;font-weight:600;" +
@@ -170,11 +174,12 @@
     banner.setAttribute("aria-labelledby", "cc-title");
     banner.setAttribute("aria-describedby", "cc-body");
     banner.innerHTML =
-      '<div class="cc-text"><div class="cc-label" id="cc-title"></div><p id="cc-body"></p></div>' +
+      '<div class="cc-text"><div class="cc-label" id="cc-title"></div><p id="cc-body"></p><p class="cc-more"><a href="privacy.html" id="cc-more"></a></p></div>' +
       '<div class="cc-actions"><button type="button" class="cc-btn" data-v="denied"></button>' +
       '<button type="button" class="cc-btn" data-v="granted"></button></div>';
     banner.querySelector("#cc-title").textContent = t.title;
     banner.querySelector("#cc-body").textContent = t.body;
+    banner.querySelector("#cc-more").textContent = t.more;
     var btns = banner.querySelectorAll(".cc-btn");
     btns[0].textContent = t.reject;
     btns[1].textContent = t.accept;
@@ -190,6 +195,7 @@
       var t = TEXT[lang()];
       banner.querySelector("#cc-title").textContent = t.title;
       banner.querySelector("#cc-body").textContent = t.body;
+      banner.querySelector("#cc-more").textContent = t.more;
       var b = banner.querySelectorAll(".cc-btn");
       b[0].textContent = t.reject;
       b[1].textContent = t.accept;
