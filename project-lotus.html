@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <script src="consent.js"></script>
+    <script src="inapp.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.lotus.title">3D-scrollverhaal met Blender &amp; Three.js | Hamza Tazi</title>
+    <meta name="description" content="Case study: een interactief sprookje met een 3D-lotus die opengaat terwijl je scrolt. Concept, verhaal en art direction, gemaakt met Blender, Three.js en AI." data-i18n-attr="content:meta.lotus.desc" />
+    <link rel="canonical" href="https://portfolio-hamza-xd.vercel.app/project-lotus.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Hamza Tazi — Portfolio" />
+    <meta property="og:url" content="https://portfolio-hamza-xd.vercel.app/project-lotus.html" />
+    <meta property="og:title" content="3D-scrollverhaal met Blender &amp; Three.js | Hamza Tazi" />
+    <meta property="og:description" content="Case study: een interactief sprookje met een 3D-lotus die opengaat terwijl je scrolt. Concept, verhaal en art direction, gemaakt met Blender, Three.js en AI." />
+    <meta property="og:image" content="https://portfolio-hamza-xd.vercel.app/assets/lotus-hero.jpg" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Een gesloten roze lotusknop op donker water, voor een volle maan" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="3D-scrollverhaal met Blender &amp; Three.js | Hamza Tazi" />
+    <meta name="twitter:description" content="Case study: een interactief sprookje met een 3D-lotus die opengaat terwijl je scrolt. Concept, verhaal en art direction, gemaakt met Blender, Three.js en AI." />
+    <meta name="twitter:image" content="https://portfolio-hamza-xd.vercel.app/assets/lotus-hero.jpg" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo"
+          >Hamza<span class="logo-dot" aria-hidden="true"></span
+          ><span class="logo-kader" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i><b class="hulplijn hulplijn-boven"></b
+            ><b class="hulplijn hulplijn-onder"></b><b class="hulplijn hulplijn-links"></b
+            ><b class="hulplijn hulplijn-rechts"></b></span
+        ></a>
+        <div class="nav-actions">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Taal / Language / Langue"
+          >
+            <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+            <button type="button" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+            <button type="button" data-lang="fr" aria-pressed="false">
+              FR
+            </button>
+          </div>
+          <a href="projecten.html" class="nav-back" data-i18n="nav.back"
+            >← Alle projecten</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main id="inhoud">
+
+    <section class="case-hero">
+      <div class="sectie-kop-boven">
+        <span class="sectie-label" data-i18n="case.eyebrow">Case study</span>
+        <span class="project-teller">05 / 06</span>
+      </div>
+      <h1 class="case-title">The Legend of the Moon and the Lotus</h1>
+
+      <div class="case-intro">
+        <div class="case-lead">
+          <p data-i18n="lotus.1">
+            Een sprookje dat je vertelt door te scrollen. Eén 3D-lotus staat
+            centraal: van gesloten knop tot gloeiende bloem, in een openingsbeeld en acht
+            scènes.
+          </p>
+          <p data-i18n="lotus.2">
+            De uitdaging: een verhaal laten voelen met
+            <strong>zo weinig mogelijk tekst</strong>. Per scène lees je één
+            zin. De rest vertellen het licht, de camera en het geluid.
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="https://website-lotus.vercel.app"
+              class="knop"
+              target="_blank"
+              rel="noopener"
+              data-i18n="lotus.btn"
+              >Bekijk de website →</a
+            >
+            <a
+              href="projecten.html"
+              class="knop-rand"
+              data-i18n="case.back"
+              >Terug naar portfolio</a
+            >
+          </div>
+        </div>
+
+        <dl class="case-meta">
+          <div>
+            <dt data-i18n="lotus.3">Rol</dt>
+            <dd data-i18n="lotus.4">Concept, verhaal &amp; art direction</dd>
+          </div>
+          <div>
+            <dt data-i18n="case.discipline">Discipline</dt>
+            <dd data-i18n="lotus.5">Web design, 3D, storytelling</dd>
+          </div>
+          <div>
+            <dt data-i18n="lotus.6">Gebouwd met</dt>
+            <dd data-i18n="lotus.7">Blender, Three.js, GSAP, HTML, CSS, JavaScript</dd>
+          </div>
+          <div>
+            <dt data-i18n="lotus.8">AI-tools</dt>
+            <dd data-i18n="lotus.9">Claude, Figma AI</dd>
+          </div>
+          <div>
+            <dt data-i18n="case.status">Status</dt>
+            <dd><span class="status-label is-live" data-i18n="status.live">Live</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="case-media">
+        <img
+          src="assets/lotus-hero.jpg"
+          alt="Beginbeeld van de website: een gesloten roze lotusknop op donker water, voor een volle maan"
+          data-i18n-attr="alt:lotus.alt1"
+          width="1600"
+          height="900"
+        />
+      </figure>
+    </section>
+
+    <section class="reveal">
+      <div class="case-chapters">
+        <div class="case-chapter">
+          <span class="case-chapter-num">01</span>
+          <h2 data-i18n="lotus.10">Het idee</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.11">Ik wilde een website maken die je niet leest, maar beleeft. Geen menu en geen lange teksten, wel één duidelijk middelpunt: <strong>een lotus op donker water</strong>.</p>
+            <p data-i18n="lotus.12">De sfeer lag snel vast: nachtblauw en zwart, met parelwit, zachtroze en warm goud. Veel lege ruimte en één klein, luchtig lettertype, Cormorant Garamond.</p>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">02</span>
+          <h2 data-i18n="lotus.13">Het verhaal</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.14">De maan wijst elke nacht de bootjes de weg naar huis. Tot niemand nog omhoogkijkt en ze haar licht laat doven. Alleen Lian kijkt nog op, en plant een kleine lotus voor de maan.</p>
+            <p data-i18n="lotus.15">Alles draait rond <strong>één licht dat wordt doorgegeven</strong>: van Lians lantaarn naar de lotus, van de lotus naar de maan, en op het einde weer terug naar Lian. Goud staat voor zorg, zilver voor de maan. Zo begrijp je het verhaal ook zonder de tekst.</p>
+            <p data-i18n="lotus.16">Ik begon met zes scènes. Later kwamen er een storm en een scène over het doorgeven van het licht bij, omdat het verhaal spanning en een echt hoogtepunt miste.</p>
+            <div class="case-media-grid">
+              <figure class="case-media">
+                <a href="assets/lotus-lian.jpg" target="_blank" rel="noopener"
+                  ><img
+                    src="assets/lotus-lian.jpg"
+                    alt="Lian buigt vanuit een bootje met lantaarn naar een kleine lotusknop"
+          data-i18n-attr="alt:lotus.alt2"
+                    loading="lazy"
+                    width="1600"
+                    height="900"
+                /></a>
+                <figcaption data-i18n="lotus.17">Lian plant de lotus</figcaption>
+              </figure>
+              <figure class="case-media">
+                <a href="assets/lotus-storm.jpg" target="_blank" rel="noopener"
+                  ><img
+                    src="assets/lotus-storm.jpg"
+                    alt="Lian beschermt de lotus met een mouw tegen de regen"
+          data-i18n-attr="alt:lotus.alt3"
+                    loading="lazy"
+                    width="1600"
+                    height="900"
+                /></a>
+                <figcaption data-i18n="lotus.18">Lian beschermt de lotus tegen de storm</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">03</span>
+          <h2 data-i18n="lotus.19">De lotus in 3D</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.20">De lotus is gemaakt in Blender, met een Python-script dat elk blad opbouwt. Het model kent drie standen: gesloten, half en open. De website laat ze in elkaar overvloeien, <strong>blad voor blad</strong>.</p>
+            <p data-i18n="lotus.21">Een Blender-render mag minuten duren, een website moet elk beeld meteen tekenen. Daarom zijn kleur, gloed en schaduw vooraf in texturen gebakken. Het hele model weegt zo minder dan 2 MB.</p>
+            <figure class="case-media">
+              <a href="assets/lotus-blender.jpg" target="_blank" rel="noopener"
+                ><img
+                  src="assets/lotus-blender.jpg"
+                  alt="Overzicht van het eerste lotusmodel in Blender, met renders, wireframes en zichten van alle kanten"
+          data-i18n-attr="alt:lotus.alt4"
+                  loading="lazy"
+                  width="1600"
+                  height="900"
+              /></a>
+              <figcaption data-i18n="lotus.22">De eerste versie van de lotus in Blender</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">04</span>
+          <h2 data-i18n="lotus.23">Scrollen als tijdlijn</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.24">Scrollen werkt als de tijdlijn van een film. Eén getal loopt van 0 (het begin) tot 8 (het einde) en stuurt alles tegelijk aan. Scrol je terug, dan gaat de bloem gewoon weer dicht.</p>
+            <div class="case-columns">
+              <div>
+                <h3 data-i18n="lotus.25">Camera en licht</h3>
+                <p data-i18n="lotus.26">De camera komt dichter bij de bloem en trekt zich weer terug. Het licht gaat van koud en dof naar warm goud.</p>
+              </div>
+              <div>
+                <h3 data-i18n="lotus.27">Geluid</h3>
+                <p data-i18n="lotus.28">27 eigen klanken, van peddel tot regen. Ze volgen je scroll en starten pas als je het geluid zelf aanzet.</p>
+              </div>
+              <div>
+                <h3 data-i18n="lotus.29">Toegankelijkheid</h3>
+                <p data-i18n="lotus.30">Alle tekst is echte HTML. Wie minder beweging instelt, krijgt een rustige versie zonder animaties die vanzelf lopen.</p>
+              </div>
+            </div>
+            <figure class="case-media">
+              <a href="assets/lotus-bloei.jpg" target="_blank" rel="noopener"
+                ><img
+                  src="assets/lotus-bloei.jpg"
+                  alt="Close-up van de open, goud gloeiende lotus met opstijgende vonkjes"
+          data-i18n-attr="alt:lotus.alt5"
+                  loading="lazy"
+                  width="1600"
+                  height="900"
+              /></a>
+              <figcaption data-i18n="lotus.31">De nacht van de bloei</figcaption>
+            </figure>
+            <div class="case-media-grid">
+              <figure class="case-media">
+                <a href="assets/lotus-licht.jpg" target="_blank" rel="noopener"
+                  ><img
+                    src="assets/lotus-licht.jpg"
+                    alt="Een spiraal van gouden licht stijgt op van de lotus naar de donkere maan"
+          data-i18n-attr="alt:lotus.alt6"
+                    loading="lazy"
+                    width="1600"
+                    height="900"
+                /></a>
+                <figcaption data-i18n="lotus.32">De lotus geeft haar licht aan de maan</figcaption>
+              </figure>
+              <figure class="case-media">
+                <a href="assets/lotus-gsm.jpg" target="_blank" rel="noopener"
+                  ><img
+                    src="assets/lotus-gsm.jpg"
+                    alt="Vier scènes van het verhaal op gsm-formaat"
+          data-i18n-attr="alt:lotus.alt7"
+                    loading="lazy"
+                    width="1560"
+                    height="844"
+                /></a>
+                <figcaption data-i18n="lotus.33">Dezelfde scènes op gsm-formaat</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">05</span>
+          <h2 data-i18n="lotus.34">Kijken en bijsturen</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.35">De eerste versie werkte, maar raakte me nog niet. Ik vergeleek elke versie met mijn ontwerp en gaf gerichte feedback:</p>
+            <ul class="case-changes">
+              <li class="case-changes-head" aria-hidden="true">
+                <span data-i18n="lotus.48">Wat ik zag</span>
+                <span data-i18n="lotus.49">Wat er veranderde</span>
+              </li>
+              <li>
+                <span data-i18n="lotus.50">De lotus op de website was minder mooi dan die in Blender.</span>
+                <span data-i18n="lotus.51">Gebakken texturen, en daarna een nieuw model met een open hart.</span>
+              </li>
+              <li>
+                <span data-i18n="lotus.52">Het verhaal was te kort en miste spanning.</span>
+                <span data-i18n="lotus.53">Acht scènes in plaats van zes, met een storm en een duidelijk hoogtepunt.</span>
+              </li>
+              <li>
+                <span data-i18n="lotus.54">Het geluid was één achtergrond voor alles.</span>
+                <span data-i18n="lotus.55">Een eigen klank per gebeurtenis, met één muzikaal thema.</span>
+              </li>
+              <li>
+                <span data-i18n="lotus.56">De tekst was alleen in het Nederlands.</span>
+                <span data-i18n="lotus.57">Alle tekst op de site staat nu in het Engels.</span>
+              </li>
+            </ul>
+            <figure class="case-media">
+              <a href="assets/lotus-voor-en-na.jpg" target="_blank" rel="noopener"
+                ><img
+                  src="assets/lotus-voor-en-na.jpg"
+                  alt="De open lotus in de eerste versie en na de eerste verbeterronde, naast elkaar"
+          data-i18n-attr="alt:lotus.alt8"
+                  loading="lazy"
+                  width="1620"
+                  height="460"
+              /></a>
+              <figcaption data-i18n="lotus.36">De bloei in de eerste versie (links) en na de eerste verbeterronde (rechts)</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">06</span>
+          <h2 data-i18n="lotus.37">Mijn rol en die van AI</h2>
+          <div class="case-chapter-body">
+            <p data-i18n="lotus.38">Ik maakte dit project <strong>samen met AI</strong>. Het verhaal, de sfeer en de keuzes kwamen van mij. Claude schreef het grootste deel van de code en de Blender-scripts en maakte de klanken. Het landschap komt uit Figma AI.</p>
+            <p data-i18n="lotus.39">Ik werkte zoals een regisseur met een crew. Ik liet AI-agents elk een eigen rol opnemen, zoals art director, 3D-specialist, geluidsontwerper en criticus. Zij bouwden en gaven elkaar kritiek. <strong>Ik keurde de grote stappen goed of stuurde ze terug.</strong></p>
+          </div>
+        </div>
+
+        <div class="case-chapter">
+          <span class="case-chapter-num">07</span>
+          <h2 data-i18n="lotus.40">Wat ik leerde</h2>
+          <div class="case-chapter-body">
+            <div class="case-columns">
+              <div>
+                <h3 data-i18n="lotus.41">Eén idee als kompas</h3>
+                <p data-i18n="lotus.42">Het licht dat wordt doorgegeven, hielp me bij elke keuze in beeld, verhaal en geluid.</p>
+              </div>
+              <div>
+                <h3 data-i18n="lotus.43">Mooi moet ook snel zijn</h3>
+                <p data-i18n="lotus.44">Wat in Blender prachtig is, moet je voor het web vereenvoudigen zonder de sfeer te verliezen.</p>
+              </div>
+              <div>
+                <h3 data-i18n="lotus.45">Goede feedback is ontwerpen</h3>
+                <p data-i18n="lotus.46">AI maakt snel veel. Het verschil zit in zien wat er niet klopt en precies zeggen waarom.</p>
+              </div>
+            </div>
+            <figure class="case-media">
+              <a href="assets/lotus-einde.jpg" target="_blank" rel="noopener"
+                ><img
+                  src="assets/lotus-einde.jpg"
+                  alt="Slotbeeld: de maan schijnt weer boven de lotus, Lian en het dorp"
+          data-i18n-attr="alt:lotus.alt9"
+                  loading="lazy"
+                  width="1600"
+                  height="900"
+              /></a>
+              <figcaption data-i18n="lotus.47">“Because sometimes one small light is enough to make the whole world more beautiful.”</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-next reveal">
+      <a class="project-item" href="project-sitr.html">
+        <span class="project-nummer" data-i18n="case.next">Volgend</span>
+        <div class="project-tekst">
+          <h2 class="project-titel">SITR</h2>
+          <p class="project-uitleg" data-i18n="next.nextdesc">
+            Branding en web design — case study volgt binnenkort.
+          </p>
+        </div>
+        <span class="pijl" aria-hidden="true"
+          ><svg viewBox="0 0 24 24" fill="none">
+            <path
+              d="M7 17 17 7M9 7h8v8"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="square"
+            /></svg
+        ></span>
+      </a>
+    </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <a href="index.html" class="footer-logo"
+          >Hamza<span class="logo-dot" aria-hidden="true"></span
+        ></a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="projecten.html" data-i18n="nav.projects">Projecten</a>
+          <a href="index.html#skills" data-i18n="nav.skills">Skills</a>
+          <a href="index.html#over" data-i18n="nav.about">Over mij</a>
+          <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <p class="footer-copyright">&copy; 2026 Hamza</p>
+        <a href="#" class="footer-top"
+          ><span data-i18n="footer.top">Terug naar boven</span>
+          <span aria-hidden="true">↑</span></a
+        >
+      </div>
+    </footer>
+
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
